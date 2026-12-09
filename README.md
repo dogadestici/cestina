@@ -14,7 +14,7 @@ Kişisel kayıtlar tarayıcının localStorage alanında kalır; sunucuya veya G
 
 ## Kapsam
 
-Temel uygulamada giriş, beş tema, takvim, 36 konunun PDF bağlantıları, günlük rapor, konu notları, hata/okuma/yazı arşivleri ve başlangıç özetleri bulunur. 01–36. ünitelerin soruları ve günlük çalışma bölümleri eklenmiştir. 12. ünitenin 25–32. soruları isteğe bağlıdır.
+Temel uygulamada giriş, beş tema, takvim, 36 konunun PDF bağlantıları, günlük rapor, konu notları, hata/okuma/yazı arşivleri ve başlangıç özetleri ve yaklaşık seviyelere ayrılmış Çekçe–Türkçe sözlük bulunur. 01–36. ünitelerin soruları ve günlük çalışma bölümleri eklenmiştir. 12. ünitenin 25–32. soruları isteğe bağlıdır.
 
 Kişisel arşiv kayıtları oluşturulabilir, düzenlenebilir ve silinebilir. Aralıklı tekrar henüz uygulanmadı; harici kaynak araştırması sınırlıdır. İlk çevrimiçi ziyarette servis çalışanı uygulamanın yerel dosyalarını önbelleğe alır; çevrimdışı kullanılabilirlik tarayıcıya ve önbelleğin silinmemesine bağlıdır. Google Drive ve harici kaynaklar internet gerektirir.
 

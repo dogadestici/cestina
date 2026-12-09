@@ -94,3 +94,8 @@ for (const [n,count] of [[31,52],[32,52],[33,52],[34,62],[35,62],[36,70]]) {
  }
  console.log(`${n}. ünite: ${count} soru ve seçenekler doğrulandı.`);
 }
+const vocabulary=JSON.parse(await readFile(new URL('../vocabulary.json',import.meta.url),'utf8'));
+for (const level of ['A1','A2','B1','B2','C1','C2']) for (const type of ['İsim','Sıfat','Fiil']) assert.ok(vocabulary.some(x=>x.level===level&&x.type===type),`${level} ${type} bulunmalı`);
+for (const entry of vocabulary) assert.ok(entry.word && entry.meaning);
+assert.equal(new Set(vocabulary.map(x=>`${x.level}:${x.type}:${x.word}`)).size,vocabulary.length);
+console.log(`${vocabulary.length} sözlük kaydı, seviyeler ve sözcük türleri doğrulandı.`);

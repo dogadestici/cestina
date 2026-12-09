@@ -1,0 +1,1682 @@
+[
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "dům",
+    "meaning": "ev"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "byt",
+    "meaning": "daire"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "kniha",
+    "meaning": "kitap"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "škola",
+    "meaning": "okul"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "student",
+    "meaning": "öğrenci"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "učitel",
+    "meaning": "öğretmen"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "žena",
+    "meaning": "kadın"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "muž",
+    "meaning": "erkek"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "dítě",
+    "meaning": "çocuk"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "rodina",
+    "meaning": "aile"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "voda",
+    "meaning": "su"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "jídlo",
+    "meaning": "yemek"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "chléb",
+    "meaning": "ekmek"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "město",
+    "meaning": "şehir"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "ulice",
+    "meaning": "sokak"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "vlak",
+    "meaning": "tren"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "čas",
+    "meaning": "zaman"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "den",
+    "meaning": "gün"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "práce",
+    "meaning": "iş"
+  },
+  {
+    "level": "A1",
+    "type": "İsim",
+    "word": "přítel",
+    "meaning": "arkadaş"
+  },
+  {
+    "level": "A1",
+    "type": "Sıfat",
+    "word": "dobrý",
+    "meaning": "iyi"
+  },
+  {
+    "level": "A1",
+    "type": "Sıfat",
+    "word": "špatný",
+    "meaning": "kötü"
+  },
+  {
+    "level": "A1",
+    "type": "Sıfat",
+    "word": "velký",
+    "meaning": "büyük"
+  },
+  {
+    "level": "A1",
+    "type": "Sıfat",
+    "word": "malý",
+    "meaning": "küçük"
+  },
+  {
+    "level": "A1",
+    "type": "Sıfat",
+    "word": "nový",
+    "meaning": "yeni"
+  },
+  {
+    "level": "A1",
+    "type": "Sıfat",
+    "word": "starý",
+    "meaning": "eski; yaşlı"
+  },
+  {
+    "level": "A1",
+    "type": "Sıfat",
+    "word": "mladý",
+    "meaning": "genç"
+  },
+  {
+    "level": "A1",
+    "type": "Sıfat",
+    "word": "krásný",
+    "meaning": "güzel"
+  },
+  {
+    "level": "A1",
+    "type": "Sıfat",
+    "word": "drahý",
+    "meaning": "pahalı"
+  },
+  {
+    "level": "A1",
+    "type": "Sıfat",
+    "word": "levný",
+    "meaning": "ucuz"
+  },
+  {
+    "level": "A1",
+    "type": "Sıfat",
+    "word": "český",
+    "meaning": "Çek; Çekçe"
+  },
+  {
+    "level": "A1",
+    "type": "Sıfat",
+    "word": "teplý",
+    "meaning": "ılık; sıcak"
+  },
+  {
+    "level": "A1",
+    "type": "Sıfat",
+    "word": "studený",
+    "meaning": "soğuk"
+  },
+  {
+    "level": "A1",
+    "type": "Sıfat",
+    "word": "dlouhý",
+    "meaning": "uzun"
+  },
+  {
+    "level": "A1",
+    "type": "Sıfat",
+    "word": "krátký",
+    "meaning": "kısa"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "být",
+    "meaning": "olmak"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "mít",
+    "meaning": "sahip olmak"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "dělat",
+    "meaning": "yapmak"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "jít",
+    "meaning": "gitmek; yürümek"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "jet",
+    "meaning": "araçla gitmek"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "chtít",
+    "meaning": "istemek"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "moci",
+    "meaning": "yapabilmek"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "muset",
+    "meaning": "zorunda olmak"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "mluvit",
+    "meaning": "konuşmak"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "rozumět",
+    "meaning": "anlamak"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "vidět",
+    "meaning": "görmek"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "číst",
+    "meaning": "okumak"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "psát",
+    "meaning": "yazmak"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "jíst",
+    "meaning": "yemek yemek"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "pít",
+    "meaning": "içmek"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "pracovat",
+    "meaning": "çalışmak"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "učit se",
+    "meaning": "öğrenmek"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "bydlet",
+    "meaning": "ikamet etmek"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "znát",
+    "meaning": "tanımak; bilmek"
+  },
+  {
+    "level": "A1",
+    "type": "Fiil",
+    "word": "vědět",
+    "meaning": "bilmek"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "nádraží",
+    "meaning": "istasyon"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "letiště",
+    "meaning": "havalimanı"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "jízdenka",
+    "meaning": "bilet"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "lékař",
+    "meaning": "doktor"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "nemoc",
+    "meaning": "hastalık"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "zdraví",
+    "meaning": "sağlık"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "počasí",
+    "meaning": "hava durumu"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "dovolená",
+    "meaning": "tatil"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "návštěva",
+    "meaning": "ziyaret"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "obchod",
+    "meaning": "mağaza"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "peníze",
+    "meaning": "para"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "otázka",
+    "meaning": "soru"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "odpověď",
+    "meaning": "cevap"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "problém",
+    "meaning": "sorun"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "zkušenost",
+    "meaning": "deneyim"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "cesta",
+    "meaning": "yol; yolculuk"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "příležitost",
+    "meaning": "fırsat"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "schůzka",
+    "meaning": "buluşma"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "oběd",
+    "meaning": "öğle yemeği"
+  },
+  {
+    "level": "A2",
+    "type": "İsim",
+    "word": "nápad",
+    "meaning": "fikir"
+  },
+  {
+    "level": "A2",
+    "type": "Sıfat",
+    "word": "důležitý",
+    "meaning": "önemli"
+  },
+  {
+    "level": "A2",
+    "type": "Sıfat",
+    "word": "zajímavý",
+    "meaning": "ilginç"
+  },
+  {
+    "level": "A2",
+    "type": "Sıfat",
+    "word": "možný",
+    "meaning": "mümkün"
+  },
+  {
+    "level": "A2",
+    "type": "Sıfat",
+    "word": "snadný",
+    "meaning": "kolay"
+  },
+  {
+    "level": "A2",
+    "type": "Sıfat",
+    "word": "těžký",
+    "meaning": "ağır; zor"
+  },
+  {
+    "level": "A2",
+    "type": "Sıfat",
+    "word": "rychlý",
+    "meaning": "hızlı"
+  },
+  {
+    "level": "A2",
+    "type": "Sıfat",
+    "word": "pomalý",
+    "meaning": "yavaş"
+  },
+  {
+    "level": "A2",
+    "type": "Sıfat",
+    "word": "unavený",
+    "meaning": "yorgun"
+  },
+  {
+    "level": "A2",
+    "type": "Sıfat",
+    "word": "nemocný",
+    "meaning": "hasta"
+  },
+  {
+    "level": "A2",
+    "type": "Sıfat",
+    "word": "zdravý",
+    "meaning": "sağlıklı"
+  },
+  {
+    "level": "A2",
+    "type": "Sıfat",
+    "word": "volný",
+    "meaning": "boş; serbest"
+  },
+  {
+    "level": "A2",
+    "type": "Sıfat",
+    "word": "plný",
+    "meaning": "dolu"
+  },
+  {
+    "level": "A2",
+    "type": "Sıfat",
+    "word": "blízký",
+    "meaning": "yakın"
+  },
+  {
+    "level": "A2",
+    "type": "Sıfat",
+    "word": "vzdálený",
+    "meaning": "uzak"
+  },
+  {
+    "level": "A2",
+    "type": "Sıfat",
+    "word": "bezpečný",
+    "meaning": "güvenli"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "potřebovat",
+    "meaning": "ihtiyaç duymak"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "pomáhat",
+    "meaning": "yardım etmek"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "čekat",
+    "meaning": "beklemek"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "hledat",
+    "meaning": "aramak"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "najít",
+    "meaning": "bulmak"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "koupit",
+    "meaning": "satın almak"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "prodávat",
+    "meaning": "satmak"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "cestovat",
+    "meaning": "seyahat etmek"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "přijít",
+    "meaning": "gelmek"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "odejít",
+    "meaning": "ayrılmak"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "začít",
+    "meaning": "başlamak"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "skončit",
+    "meaning": "bitirmek"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "zkusit",
+    "meaning": "denemek"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "ptát se",
+    "meaning": "sormak"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "odpovědět",
+    "meaning": "cevap vermek"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "pamatovat si",
+    "meaning": "hatırlamak"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "zapomenout",
+    "meaning": "unutmak"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "zavolat",
+    "meaning": "telefon etmek"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "vařit",
+    "meaning": "yemek pişirmek"
+  },
+  {
+    "level": "A2",
+    "type": "Fiil",
+    "word": "otevřít",
+    "meaning": "açmak"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "rozhodnutí",
+    "meaning": "karar"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "výsledek",
+    "meaning": "sonuç"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "možnost",
+    "meaning": "olasılık; imkân"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "důvod",
+    "meaning": "neden"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "vztah",
+    "meaning": "ilişki"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "společnost",
+    "meaning": "toplum; şirket"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "prostředí",
+    "meaning": "çevre; ortam"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "vzdělání",
+    "meaning": "eğitim"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "podmínka",
+    "meaning": "koşul"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "událost",
+    "meaning": "olay"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "zpráva",
+    "meaning": "haber; rapor"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "výhoda",
+    "meaning": "avantaj"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "nevýhoda",
+    "meaning": "dezavantaj"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "změna",
+    "meaning": "değişim"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "zákon",
+    "meaning": "yasa"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "zájem",
+    "meaning": "ilgi"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "povinnost",
+    "meaning": "yükümlülük"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "úroveň",
+    "meaning": "düzey"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "chování",
+    "meaning": "davranış"
+  },
+  {
+    "level": "B1",
+    "type": "İsim",
+    "word": "řešení",
+    "meaning": "çözüm"
+  },
+  {
+    "level": "B1",
+    "type": "Sıfat",
+    "word": "samostatný",
+    "meaning": "bağımsız"
+  },
+  {
+    "level": "B1",
+    "type": "Sıfat",
+    "word": "společný",
+    "meaning": "ortak"
+  },
+  {
+    "level": "B1",
+    "type": "Sıfat",
+    "word": "odlišný",
+    "meaning": "farklı"
+  },
+  {
+    "level": "B1",
+    "type": "Sıfat",
+    "word": "podobný",
+    "meaning": "benzer"
+  },
+  {
+    "level": "B1",
+    "type": "Sıfat",
+    "word": "dostupný",
+    "meaning": "erişilebilir"
+  },
+  {
+    "level": "B1",
+    "type": "Sıfat",
+    "word": "obvyklý",
+    "meaning": "alışılmış"
+  },
+  {
+    "level": "B1",
+    "type": "Sıfat",
+    "word": "úspěšný",
+    "meaning": "başarılı"
+  },
+  {
+    "level": "B1",
+    "type": "Sıfat",
+    "word": "vhodný",
+    "meaning": "uygun"
+  },
+  {
+    "level": "B1",
+    "type": "Sıfat",
+    "word": "přesný",
+    "meaning": "kesin; doğru"
+  },
+  {
+    "level": "B1",
+    "type": "Sıfat",
+    "word": "zodpovědný",
+    "meaning": "sorumlu"
+  },
+  {
+    "level": "B1",
+    "type": "Sıfat",
+    "word": "potřebný",
+    "meaning": "gerekli"
+  },
+  {
+    "level": "B1",
+    "type": "Sıfat",
+    "word": "užitečný",
+    "meaning": "yararlı"
+  },
+  {
+    "level": "B1",
+    "type": "Sıfat",
+    "word": "složitý",
+    "meaning": "karmaşık"
+  },
+  {
+    "level": "B1",
+    "type": "Sıfat",
+    "word": "veřejný",
+    "meaning": "kamusal"
+  },
+  {
+    "level": "B1",
+    "type": "Sıfat",
+    "word": "soukromý",
+    "meaning": "özel"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "rozhodnout se",
+    "meaning": "karar vermek"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "vysvětlit",
+    "meaning": "açıklamak"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "popsat",
+    "meaning": "betimlemek"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "porovnat",
+    "meaning": "karşılaştırmak"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "zlepšit",
+    "meaning": "iyileştirmek"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "změnit",
+    "meaning": "değiştirmek"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "záviset",
+    "meaning": "bağlı olmak"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "dosáhnout",
+    "meaning": "ulaşmak; elde etmek"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "využít",
+    "meaning": "yararlanmak"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "připravit",
+    "meaning": "hazırlamak"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "navrhnout",
+    "meaning": "önermek"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "zjistit",
+    "meaning": "öğrenmek; tespit etmek"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "souhlasit",
+    "meaning": "aynı fikirde olmak"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "odmítnout",
+    "meaning": "reddetmek"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "účastnit se",
+    "meaning": "katılmak"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "zabývat se",
+    "meaning": "ilgilenmek"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "považovat",
+    "meaning": "saymak; kabul etmek"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "podporovat",
+    "meaning": "desteklemek"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "zabránit",
+    "meaning": "engellemek"
+  },
+  {
+    "level": "B1",
+    "type": "Fiil",
+    "word": "umožnit",
+    "meaning": "mümkün kılmak"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "předpoklad",
+    "meaning": "varsayım"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "důsledek",
+    "meaning": "sonuç"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "souvislost",
+    "meaning": "bağlantı"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "přístup",
+    "meaning": "yaklaşım; erişim"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "opatření",
+    "meaning": "önlem"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "výzkum",
+    "meaning": "araştırma"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "důkaz",
+    "meaning": "kanıt"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "závěr",
+    "meaning": "sonuç; çıkarım"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "příčina",
+    "meaning": "sebep"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "prostředek",
+    "meaning": "araç"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "rozvoj",
+    "meaning": "gelişim"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "význam",
+    "meaning": "anlam; önem"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "odpovědnost",
+    "meaning": "sorumluluk"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "názor",
+    "meaning": "görüş"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "hospodářství",
+    "meaning": "ekonomi"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "obyvatelstvo",
+    "meaning": "nüfus"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "zdroj",
+    "meaning": "kaynak"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "podpora",
+    "meaning": "destek"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "účinek",
+    "meaning": "etki"
+  },
+  {
+    "level": "B2",
+    "type": "İsim",
+    "word": "obor",
+    "meaning": "alan"
+  },
+  {
+    "level": "B2",
+    "type": "Sıfat",
+    "word": "významný",
+    "meaning": "önemli; kayda değer"
+  },
+  {
+    "level": "B2",
+    "type": "Sıfat",
+    "word": "současný",
+    "meaning": "güncel; mevcut"
+  },
+  {
+    "level": "B2",
+    "type": "Sıfat",
+    "word": "předchozí",
+    "meaning": "önceki"
+  },
+  {
+    "level": "B2",
+    "type": "Sıfat",
+    "word": "následující",
+    "meaning": "sonraki"
+  },
+  {
+    "level": "B2",
+    "type": "Sıfat",
+    "word": "účinný",
+    "meaning": "etkili"
+  },
+  {
+    "level": "B2",
+    "type": "Sıfat",
+    "word": "závislý",
+    "meaning": "bağımlı"
+  },
+  {
+    "level": "B2",
+    "type": "Sıfat",
+    "word": "nezbytný",
+    "meaning": "zorunlu; gerekli"
+  },
+  {
+    "level": "B2",
+    "type": "Sıfat",
+    "word": "pravděpodobný",
+    "meaning": "olası"
+  },
+  {
+    "level": "B2",
+    "type": "Sıfat",
+    "word": "přiměřený",
+    "meaning": "makul; uygun"
+  },
+  {
+    "level": "B2",
+    "type": "Sıfat",
+    "word": "důsledný",
+    "meaning": "tutarlı"
+  },
+  {
+    "level": "B2",
+    "type": "Sıfat",
+    "word": "vědecký",
+    "meaning": "bilimsel"
+  },
+  {
+    "level": "B2",
+    "type": "Sıfat",
+    "word": "právní",
+    "meaning": "hukuki"
+  },
+  {
+    "level": "B2",
+    "type": "Sıfat",
+    "word": "sociální",
+    "meaning": "sosyal"
+  },
+  {
+    "level": "B2",
+    "type": "Sıfat",
+    "word": "rozsáhlý",
+    "meaning": "geniş kapsamlı"
+  },
+  {
+    "level": "B2",
+    "type": "Sıfat",
+    "word": "zřejmý",
+    "meaning": "açık; belli"
+  },
+  {
+    "level": "B2",
+    "type": "Fiil",
+    "word": "prokázat",
+    "meaning": "kanıtlamak"
+  },
+  {
+    "level": "B2",
+    "type": "Fiil",
+    "word": "předpokládat",
+    "meaning": "varsaymak"
+  },
+  {
+    "level": "B2",
+    "type": "Fiil",
+    "word": "ovlivnit",
+    "meaning": "etkilemek"
+  },
+  {
+    "level": "B2",
+    "type": "Fiil",
+    "word": "zahrnovat",
+    "meaning": "içermek"
+  },
+  {
+    "level": "B2",
+    "type": "Fiil",
+    "word": "vyžadovat",
+    "meaning": "gerektirmek"
+  },
+  {
+    "level": "B2",
+    "type": "Fiil",
+    "word": "posoudit",
+    "meaning": "değerlendirmek"
+  },
+  {
+    "level": "B2",
+    "type": "Fiil",
+    "word": "získat",
+    "meaning": "elde etmek"
+  },
+  {
+    "level": "B2",
+    "type": "Fiil",
+    "word": "přispět",
+    "meaning": "katkıda bulunmak"
+  },
+  {
+    "level": "B2",
+    "type": "Fiil",
+    "word": "srovnávat",
+    "meaning": "karşılaştırmak"
+  },
+  {
+    "level": "B2",
+    "type": "Fiil",
+    "word": "zohlednit",
+    "meaning": "dikkate almak"
+  },
+  {
+    "level": "B2",
+    "type": "Fiil",
+    "word": "upozornit",
+    "meaning": "uyarmak; dikkat çekmek"
+  },
+  {
+    "level": "B2",
+    "type": "Fiil",
+    "word": "vyskytnout se",
+    "meaning": "ortaya çıkmak"
+  },
+  {
+    "level": "B2",
+    "type": "Fiil",
+    "word": "vypořádat se",
+    "meaning": "başa çıkmak"
+  },
+  {
+    "level": "B2",
+    "type": "Fiil",
+    "word": "vyplývat",
+    "meaning": "sonuç olarak çıkmak"
+  },
+  {
+    "level": "B2",
+    "type": "Fiil",
+    "word": "přesvědčit",
+    "meaning": "ikna etmek"
+  },
+  {
+    "level": "C1",
+    "type": "İsim",
+    "word": "analýza",
+    "meaning": "analiz"
+  },
+  {
+    "level": "C1",
+    "type": "İsim",
+    "word": "hypotéza",
+    "meaning": "hipotez"
+  },
+  {
+    "level": "C1",
+    "type": "İsim",
+    "word": "interpretace",
+    "meaning": "yorum"
+  },
+  {
+    "level": "C1",
+    "type": "İsim",
+    "word": "argument",
+    "meaning": "argüman"
+  },
+  {
+    "level": "C1",
+    "type": "İsim",
+    "word": "souvislost",
+    "meaning": "ilişki; bağlantı"
+  },
+  {
+    "level": "C1",
+    "type": "İsim",
+    "word": "přesvědčení",
+    "meaning": "inanç; kanaat"
+  },
+  {
+    "level": "C1",
+    "type": "İsim",
+    "word": "stanovisko",
+    "meaning": "tutum; görüş"
+  },
+  {
+    "level": "C1",
+    "type": "İsim",
+    "word": "okolnost",
+    "meaning": "koşul; durum"
+  },
+  {
+    "level": "C1",
+    "type": "İsim",
+    "word": "rozpor",
+    "meaning": "çelişki"
+  },
+  {
+    "level": "C1",
+    "type": "İsim",
+    "word": "omezení",
+    "meaning": "sınırlama"
+  },
+  {
+    "level": "C1",
+    "type": "İsim",
+    "word": "vyhodnocení",
+    "meaning": "değerlendirme"
+  },
+  {
+    "level": "C1",
+    "type": "İsim",
+    "word": "spolehlivost",
+    "meaning": "güvenilirlik"
+  },
+  {
+    "level": "C1",
+    "type": "İsim",
+    "word": "platnost",
+    "meaning": "geçerlilik"
+  },
+  {
+    "level": "C1",
+    "type": "İsim",
+    "word": "zjištění",
+    "meaning": "bulgu"
+  },
+  {
+    "level": "C1",
+    "type": "İsim",
+    "word": "nejistota",
+    "meaning": "belirsizlik"
+  },
+  {
+    "level": "C1",
+    "type": "Sıfat",
+    "word": "zásadní",
+    "meaning": "temel; kritik"
+  },
+  {
+    "level": "C1",
+    "type": "Sıfat",
+    "word": "přesvědčivý",
+    "meaning": "ikna edici"
+  },
+  {
+    "level": "C1",
+    "type": "Sıfat",
+    "word": "opodstatněný",
+    "meaning": "gerekçeli"
+  },
+  {
+    "level": "C1",
+    "type": "Sıfat",
+    "word": "příslušný",
+    "meaning": "ilgili; yetkili"
+  },
+  {
+    "level": "C1",
+    "type": "Sıfat",
+    "word": "srovnatelný",
+    "meaning": "karşılaştırılabilir"
+  },
+  {
+    "level": "C1",
+    "type": "Sıfat",
+    "word": "jednoznačný",
+    "meaning": "kesin; tek anlamlı"
+  },
+  {
+    "level": "C1",
+    "type": "Sıfat",
+    "word": "závažný",
+    "meaning": "ciddi"
+  },
+  {
+    "level": "C1",
+    "type": "Sıfat",
+    "word": "komplexní",
+    "meaning": "kapsamlı"
+  },
+  {
+    "level": "C1",
+    "type": "Sıfat",
+    "word": "předběžný",
+    "meaning": "ön; geçici"
+  },
+  {
+    "level": "C1",
+    "type": "Sıfat",
+    "word": "odůvodněný",
+    "meaning": "gerekçelendirilmiş"
+  },
+  {
+    "level": "C1",
+    "type": "Fiil",
+    "word": "analyzovat",
+    "meaning": "analiz etmek"
+  },
+  {
+    "level": "C1",
+    "type": "Fiil",
+    "word": "interpretovat",
+    "meaning": "yorumlamak"
+  },
+  {
+    "level": "C1",
+    "type": "Fiil",
+    "word": "odůvodnit",
+    "meaning": "gerekçelendirmek"
+  },
+  {
+    "level": "C1",
+    "type": "Fiil",
+    "word": "zdůraznit",
+    "meaning": "vurgulamak"
+  },
+  {
+    "level": "C1",
+    "type": "Fiil",
+    "word": "poukázat",
+    "meaning": "dikkat çekmek"
+  },
+  {
+    "level": "C1",
+    "type": "Fiil",
+    "word": "přezkoumat",
+    "meaning": "incelemek"
+  },
+  {
+    "level": "C1",
+    "type": "Fiil",
+    "word": "vyhodnotit",
+    "meaning": "değerlendirmek"
+  },
+  {
+    "level": "C1",
+    "type": "Fiil",
+    "word": "formulovat",
+    "meaning": "ifade etmek"
+  },
+  {
+    "level": "C1",
+    "type": "Fiil",
+    "word": "prohloubit",
+    "meaning": "derinleştirmek"
+  },
+  {
+    "level": "C1",
+    "type": "Fiil",
+    "word": "zprostředkovat",
+    "meaning": "aracılık etmek"
+  },
+  {
+    "level": "C2",
+    "type": "İsim",
+    "word": "úskalí",
+    "meaning": "güçlük; tuzak"
+  },
+  {
+    "level": "C2",
+    "type": "İsim",
+    "word": "rozmanitost",
+    "meaning": "çeşitlilik"
+  },
+  {
+    "level": "C2",
+    "type": "İsim",
+    "word": "pohnutka",
+    "meaning": "güdü"
+  },
+  {
+    "level": "C2",
+    "type": "İsim",
+    "word": "východisko",
+    "meaning": "çıkış noktası"
+  },
+  {
+    "level": "C2",
+    "type": "İsim",
+    "word": "nadhled",
+    "meaning": "geniş bakış açısı"
+  },
+  {
+    "level": "C2",
+    "type": "İsim",
+    "word": "souhra",
+    "meaning": "uyumlu iş birliği"
+  },
+  {
+    "level": "C2",
+    "type": "İsim",
+    "word": "předpojatost",
+    "meaning": "önyargı"
+  },
+  {
+    "level": "C2",
+    "type": "İsim",
+    "word": "neúměrnost",
+    "meaning": "orantısızlık"
+  },
+  {
+    "level": "C2",
+    "type": "İsim",
+    "word": "věrohodnost",
+    "meaning": "inandırıcılık"
+  },
+  {
+    "level": "C2",
+    "type": "İsim",
+    "word": "soudržnost",
+    "meaning": "bağlılık; tutarlılık"
+  },
+  {
+    "level": "C2",
+    "type": "Sıfat",
+    "word": "nezpochybnitelný",
+    "meaning": "tartışılmaz"
+  },
+  {
+    "level": "C2",
+    "type": "Sıfat",
+    "word": "pronikavý",
+    "meaning": "keskin; derin"
+  },
+  {
+    "level": "C2",
+    "type": "Sıfat",
+    "word": "nezanedbatelný",
+    "meaning": "ihmal edilemez"
+  },
+  {
+    "level": "C2",
+    "type": "Sıfat",
+    "word": "příznačný",
+    "meaning": "ayırt edici"
+  },
+  {
+    "level": "C2",
+    "type": "Sıfat",
+    "word": "svérázný",
+    "meaning": "kendine özgü"
+  },
+  {
+    "level": "C2",
+    "type": "Sıfat",
+    "word": "důmyslný",
+    "meaning": "ustaca tasarlanmış"
+  },
+  {
+    "level": "C2",
+    "type": "Sıfat",
+    "word": "rozporuplný",
+    "meaning": "çelişkili"
+  },
+  {
+    "level": "C2",
+    "type": "Sıfat",
+    "word": "podnětný",
+    "meaning": "düşündürücü"
+  },
+  {
+    "level": "C2",
+    "type": "Sıfat",
+    "word": "nevyhnutelný",
+    "meaning": "kaçınılmaz"
+  },
+  {
+    "level": "C2",
+    "type": "Sıfat",
+    "word": "nesporný",
+    "meaning": "tartışmasız"
+  },
+  {
+    "level": "C2",
+    "type": "Fiil",
+    "word": "zpochybnit",
+    "meaning": "sorgulamak"
+  },
+  {
+    "level": "C2",
+    "type": "Fiil",
+    "word": "vymezit",
+    "meaning": "sınırlarını belirlemek"
+  },
+  {
+    "level": "C2",
+    "type": "Fiil",
+    "word": "podnítit",
+    "meaning": "teşvik etmek"
+  },
+  {
+    "level": "C2",
+    "type": "Fiil",
+    "word": "upřesnit",
+    "meaning": "kesinleştirmek"
+  },
+  {
+    "level": "C2",
+    "type": "Fiil",
+    "word": "odůvodňovat",
+    "meaning": "gerekçelendirmek"
+  },
+  {
+    "level": "C2",
+    "type": "Fiil",
+    "word": "usuzovat",
+    "meaning": "çıkarımda bulunmak"
+  },
+  {
+    "level": "C2",
+    "type": "Fiil",
+    "word": "překlenout",
+    "meaning": "üstesinden gelmek"
+  },
+  {
+    "level": "C2",
+    "type": "Fiil",
+    "word": "prolínat se",
+    "meaning": "iç içe geçmek"
+  },
+  {
+    "level": "C2",
+    "type": "Fiil",
+    "word": "přehodnotit",
+    "meaning": "yeniden değerlendirmek"
+  },
+  {
+    "level": "C2",
+    "type": "Fiil",
+    "word": "ztotožnit se",
+    "meaning": "benimsemek"
+  }
+]
