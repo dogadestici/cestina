@@ -1,0 +1,246 @@
+{
+  "questions": [
+    {
+      "prompt": "Co čte Petr? (knihu / Petr / čte) Nötr cevap oluştur.",
+      "answer": "Petr čte knihu."
+    },
+    {
+      "prompt": "Kdo čte tu knihu? (Petr / tu knihu / čte) Özneyi sona al.",
+      "answer": "Tu knihu čte Petr."
+    },
+    {
+      "prompt": "Kdy přijde Jana? (zítra / přijde / Jana) Zamanı sona al.",
+      "answer": "Jana přijde zítra."
+    },
+    {
+      "prompt": "Studentku pozval profesor. Davet eden kim?",
+      "answer": "profesor",
+      "options": [
+        "studentka",
+        "profesor",
+        "belirsiz"
+      ]
+    },
+    {
+      "prompt": "Açık özne gerekmeyen biçimi seç.",
+      "answer": "Studuji matematiku.",
+      "options": [
+        "Studuji matematiku.",
+        "Já matematiku studuji.",
+        "Studuje matematiku. (Ben okuyorum.)"
+      ]
+    },
+    {
+      "prompt": "Yalnız Jana makaleyi okudu.",
+      "answer": "Jen Jana četla článek.",
+      "options": [
+        "Jana četla jen článek.",
+        "Jen Jana četla článek.",
+        "Jana také četla článek."
+      ]
+    },
+    {
+      "prompt": "Jana yalnızca makaleyi okudu (başka bir şeyi değil). Jen sözcüğünü yerleştir: Jana četla článek.",
+      "answer": "Jana četla jen článek."
+    },
+    {
+      "prompt": "Kelime grubunu düzelt: laboratoři / nové / v",
+      "answer": "v nové laboratoři"
+    },
+    {
+      "prompt": "výsledek / experimentu : İsim tamlamasını kur (deneyin sonucu).",
+      "answer": "výsledek experimentu"
+    },
+    {
+      "prompt": "“Kim geldi?” sorusuna özneyi sona alarak cevap ver: (přišel / nový student).",
+      "answer": "Přišel nový student."
+    },
+    {
+      "prompt": "Dnes ___ učím česky.",
+      "answer": "se",
+      "options": [
+        "se",
+        "si",
+        "ho"
+      ]
+    },
+    {
+      "prompt": "Moje mladší sestra ___ jmenuje Anna.",
+      "answer": "se",
+      "options": [
+        "si",
+        "se",
+        "mi"
+      ]
+    },
+    {
+      "prompt": "V nové knihovně ___ včera studovala. (jsem / se / ho)",
+      "answer": "jsem"
+    },
+    {
+      "prompt": "Učím česky. (se ekleyerek “Çekçe öğreniyorum” anlamına getir.)",
+      "answer": "Učím se česky."
+    },
+    {
+      "prompt": "Düzelt: Se učím každý den. İlk öge fiil olsun.",
+      "answer": "Učím se každý den."
+    },
+    {
+      "prompt": "Düzelt: Můj se nový kolega jmenuje Jan.",
+      "answer": "Můj nový kolega se jmenuje Jan."
+    },
+    {
+      "prompt": "Dün bana yardım etti: Včera ___ pomohl. (mi / mě)",
+      "answer": "mi"
+    },
+    {
+      "prompt": "Bu senin için: Je to pro ___. (ti / tebe)",
+      "answer": "tebe"
+    },
+    {
+      "prompt": "Onun hakkında konuşuyorum (erkek): Mluvím o ___. (ho / něm)",
+      "answer": "něm"
+    },
+    {
+      "prompt": "“Bana yardım etti, sana değil.” İlk sözcük vurgulu zamir olsun: ___ Petr pomohl, tobě ne. (Mi / Mně)",
+      "answer": "Mně"
+    },
+    {
+      "prompt": "Sırala: Včera / ho / mu / jsem / dal.",
+      "answer": "Včera jsem mu ho dal."
+    },
+    {
+      "prompt": "Sırala: Dnes / ho / si / jsem / koupila.",
+      "answer": "Dnes jsem si ho koupila."
+    },
+    {
+      "prompt": "Sırala: Petr / to / by / mi / vysvětlil.",
+      "answer": "Petr by mi to vysvětlil."
+    },
+    {
+      "prompt": "Düzelt: Dnes jsem to mu řekla.",
+      "answer": "Dnes jsem mu to řekla."
+    },
+    {
+      "prompt": "Düzelt: On je mi to řekl.",
+      "answer": "On mi to řekl."
+    },
+    {
+      "prompt": "Düzelt: Dnes jsem konečně mu to řekla. Dnes başta kalsın, konečně fiilden önce olsun.",
+      "answer": "Dnes jsem mu to konečně řekla."
+    },
+    {
+      "prompt": "Ty, geçmiş: Včera ___ učil. (jsi se / ses / sis)",
+      "answer": "ses"
+    },
+    {
+      "prompt": "Ty, geçmiş: Co ___ koupila? (ses / sis / jsi)",
+      "answer": "sis"
+    },
+    {
+      "prompt": "Ty, koşul: Kdy by ___ vrátil? (ses / sis)",
+      "answer": "ses"
+    },
+    {
+      "prompt": "Tamamla: Kdyby ___ učila, rozuměla bys tomu. (ses / sis / se)",
+      "answer": "ses"
+    },
+    {
+      "prompt": "Soru oluştur. Kdy başta: (četl / ho / jsi / kdy)",
+      "answer": "Kdy jsi ho četl?"
+    },
+    {
+      "prompt": "Soru oluştur. Komu başta: (poslala / to / jsi / komu)",
+      "answer": "Komu jsi to poslala?"
+    },
+    {
+      "prompt": "Olumsuz yap: Včera jsem ho viděla.",
+      "answer": "Včera jsem ho neviděla."
+    },
+    {
+      "prompt": "Düzelt: Nikdo mi pomohl. (Kimse bana yardım etmedi.)",
+      "answer": "Nikdo mi nepomohl."
+    },
+    {
+      "prompt": "Olumsuz emir yap: Dávej mu to.",
+      "answer": "Nedávej mu to."
+    },
+    {
+      "prompt": "Sırala: Dobře / rozmysli / to / si.",
+      "answer": "Dobře si to rozmysli."
+    },
+    {
+      "prompt": "Düzelt: Vím, že učíš se česky.",
+      "answer": "Vím, že se učíš česky."
+    },
+    {
+      "prompt": "Sırala: Řekla mi, že / viděla / ho.",
+      "answer": "Řekla mi, že ho viděla."
+    },
+    {
+      "prompt": "Düzelt: Nevím, jestli řekne mi to.",
+      "answer": "Nevím, jestli mi to řekne."
+    },
+    {
+      "prompt": "Sırala: Když / ho / jsem / viděla, pozdravila / ho / jsem.",
+      "answer": "Když jsem ho viděla, pozdravila jsem ho."
+    },
+    {
+      "prompt": "Akademik cümle: (V této práci / se / zabýváme / geometrií prostoru). Doğal dizilimle yaz.",
+      "answer": "V této práci se zabýváme geometrií prostoru."
+    },
+    {
+      "prompt": "Akademik cümle: (Z uvedených předpokladů / odvodili / jsme / nový vztah).",
+      "answer": "Z uvedených předpokladů jsme odvodili nový vztah."
+    },
+    {
+      "prompt": "Mastar yapısı: (Dnes / musím / učit / se). Se ikinci konumda olsun.",
+      "answer": "Dnes se musím učit."
+    },
+    {
+      "prompt": "Sırala: (Dnes / vysvětlit / chci / to / ti). Dnes başta, mastar sonda.",
+      "answer": "Dnes ti to chci vysvětlit."
+    },
+    {
+      "prompt": "Hangisi standart isimleşmiş biçim?",
+      "answer": "Petrovo učení se",
+      "options": [
+        "Petrovo se učení",
+        "Petrovo učení se"
+      ]
+    },
+    {
+      "prompt": "Resmî -li biçimine çevir: Pokud bude čas, přijdu.",
+      "answer": "Bude-li čas, přijdu."
+    },
+    {
+      "prompt": "Düzelt: Vím, co chceš mi říct. Kısa zamir ikinci konumda olsun.",
+      "answer": "Vím, co mi chceš říct."
+    },
+    {
+      "prompt": "Tamamla: Chci, aby ___ odpočinula. (2. tekil, odpočinout si)",
+      "answer": "sis"
+    },
+    {
+      "prompt": "Sırala: (Včera / to / mi / by / řekl). Včera başta olsun.",
+      "answer": "Včera by mi to řekl."
+    },
+    {
+      "prompt": "Hangisi “Petr de bunu biliyor” demektir?",
+      "answer": "Také Petr to ví.",
+      "options": [
+        "Také Petr to ví.",
+        "Jen Petr to ví.",
+        "Petr ví jen to."
+      ]
+    },
+    {
+      "prompt": "Düzelt: V další části zaměříme se na stabilitu řešení.",
+      "answer": "V další části se zaměříme na stabilitu řešení."
+    },
+    {
+      "prompt": "Çevir: Dün bunu ona söylemedim. (Kadın konuşmacı, ona = erkek, říct kullan.)",
+      "answer": "Včera jsem mu to neřekla."
+    }
+  ]
+}

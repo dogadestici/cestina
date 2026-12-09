@@ -1,0 +1,348 @@
+{
+  "questions": [
+    {
+      "prompt": "Já (žena) ______ studovala v Brně.",
+      "answer": "bych",
+      "options": [
+        "bys",
+        "bych",
+        "byste",
+        "by"
+      ]
+    },
+    {
+      "prompt": "My (muži) ______ pracovali v laboratoři.",
+      "answer": "bychom",
+      "options": [
+        "bychom",
+        "by jsme",
+        "bys",
+        "bych"
+      ]
+    },
+    {
+      "prompt": "Eva by ______ (přijít).",
+      "answer": "přišla",
+      "options": [
+        "přišel",
+        "přišli",
+        "přišla",
+        "přijde"
+      ]
+    },
+    {
+      "prompt": "Děti by ______ venku.",
+      "answer": "hrály",
+      "options": [
+        "hráli",
+        "hrály",
+        "hrála",
+        "hrají"
+      ]
+    },
+    {
+      "prompt": "Ono by ______.",
+      "answer": "spalo",
+      "options": [
+        "spalo",
+        "spal",
+        "spala",
+        "spali"
+      ]
+    },
+    {
+      "prompt": "Pane doktore, ______ byste mi pomoci?",
+      "answer": "Mohl",
+      "options": [
+        "Mohli",
+        "Mohla",
+        "Mohl",
+        "Může"
+      ]
+    },
+    {
+      "prompt": "Ben (kadın) gitmezdim: ______ bych.",
+      "answer": "Nešla",
+      "options": [
+        "Nešla",
+        "Nešel",
+        "Nejde",
+        "Nebych šla"
+      ]
+    },
+    {
+      "prompt": "Ty (muž) ______ doma. (být, koşul kipi)",
+      "answer": "Byl bys doma.",
+      "alternatives": [
+        "byl bys"
+      ]
+    },
+    {
+      "prompt": "Studentky ______ článek. (napsat, koşul kipi)",
+      "answer": "Studentky by napsaly článek.",
+      "alternatives": [
+        "by napsaly"
+      ]
+    },
+    {
+      "prompt": "Şu cümleyi olumsuz yap: Chtěla bych odejít.",
+      "answer": "Nechtěla bych odejít."
+    },
+    {
+      "prompt": "Zítra / bych / se / učila / doma. Sözcükleri nötr sıraya koy.",
+      "answer": "Zítra bych se učila doma."
+    },
+    {
+      "prompt": "Co ______ koupil? (ty, muž, si)",
+      "answer": "by sis",
+      "options": [
+        "bys si",
+        "by sis",
+        "by jsi si",
+        "bych si"
+      ]
+    },
+    {
+      "prompt": "Kdy ______ vrátila? (ty, žena, se)",
+      "answer": "Kdy by ses vrátila?",
+      "alternatives": [
+        "by ses"
+      ]
+    },
+    {
+      "prompt": "Dala / bych / mu / ji. (Nötr sıraya koy.)",
+      "answer": "Dala bych mu ji."
+    },
+    {
+      "prompt": "Kibar rica: Pošlete mi prosím data. (moci, erkek muhatap)",
+      "answer": "Mohl byste mi prosím poslat data?"
+    },
+    {
+      "prompt": "Tavsiye: Ty (žena) ______ více spát. (mít)",
+      "answer": "měla bys"
+    },
+    {
+      "prompt": "My (smíšená skupina) ______ požádat o grant. (chtít)",
+      "answer": "chtěli bychom"
+    },
+    {
+      "prompt": "Nemusím tam chodit. (já, žena, koşul kipine çevir.)",
+      "answer": "Nemusela bych tam chodit."
+    },
+    {
+      "prompt": "Hata düzelt: Mohla bych studovala v Praze.",
+      "answer": "Mohla bych studovat v Praze."
+    },
+    {
+      "prompt": "Rád / bych / si / ho / přečetl. (Nötr sıraya koy.)",
+      "answer": "Rád bych si ho přečetl."
+    },
+    {
+      "prompt": "______ budeš mít zítra čas, zavolej mi. (açık koşul: kdyby / pokud)",
+      "answer": "Pokud"
+    },
+    {
+      "prompt": "Kdybych ______ více času, četla bych. (mít, žena)",
+      "answer": "měla"
+    },
+    {
+      "prompt": "______ přišel, byli bychom rádi. (ty, muž)",
+      "answer": "Kdybys"
+    },
+    {
+      "prompt": "______ se změnily podmínky, upravili bychom model. (3. şahıs)",
+      "answer": "Kdyby"
+    },
+    {
+      "prompt": "______ měli peníze, koupili bychom přístroj. (my)",
+      "answer": "Kdybychom"
+    },
+    {
+      "prompt": "Hata düzelt: Kdyby bych měla čas, četla bych.",
+      "answer": "Kdybych měla čas, četla bych."
+    },
+    {
+      "prompt": "Hata düzelt: Kdyby budeš mít čas, zavolej. (açık gelecek)",
+      "answer": "Pokud budeš mít čas, zavolej."
+    },
+    {
+      "prompt": "Jestli přijdeš, ukážu ti knihovnu. Yan cümleyi sona taşı.",
+      "answer": "Ukážu ti knihovnu, jestli přijdeš."
+    },
+    {
+      "prompt": "Nemám čas, proto nečtu. (já, muž, varsayımsal koşul)",
+      "answer": "Kdybych měl čas, četl bych."
+    },
+    {
+      "prompt": "Kdyby ses učil, ______ bys zkoušku. (složit)",
+      "answer": "složil"
+    },
+    {
+      "prompt": "Kdybych včera ______ (vědět, žena), přišla bych dřív.",
+      "answer": "věděla"
+    },
+    {
+      "prompt": "Nedokončila jsem úkol, proto jsem neodešla. (geçmişe dönük koşul)",
+      "answer": "Kdybych dokončila úkol, odešla bych."
+    },
+    {
+      "prompt": "Byl bych napsal. (özneyi Eva yap.)",
+      "answer": "Eva by byla napsala."
+    },
+    {
+      "prompt": "My (muži) ______ bychom ______ (být + přijít, açık geçmiş koşul).",
+      "answer": "byli / přišli",
+      "alternatives": [
+        "byli; přišli"
+      ]
+    },
+    {
+      "prompt": "Kdybych se dřív učila česky, dnes bych ______ lépe. (mluvit, žena)",
+      "answer": "mluvila"
+    },
+    {
+      "prompt": "Kdybych uměl česky, včera bych ______ přednášce. (rozumět, muž)",
+      "answer": "rozuměl"
+    },
+    {
+      "prompt": "Kdybych to včera věděla, přišla bych dřív. (seyrek açık geçmiş koşul biçimine dönüştür.)",
+      "answer": "Kdybych to včera byla věděla, byla bych přišla dřív."
+    },
+    {
+      "prompt": "Kdybych měla čas, ______ bych dopis. (süreç: psát / napsat)",
+      "answer": "psala"
+    },
+    {
+      "prompt": "Kdybych měla čas, ______ bych celý dopis. (tamamlanmış sonuç hedefi: psát / napsat)",
+      "answer": "napsala"
+    },
+    {
+      "prompt": "Türünü belirle: Kdybych to včera věděl, dnes bych nebyl překvapený.",
+      "answer": "Karma: geçmiş koşul → şimdiki sonuç."
+    },
+    {
+      "prompt": "Učím se, ______ uspěla. (já)",
+      "answer": "abych"
+    },
+    {
+      "prompt": "Chci, ______ přišel včas. (ty, muž)",
+      "answer": "abys"
+    },
+    {
+      "prompt": "Požádali nás, ______ zkontrolovali data. (my)",
+      "answer": "abychom"
+    },
+    {
+      "prompt": "Hata düzelt: Chci, aby přijdeš. (ty, žena)",
+      "answer": "Chci, abys přišla."
+    },
+    {
+      "prompt": "Připomněl mi, ______ si to zapsala. (já, žena)",
+      "answer": "abych"
+    },
+    {
+      "prompt": "Chci, ______ připravil. (ty, muž, se)",
+      "answer": "aby ses"
+    },
+    {
+      "prompt": "Pokud je funkce spojitá, můžeme použít větu. (-li ile yeniden yaz.)",
+      "answer": "Je-li funkce spojitá, můžeme použít větu."
+    },
+    {
+      "prompt": "Nemáš-li čas, napiš mi. (pokud ile yeniden yaz.)",
+      "answer": "Pokud nemáš čas, napiš mi."
+    },
+    {
+      "prompt": "______ kdyby pršelo, půjdu ven. (even if anlamı)",
+      "answer": "I"
+    },
+    {
+      "prompt": "Bez podpory bych to nezvládla. (kdyby ile, kadın konuşmacı)",
+      "answer": "Kdybych neměla podporu, nezvládla bych to."
+    },
+    {
+      "prompt": "My ______ navrhli nový postup.",
+      "answer": "bychom",
+      "options": [
+        "by jsme",
+        "bychom",
+        "bych",
+        "bys"
+      ]
+    },
+    {
+      "prompt": "Kdy ______ vrátil? (ty, muž, se)",
+      "answer": "by ses",
+      "options": [
+        "bys se",
+        "by jsi se",
+        "by ses",
+        "byste se"
+      ]
+    },
+    {
+      "prompt": "______ bude pršet, zůstaneme doma. (açık gelecek)",
+      "answer": "Pokud",
+      "options": [
+        "Pokud",
+        "Kdybych",
+        "Aby",
+        "Kdybys"
+      ]
+    },
+    {
+      "prompt": "Kdybych měla čas, ______ bych si knihu.",
+      "answer": "koupila",
+      "options": [
+        "koupím",
+        "koupila",
+        "koupil",
+        "koupit"
+      ]
+    },
+    {
+      "prompt": "Píšu Vám, ______ věděli o změně. (vy, grup)",
+      "answer": "abyste",
+      "options": [
+        "abych",
+        "abys",
+        "abyste",
+        "kdyby"
+      ]
+    },
+    {
+      "prompt": "Vypadal, ______ nespal.",
+      "answer": "jako by",
+      "options": [
+        "jakoby",
+        "jako by",
+        "aby",
+        "pokud"
+      ]
+    },
+    {
+      "prompt": "Metoda by ______ použita. (být)",
+      "answer": "byla"
+    },
+    {
+      "prompt": "Data by se ______ automaticky. (analyzovat)",
+      "answer": "analyzovala"
+    },
+    {
+      "prompt": "Hata düzelt: Bude li čas, přijdu.",
+      "answer": "Bude-li čas, přijdu."
+    },
+    {
+      "prompt": "Hata düzelt: Co bys si vybral?",
+      "answer": "Co by sis vybral?"
+    },
+    {
+      "prompt": "Cümleyi tamamla: Kdybych se dřív učila česky, dnes bych ______ (rozumět) lépe.",
+      "answer": "rozuměla"
+    },
+    {
+      "prompt": "Akademik varsayım: Pokud se podmínky změní, upravíme model. (varsayımsal koşula dönüştür.)",
+      "answer": "Kdyby se podmínky změnily, upravili bychom model."
+    }
+  ]
+}

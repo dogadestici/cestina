@@ -1,0 +1,210 @@
+{
+  "questions": [
+    {
+      "prompt": "Samimi tekil: ______ pomalu. (psát)",
+      "answer": "Piš",
+      "options": [
+        "Piš",
+        "Psaj",
+        "Píšeš",
+        "Pište"
+      ]
+    },
+    {
+      "prompt": "Kibar hitap: ______ prosím tady. (čekat)",
+      "answer": "Čekejte",
+      "options": [
+        "Čekej",
+        "Čekáte",
+        "Čekejte",
+        "Čekáme"
+      ]
+    },
+    {
+      "prompt": "Ortak öneri: ______ společně. (pracovat)",
+      "answer": "Pracujme",
+      "options": [
+        "Pracujeme",
+        "Pracujte",
+        "Pracuj",
+        "Pracujme"
+      ]
+    },
+    {
+      "prompt": "Samimi tekil: ______ vodu. (pít)",
+      "answer": "Pij",
+      "options": [
+        "Pij",
+        "Píj",
+        "Pije",
+        "Pijte"
+      ]
+    },
+    {
+      "prompt": "Kibar hitap: ______ první kapitolu. (číst)",
+      "answer": "Čtěte",
+      "options": [
+        "Čtite",
+        "Čtěte",
+        "Čti",
+        "Čtete"
+      ]
+    },
+    {
+      "prompt": "Samimi tekil: ______ mi pravdu. (říct)",
+      "answer": "Řekni",
+      "options": [
+        "Říkej",
+        "Řekneš",
+        "Řekni",
+        "Řekněte"
+      ]
+    },
+    {
+      "prompt": "Ortak öneri: ______ od začátku. (začít)",
+      "answer": "Začněme",
+      "options": [
+        "Začněme",
+        "Začnime",
+        "Začněte",
+        "Začínáme"
+      ]
+    },
+    {
+      "prompt": "Kibar hitap: ______ trpělivý. (být; erkeğe)",
+      "answer": "Buďte",
+      "options": [
+        "Jste",
+        "Buď",
+        "Býte",
+        "Buďte"
+      ]
+    },
+    {
+      "prompt": "Samimi tekil: ______ si knihu. (vzít si)",
+      "answer": "Vezmi",
+      "options": [
+        "Vezmeš",
+        "Vezmi",
+        "Vzít",
+        "Vezměte"
+      ]
+    },
+    {
+      "prompt": "Ortak öneri: ______ dveře. (otevřít)",
+      "answer": "Otevřeme",
+      "options": [
+        "Otevřime",
+        "Otevři",
+        "Otevřeme",
+        "Otevřete"
+      ]
+    },
+    {
+      "prompt": "Každý den ______ česky. (mluvit, ty)",
+      "answer": "mluv"
+    },
+    {
+      "prompt": "______ zde! (nekouřit, vy)",
+      "answer": "Nekuřte"
+    },
+    {
+      "prompt": "______ na termín! (nezapomenout, ty)",
+      "answer": "Nezapomeň"
+    },
+    {
+      "prompt": "______ si prosím. (sednout si, vy; boşluğa yalnız fiil)",
+      "answer": "Sedněte"
+    },
+    {
+      "prompt": "______ se na zkoušku. (připravit se, ty; yalnız fiil)",
+      "answer": "Připrav"
+    },
+    {
+      "prompt": "______ mi s úkolem. (pomoct, ty)",
+      "answer": "Pomoz"
+    },
+    {
+      "prompt": "______ sem autem. (přijet, vy)",
+      "answer": "Přijeďte"
+    },
+    {
+      "prompt": "______ do knihovny. (jít, ty)",
+      "answer": "Jdi"
+    },
+    {
+      "prompt": "______ ten článek do večera. (přečíst, vy)",
+      "answer": "Přečtěte"
+    },
+    {
+      "prompt": "______ se toho. (nebát se, ty; yalnız fiil)",
+      "answer": "Neboj"
+    },
+    {
+      "prompt": "ty → vy: Napiš mi zprávu.",
+      "answer": "Napište mi zprávu."
+    },
+    {
+      "prompt": "vy → my: Začněte znovu.",
+      "answer": "Začněme znovu."
+    },
+    {
+      "prompt": "Olumsuza çevir, verilen IPF fiili koru: Mluvte nahlas.",
+      "answer": "Nemluvte nahlas."
+    },
+    {
+      "prompt": "Dolaylı emre çevir (konuşan kadın): Řekl mi: „Počkej.“ → Řekl mi, ...",
+      "answer": "Řekl mi, abych počkala."
+    },
+    {
+      "prompt": "Hatayı düzelt: *Připrav se ho na zkoušku. (Kendin sınava hazırlan.)",
+      "answer": "Připrav se na zkoušku."
+    },
+    {
+      "prompt": "Hatayı düzelt: *Začnite od začátku. (vy)",
+      "answer": "Začněte od začátku."
+    },
+    {
+      "prompt": "Hatayı düzelt: *Dej to mi. (Nötr vurgu, iki kısa nesne zamiri.)",
+      "answer": "Dej mi to."
+    },
+    {
+      "prompt": "Doğru seçeneği seç: ______ se na výsledky. (vy, dívat se)",
+      "answer": "Dívejte",
+      "options": [
+        "Dívej",
+        "Dívejte",
+        "Díváte",
+        "Díváme"
+      ]
+    },
+    {
+      "prompt": "Doğru seçeneği seç: Ať ______ včas. (on, přijít)",
+      "answer": "přijde",
+      "options": [
+        "přijď",
+        "přijděte",
+        "přijde",
+        "přijít"
+      ]
+    },
+    {
+      "prompt": "Matematiksel metinde tamamla: ______ je G grupa. (G bir grup olsun.)",
+      "answer": "Nechť",
+      "options": [
+        "Nechť",
+        "Kéž by",
+        "Buďte",
+        "Abych"
+      ]
+    },
+    {
+      "prompt": "Kısa zamirlerle yaz: Dej (erkek kişiye, D) (eril nesneyi, A).",
+      "answer": "Dej mu ho."
+    },
+    {
+      "prompt": "Akademik üslup, my emir: ______ spojitou funkci f. (uvažovat)",
+      "answer": "Uvažujme"
+    }
+  ]
+}

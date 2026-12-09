@@ -1,0 +1,212 @@
+{
+  "questions": [
+    {
+      "prompt": "Student, ___ sedí u okna, čte. (který)",
+      "answer": "který"
+    },
+    {
+      "prompt": "Kniha, ___ leží na stole, je nová. (který)",
+      "answer": "která"
+    },
+    {
+      "prompt": "Město, ___ navštívíme, je krásné. (který)",
+      "answer": "které"
+    },
+    {
+      "prompt": "Profesor, ___ znám, učí fyziku. (který)",
+      "answer": "kterého"
+    },
+    {
+      "prompt": "Rovnici, ___ řeším, neznáš. (který)",
+      "answer": "kterou"
+    },
+    {
+      "prompt": "Vědci, ___ pracují v laboratoři, jsou zde. (který)",
+      "answer": "kteří"
+    },
+    {
+      "prompt": "Metody, ___ používáme, jsou nové. (který)",
+      "answer": "které"
+    },
+    {
+      "prompt": "Data, ___ máme, jsou přesná. (který)",
+      "answer": "která"
+    },
+    {
+      "prompt": "Kolegovi, ___ důvěřuji, jsem napsala. (který)",
+      "answer": "kterému"
+    },
+    {
+      "prompt": "Studentky, ___ přišly, čekají venku. (který)",
+      "answer": "které"
+    },
+    {
+      "prompt": "Člověk, bez ___ to nezvládnu, je tady. (který)",
+      "answer": "kterého"
+    },
+    {
+      "prompt": "Univerzita, na ___ studuji, je v Brně. (který)",
+      "answer": "které"
+    },
+    {
+      "prompt": "Univerzita, na ___ se hlásím, je v Brně. (který)",
+      "answer": "kterou"
+    },
+    {
+      "prompt": "Téma, o ___ mluvíme, je zajímavé. (který)",
+      "answer": "kterém"
+    },
+    {
+      "prompt": "Nástroj, s ___ pracuji, je přesný. (který)",
+      "answer": "kterým"
+    },
+    {
+      "prompt": "Muž, ___ přišel, je lékař. (jenž)",
+      "answer": "jenž"
+    },
+    {
+      "prompt": "Žena, ___ jsem viděla, je lékařka. (jenž)",
+      "answer": "již"
+    },
+    {
+      "prompt": "Vědci, ___ jsme pomohli, děkují. (jenž)",
+      "answer": "jimž"
+    },
+    {
+      "prompt": "Model, o ___ diskutujeme, je nový. (jenž)",
+      "answer": "němž"
+    },
+    {
+      "prompt": "Rovnice, s ___ pracujeme, je složitá. (jenž)",
+      "answer": "níž"
+    },
+    {
+      "prompt": "Autor, ___ knihu čtu, je známý. (iyelik)",
+      "answer": "jehož"
+    },
+    {
+      "prompt": "Autorka, ___ knihu čtu, je známá. (iyelik)",
+      "answer": "jejíž"
+    },
+    {
+      "prompt": "Vědci, ___ výsledky známe, přijeli. (iyelik)",
+      "answer": "jejichž"
+    },
+    {
+      "prompt": "Autorka, o ___ článku mluvíme, přijede. (iyelik)",
+      "answer": "jejímž"
+    },
+    {
+      "prompt": "Autorka, bez ___ knih se neobejdeme, učí zde. (iyelik)",
+      "answer": "jejíchž"
+    },
+    {
+      "prompt": "___ chce, může začít. (kdo/co)",
+      "answer": "Kdo"
+    },
+    {
+      "prompt": "Vezmi si, ___ potřebuješ. (kdo/co)",
+      "answer": "co"
+    },
+    {
+      "prompt": "Pomohu tomu, ___ to potřebuje. (kdo/co)",
+      "answer": "kdo"
+    },
+    {
+      "prompt": "Nevím, ___ je ten batoh. (čí/jaký)",
+      "answer": "čí"
+    },
+    {
+      "prompt": "Je to takový výsledek, ___ jsme čekali. (jaký)",
+      "answer": "jaký"
+    },
+    {
+      "prompt": "Birleştir (který): Znám město. V tom městě žiješ.",
+      "answer": "Znám město, ve kterém žiješ."
+    },
+    {
+      "prompt": "Birleştir (který): Čtu článek. Jana napsala ten článek.",
+      "answer": "Čtu článek, který Jana napsala."
+    },
+    {
+      "prompt": "Birleştir (který): Vidím studentku. Studentka čte.",
+      "answer": "Vidím studentku, která čte."
+    },
+    {
+      "prompt": "Birleştir (jenž): Znám kolegu. Mluvím s tím kolegou.",
+      "answer": "Znám kolegu, s nímž mluvím."
+    },
+    {
+      "prompt": "Birleştir (iyelik): Znám autorku. Její článek je zajímavý.",
+      "answer": "Znám autorku, jejíž článek je zajímavý."
+    },
+    {
+      "prompt": "Birleştir (kde): To je knihovna. V ní pracuji.",
+      "answer": "To je knihovna, kde pracuji."
+    },
+    {
+      "prompt": "Birleştir (kam): To je město. Zítra tam pojedeme.",
+      "answer": "To je město, kam zítra pojedeme."
+    },
+    {
+      "prompt": "Birleştir (kdy): Pamatuji si den. Tehdy jsme se poznali.",
+      "answer": "Pamatuji si den, kdy jsme se poznali."
+    },
+    {
+      "prompt": "Virgülleri ekle: Článek který čtu je dlouhý.",
+      "answer": "Článek, který čtu, je dlouhý."
+    },
+    {
+      "prompt": "Virgülleri ekle: Znám člověka který učí a který píše knihy.",
+      "answer": "Znám člověka, který učí a který píše knihy."
+    },
+    {
+      "prompt": "Hata düzelt: Kniha, který čtu, je nová.",
+      "answer": "Kniha, kterou čtu, je nová."
+    },
+    {
+      "prompt": "Hata düzelt: Profesor, který věřím, přijde.",
+      "answer": "Profesor, kterému věřím, přijde."
+    },
+    {
+      "prompt": "Hata düzelt: Žena, jíž vidím, je lékařka.",
+      "answer": "Žena, již vidím, je lékařka."
+    },
+    {
+      "prompt": "Hata düzelt: Metoda, o jímž mluvíme, je nová.",
+      "answer": "Metoda, o níž mluvíme, je nová."
+    },
+    {
+      "prompt": "Hata düzelt: Autorka, jehož knihu čtu, přijde.",
+      "answer": "Autorka, jejíž knihu čtu, přijde."
+    },
+    {
+      "prompt": "Výpočet selhal, ___ nás překvapilo. (což/načež)",
+      "answer": "což"
+    },
+    {
+      "prompt": "Změnili jsme parametr, ___ jsme zvýšili přesnost. (což, uygun hâl)",
+      "answer": "čímž"
+    },
+    {
+      "prompt": "Přednáška skončila, ___ jsme odešli. (ardından)",
+      "answer": "načež"
+    },
+    {
+      "prompt": "Standart yazı diline dönüştür (který): Člověk, co jsem s ním mluvila, je tady.",
+      "answer": "Člověk, se kterým jsem mluvila, je tady."
+    },
+    {
+      "prompt": "Kniha, ___ jsem si včera koupila, je drahá. (který)",
+      "answer": "kterou"
+    },
+    {
+      "prompt": "Parametry, na ___ závisí výsledek, jsou známé. (jenž)",
+      "answer": "nichž"
+    },
+    {
+      "prompt": "Teorie, ___ důsledky zkoumáme, je obecná. (iyelik)",
+      "answer": "jejíž"
+    }
+  ]
+}

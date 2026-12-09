@@ -1,0 +1,332 @@
+{
+  "questions": [
+    {
+      "prompt": "Petr čte ___ Jana píše. (ve)",
+      "answer": "a",
+      "options": [
+        "protože",
+        "a",
+        "aby",
+        "že"
+      ]
+    },
+    {
+      "prompt": "Metoda je rychlá, ___ nepřesná. (ancak)",
+      "answer": "ale",
+      "options": [
+        "ale",
+        "aby",
+        "když",
+        "že"
+      ]
+    },
+    {
+      "prompt": "Není to hypotéza, ___ definice. (aksine)",
+      "answer": "nýbrž",
+      "options": [
+        "a",
+        "nýbrž",
+        "až",
+        "zda"
+      ]
+    },
+    {
+      "prompt": "Bylo pozdě, ___ jsme odešli. (bu nedenle)",
+      "answer": "proto",
+      "options": [
+        "proto",
+        "protože",
+        "aby",
+        "přestože"
+      ]
+    },
+    {
+      "prompt": "Zůstal doma, ___ byl nemocný. (zira)",
+      "answer": "neboť",
+      "options": [
+        "takže",
+        "neboť",
+        "nebo",
+        "ačkoli"
+      ]
+    },
+    {
+      "prompt": "Virgül ekle (basit seçenek): Dáš si čaj nebo kávu?",
+      "answer": "Dáš si čaj nebo kávu?"
+    },
+    {
+      "prompt": "Virgül ekle: Metoda je sice jednoduchá ale nepřesná.",
+      "answer": "Metoda je sice jednoduchá, ale nepřesná."
+    },
+    {
+      "prompt": "Virgül ekle: Buď přijdeš včas nebo začneme bez tebe.",
+      "answer": "Buď přijdeš včas, nebo začneme bez tebe."
+    },
+    {
+      "prompt": "Bağlayıcıyla birleştir (a): Jana čte. Petr píše.",
+      "answer": "Jana čte a Petr píše."
+    },
+    {
+      "prompt": "Neden-sonuç ilişkisi kur (proto): Chybí data. Závěr je nejistý.",
+      "answer": "Chybí data, proto je závěr nejistý."
+    },
+    {
+      "prompt": "Vím, ___ se učíš. (bildirilen olgu)",
+      "answer": "že",
+      "options": [
+        "aby",
+        "že",
+        "až",
+        "nebo"
+      ]
+    },
+    {
+      "prompt": "Nevím, ___ přijde. (gelip gelmeyeceği, resmî)",
+      "answer": "zda",
+      "options": [
+        "zda",
+        "protože",
+        "a",
+        "aby"
+      ]
+    },
+    {
+      "prompt": "Chci, ___ (ty, erkek) přišel včas.",
+      "answer": "abys"
+    },
+    {
+      "prompt": "Studuji, ___ (já, kadın) uspěla.",
+      "answer": "abych"
+    },
+    {
+      "prompt": "Profesor chce, ___ (my) četli článek.",
+      "answer": "abychom"
+    },
+    {
+      "prompt": "Prosím, ___ (vy) poslali dokument.",
+      "answer": "abyste"
+    },
+    {
+      "prompt": "Olumsuza çevir: Chci, aby přišel.",
+      "answer": "Chci, aby nepřišel."
+    },
+    {
+      "prompt": "Hata düzelt: Chci, abys ses učil.",
+      "answer": "Chci, aby ses učil."
+    },
+    {
+      "prompt": "Dolaylı soruya çevir: Kde bydlí Jana? → Nevím, …",
+      "answer": "Nevím, kde Jana bydlí."
+    },
+    {
+      "prompt": "Talimatı aktar (kadın konuşmacı): „Přijď včas.“ → Řekl mi, …",
+      "answer": "Řekl mi, abych přišla včas."
+    },
+    {
+      "prompt": "___ jsem byla malá, četla jsem pohádky. (geçmiş alışkanlık)",
+      "answer": "Když",
+      "options": [
+        "Až",
+        "Když",
+        "Aby",
+        "Proto"
+      ]
+    },
+    {
+      "prompt": "___ dopíšu článek, pošlu ho. (yazıp bitirince)",
+      "answer": "Až",
+      "options": [
+        "Až",
+        "Že",
+        "Neboť",
+        "Ačkoli"
+      ]
+    },
+    {
+      "prompt": "___ přijede vlak, nastoupíme. (gelir gelmez)",
+      "answer": "Jakmile",
+      "options": [
+        "Jakmile",
+        "Protože",
+        "Zatímco",
+        "Aby"
+      ]
+    },
+    {
+      "prompt": "___ odejdeš, zavři okno. (ayrılmadan önce)",
+      "answer": "Než",
+      "options": [
+        "Než",
+        "Že",
+        "Proto",
+        "A"
+      ]
+    },
+    {
+      "prompt": "Počkám, dokud se ___ (vrátit, ty). (dönene kadar)",
+      "answer": "nevrátíš"
+    },
+    {
+      "prompt": "Pracuj, dokud ___ (mít, ty) čas. (vaktin olduğu sürece)",
+      "answer": "máš"
+    },
+    {
+      "prompt": "___ Petr čte, Jana píše. (aynı anda)",
+      "answer": "Zatímco",
+      "options": [
+        "Zatímco",
+        "Proto",
+        "Aby",
+        "Kdyby"
+      ]
+    },
+    {
+      "prompt": "Odešla, ___ byla unavená. (çünkü)",
+      "answer": "protože",
+      "options": [
+        "proto",
+        "protože",
+        "takže",
+        "a"
+      ]
+    },
+    {
+      "prompt": "Aynı anlamı koru, protože ile yeniden yaz: Chybí data, proto nemůžeme pokračovat.",
+      "answer": "Nemůžeme pokračovat, protože chybí data."
+    },
+    {
+      "prompt": "Virgül ekle: Jakmile skončí přednáška půjdeme domů.",
+      "answer": "Jakmile skončí přednáška, půjdeme domů."
+    },
+    {
+      "prompt": "___ bude čas, přijdu. (eğer, resmî/nötr)",
+      "answer": "Pokud",
+      "options": [
+        "Pokud",
+        "Přestože",
+        "Aby",
+        "Že"
+      ]
+    },
+    {
+      "prompt": "Kdybych ___ (mít, kadın) čas, přišla bych.",
+      "answer": "měla"
+    },
+    {
+      "prompt": "Resmî -li yapısıyla yaz: Pokud je funkce spojitá, platí věta.",
+      "answer": "Je-li funkce spojitá, platí věta."
+    },
+    {
+      "prompt": "___ prší, jdu ven. (yağmura rağmen)",
+      "answer": "Přestože",
+      "options": [
+        "Aby",
+        "Přestože",
+        "Proto",
+        "Že"
+      ]
+    },
+    {
+      "prompt": "___ pršelo, šli bychom ven. (yağmur yağsa bile)",
+      "answer": "I kdyby",
+      "options": [
+        "I kdyby",
+        "Jakmile",
+        "Protože",
+        "Než"
+      ]
+    },
+    {
+      "prompt": "Bylo tak chladno, ___ voda zamrzla.",
+      "answer": "že",
+      "options": [
+        "aby",
+        "že",
+        "než",
+        "zda"
+      ]
+    },
+    {
+      "prompt": "Zavřela okno, ___ v pokoji nebyla zima. (amaç)",
+      "answer": "aby",
+      "options": [
+        "takže",
+        "aby",
+        "protože",
+        "že"
+      ]
+    },
+    {
+      "prompt": "Virgül ekle: Je vyšší než Petr.",
+      "answer": "Je vyšší než Petr."
+    },
+    {
+      "prompt": "Virgül ekle: Je vyšší než jsem čekala.",
+      "answer": "Je vyšší, než jsem čekala."
+    },
+    {
+      "prompt": "Tamamla: Čím více čtu, ___ lépe rozumím.",
+      "answer": "tím"
+    },
+    {
+      "prompt": "Türünü yaz: Je jasné, že chybí data.",
+      "answer": "Podmětná (özne yan cümlesi)"
+    },
+    {
+      "prompt": "Türünü yaz: Nevím, zda přijde.",
+      "answer": "Předmětná (nesne/içerik yan cümlesi)"
+    },
+    {
+      "prompt": "Virgülleri ekle: Článek který čtu je dlouhý.",
+      "answer": "Článek, který čtu, je dlouhý."
+    },
+    {
+      "prompt": "Virgülleri ekle: Vím že přijde a že pomůže.",
+      "answer": "Vím, že přijde a že pomůže."
+    },
+    {
+      "prompt": "Virgülleri ekle: Vím že až přijde pomůže.",
+      "answer": "Vím, že až přijde, pomůže."
+    },
+    {
+      "prompt": "___ je model jednoduchý, výsledky jsou přesné. (ödünleme)",
+      "answer": "Ačkoli",
+      "options": [
+        "Ačkoli",
+        "Proto",
+        "Aby",
+        "Že"
+      ]
+    },
+    {
+      "prompt": "Data jsou neúplná, ___ nelze vyvodit závěr. (dolayısıyla)",
+      "answer": "tudíž",
+      "options": [
+        "jelikož",
+        "tudíž",
+        "zatímco",
+        "aby"
+      ]
+    },
+    {
+      "prompt": "Hata düzelt: Kdybych bych měla čas, přišla bych.",
+      "answer": "Kdybych měla čas, přišla bych."
+    },
+    {
+      "prompt": "Hata düzelt (istek): Profesor chce, že studenti četli článek.",
+      "answer": "Profesor chce, aby studenti četli článek."
+    },
+    {
+      "prompt": "Birleştir: Metoda je rychlá. Je také přesná. (nejen…, ale i…)",
+      "answer": "Metoda je nejen rychlá, ale i přesná."
+    },
+    {
+      "prompt": "Virgülleri ekle: Za předpokladu že je funkce spojitá platí následující tvrzení.",
+      "answer": "Za předpokladu, že je funkce spojitá, platí následující tvrzení."
+    },
+    {
+      "prompt": "Birleştir (zatímco, karşıtlık): První model je přesný. Druhý model je rychlý.",
+      "answer": "První model je přesný, zatímco druhý model je rychlý."
+    }
+  ]
+}
