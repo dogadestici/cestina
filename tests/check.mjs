@@ -99,3 +99,15 @@ for (const level of ['A1','A2','B1','B2','C1','C2']) for (const type of ['İsim'
 for (const entry of vocabulary) assert.ok(entry.word && entry.meaning);
 assert.equal(new Set(vocabulary.map(x=>`${x.level}:${x.type}:${x.word}`)).size,vocabulary.length);
 console.log(`${vocabulary.length} sözlük kaydı, seviyeler ve sözcük türleri doğrulandı.`);
+const questionSelector=source.match(/^function currentQuestions\(\)\{.*\}$/m)?.[0];
+assert.ok(questionSelector);
+for (let n=1;n<=36;n++) {
+ if (n===2) continue;
+ const unit=JSON.parse(await readFile(new URL(`../unit${n}.json`,import.meta.url),'utf8'));
+ const sections=n===12||n===25||n===26?3:[3,17,21,22,36].includes(n)?7:[7,8,13,14,15,27,34,35].includes(n)?6:n===1?4:5;
+ const context={quizUnit:n,quizSection:'1',unit1:unit,unit3:unit,unit4:unit,extraUnits:{[n]:unit}};
+ const selected=[];
+ for(let i=1;i<=sections;i++){context.quizSection=String(i);selected.push(...runInNewContext(`(${questionSelector})()`,context));}
+ assert.deepEqual(selected.map(q=>q.prompt),unit.questions.map(q=>q.prompt),`${n}. ünite bölümleri`);
+}
+console.log('Ünite bölümleri soruları eksiksiz ve sıralı gösteriyor.');

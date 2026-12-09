@@ -164,7 +164,7 @@ if($('#theme')) $('#theme').onchange=e=>setTheme(e.target.value);
 if($('#export')) $('#export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,data},null,2)],{type:'application/json'}));a.download='cestina-yedek.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
 if($('#import')) $('#import').onchange=async e=>{try{let x=JSON.parse(await e.target.files[0].text());if(!validBackup(x))throw Error();if(confirm('Mevcut kayıtlar bu yedekle değiştirilsin mi? Önce mevcut verilerini yedekleyebilirsin.')){let old=data; data=x.data;if(save()){alert('Yedek geri yüklendi.');render()}else data=old}}catch{alert('Geçerli bir Čeština yedek dosyası seçilemedi.')} };
 if($('#clear')) $('#clear').onclick=()=>{if(confirm('Tüm kişisel kayıtlar silinsin mi? Önce yedek alman önerilir.')){data={reports:{},entries:[],completed:[]};save();render()}};}
-function $$(s){return [...document.querySelectorAll(s)]}function go(p){editing=null;page=p;render();$('#main').focus();if(innerWidth<=760)document.body.classList.add('hidden-nav')}
+function $$(s){return [...document.querySelectorAll(s)]}function go(p){editing=null;page=p;render();$('#main').focus();if(innerWidth<=760){document.body.classList.add('hidden-nav');$('#menu').setAttribute('aria-expanded','false')}}
 $('#nav').onclick=e=>{let b=e.target.closest('[data-page]');if(b)go(b.dataset.page)};$('#enter').onclick=()=>{$('#entrance').hidden=true;$('#workspace').hidden=false;render();$('#main').focus()};$('#exit').onclick=()=>{showKeyboard(false);$('#workspace').hidden=true;$('#entrance').hidden=false;$('#enter').focus()};$('#home').onclick=()=>go('today');$('#menu').onclick=()=>{document.body.classList.toggle('hidden-nav');$('#menu').setAttribute('aria-expanded',String(!document.body.classList.contains('hidden-nav')))};$('#focus').onclick=()=>{document.body.classList.toggle('focus-mode');$('#focus').textContent=document.body.classList.contains('focus-mode')?'Odaktan çık':'Odak modu'};document.documentElement.dataset.theme=localStorage.getItem('cestina-theme')||'warm';if(innerWidth<=760){document.body.classList.add('hidden-nav');$('#menu').setAttribute('aria-expanded','false')}
 
 if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('./sw.js').catch(()=>{});
@@ -172,7 +172,7 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.ser
 function setTheme(value){document.documentElement.dataset.theme=value;localStorage.setItem('cestina-theme',value);$('#quick-theme').value=value;const settings=$('#theme');if(settings)settings.value=value}
 setTheme(document.documentElement.dataset.theme);$('#quick-theme').onchange=e=>setTheme(e.target.value);
 let keyboardTarget=null;
-document.addEventListener('focusin',e=>{if(e.target.matches('textarea, input:not([type]), input[type="text"], input[type="url"]')&&!e.target.readOnly)keyboardTarget=e.target});
+document.addEventListener('focusin',e=>{if(e.target.matches('textarea, input:not([type]), input[type="text"], input[type="url"], input[type="search"]')&&!e.target.readOnly)keyboardTarget=e.target});
 const keyboard=$('#czech-keyboard'), keyboardToggle=$('#keyboard-toggle');
 function showKeyboard(show){keyboard.hidden=!show;keyboardToggle.setAttribute('aria-expanded',String(show))}
 keyboardToggle.onclick=()=>showKeyboard(keyboard.hidden);$('#keyboard-close').onclick=()=>showKeyboard(false);
