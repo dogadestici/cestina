@@ -1,0 +1,270 @@
+{
+  "questions": [
+    {
+      "prompt": "Beze ______ nezačneme. (já)",
+      "answer": "mě",
+      "alternatives": [
+        "mne"
+      ]
+    },
+    {
+      "prompt": "Dám ______ knihu. (ty, kısa)",
+      "answer": "ti"
+    },
+    {
+      "prompt": "Mluví o ______. (já)",
+      "answer": "mně"
+    },
+    {
+      "prompt": "Vidí ______. (ty, kısa)",
+      "answer": "tě"
+    },
+    {
+      "prompt": "Pojď ke ______. (já)",
+      "answer": "mně"
+    },
+    {
+      "prompt": "Pracují s ______. (my)",
+      "answer": "námi"
+    },
+    {
+      "prompt": "Čekáme na ______. (vy)",
+      "answer": "vás"
+    },
+    {
+      "prompt": "Bez ______ nezačneme. (my)",
+      "answer": "nás"
+    },
+    {
+      "prompt": "Profesor ______ rozumí. (já, kısa)",
+      "answer": "mi"
+    },
+    {
+      "prompt": "Půjdu s ______. (ty)",
+      "answer": "tebou"
+    },
+    {
+      "prompt": "Petr je tady. Znám ______. (kısa)",
+      "answer": "ho"
+    },
+    {
+      "prompt": "Eva je tady. Znám ______.",
+      "answer": "ji"
+    },
+    {
+      "prompt": "Dítě spí. Nechci ______ budit. (yaygın kısa biçim)",
+      "answer": "ho",
+      "alternatives": [
+        "je"
+      ]
+    },
+    {
+      "prompt": "Mám pro ______ dárek. (Eva)",
+      "answer": "ni"
+    },
+    {
+      "prompt": "Jdu k ______. (Petr)",
+      "answer": "němu"
+    },
+    {
+      "prompt": "Bez ______ se neobejdeme. (Eva)",
+      "answer": "ní"
+    },
+    {
+      "prompt": "Studenti přišli. Dám ______ úkol.",
+      "answer": "jim"
+    },
+    {
+      "prompt": "Studentky přišly. Vidím ______.",
+      "answer": "je"
+    },
+    {
+      "prompt": "Mluvím o ______. (města)",
+      "answer": "nich"
+    },
+    {
+      "prompt": "Pracuji s ______. (kolegové)",
+      "answer": "nimi"
+    },
+    {
+      "prompt": "Petr ______ věří. (Eva)",
+      "answer": "jí"
+    },
+    {
+      "prompt": "Bojím se ______. (Petr, kısa)",
+      "answer": "ho"
+    },
+    {
+      "prompt": "Děkuji ______ za pomoc. (vy)",
+      "answer": "vám"
+    },
+    {
+      "prompt": "Čekám na ______. (Petr)",
+      "answer": "něj",
+      "alternatives": [
+        "něho"
+      ]
+    },
+    {
+      "prompt": "Zabývám se ______. (problém, edatsız)",
+      "answer": "jím"
+    },
+    {
+      "prompt": "Všimla jsem si ______. (studenti)",
+      "answer": "jich"
+    },
+    {
+      "prompt": "Jdu k ______. (studentky)",
+      "answer": "nim"
+    },
+    {
+      "prompt": "Hledám ______. (Eva)",
+      "answer": "ji"
+    },
+    {
+      "prompt": "Dívám se na ______. (Eva)",
+      "answer": "ni"
+    },
+    {
+      "prompt": "Řídíme se ______. (pravidla, edatsız)",
+      "answer": "jimi"
+    },
+    {
+      "prompt": "Petr dal Evě knihu. → Petr ______ dal knihu.",
+      "answer": "jí"
+    },
+    {
+      "prompt": "Vidím Petra. → Vidím ______. (kısa)",
+      "answer": "ho"
+    },
+    {
+      "prompt": "Dnes pošlu Petrovi zprávu. → Dnes ______ ______ pošlu. (iki nesneyi de zamir yap)",
+      "answer": "mu ji"
+    },
+    {
+      "prompt": "Včera jsem ukázala Petrovi model. → Včera ______ ______ ______ ukázala. (yardımcı fiili",
+      "answer": "jsem mu ho"
+    },
+    {
+      "prompt": "Jdu s Evou. → Jdu s ______.",
+      "answer": "ní"
+    },
+    {
+      "prompt": "Mluvím o Petrovi a Evě. → Mluvím o ______.",
+      "answer": "nich"
+    },
+    {
+      "prompt": "Petr se dívá na Petra samotného. (kendisine bakıyor) → Petr se dívá na ______.",
+      "answer": "sebe"
+    },
+    {
+      "prompt": "Koupila jsem knihu pro sebe. → Koupila jsem ______ knihu. (kısa D)",
+      "answer": "si"
+    },
+    {
+      "prompt": "Seni değil, Petr’i kastediyorum: Nemyslím na tebe, ale na ______. (on)",
+      "answer": "něj",
+      "alternatives": [
+        "něho"
+      ]
+    },
+    {
+      "prompt": "Sözcükleri nötr sıraya koy: dnes / ho / jsem / viděla",
+      "answer": "Dnes jsem ho viděla."
+    },
+    {
+      "prompt": "Hatayı düzelt: Mluví o mě.",
+      "answer": "Mluví o mně."
+    },
+    {
+      "prompt": "Hatayı düzelt: Dám ji knihu.",
+      "answer": "Dám jí knihu."
+    },
+    {
+      "prompt": "Hatayı düzelt: Čekám na jí.",
+      "answer": "Čekám na ni."
+    },
+    {
+      "prompt": "Hatayı düzelt: Jdu k ti.",
+      "answer": "Jdu k tobě."
+    },
+    {
+      "prompt": "Hatayı düzelt: Ho vidím každý den. (nötr dizilim)",
+      "answer": "Vidím ho každý den."
+    },
+    {
+      "prompt": "Hatayı düzelt: Včera mu jsem to řekla.",
+      "answer": "Včera jsem mu to řekla."
+    },
+    {
+      "prompt": "Hatayı düzelt: Vezmi si pas s sebe.",
+      "answer": "Vezmi si pas s sebou."
+    },
+    {
+      "prompt": "Tek bir kadın hocaya kibar hitap: Paní profesorko, ______ jste mi e-mail? (poslat, geçmiş)",
+      "answer": "poslala"
+    },
+    {
+      "prompt": "Model jsme zavedli a potom jsme ______ ověřili. (eril cansız A, yazı dili, j- biçimi)",
+      "answer": "jej",
+      "alternatives": [
+        "ho"
+      ]
+    },
+    {
+      "prompt": "Výsledky známe a budeme o ______ diskutovat.",
+      "answer": "nich"
+    },
+    {
+      "prompt": "Vyberte: ______ věřím, ne Petrovi. (Mi / Mně / Mě)",
+      "answer": "Mně"
+    },
+    {
+      "prompt": "Vyberte: Eva čeká na ______. (jí / ni / ní)",
+      "answer": "ni"
+    },
+    {
+      "prompt": "Vyberte: Bez ______ to nezvládneme. (jim / nich / nimi)",
+      "answer": "nich"
+    },
+    {
+      "prompt": "Vyberte: Dnes jsem ______ ______ poslala. (ji mu / mu ji / němu ji)",
+      "answer": "mu ji"
+    },
+    {
+      "prompt": "Vyberte: Pomáhám ______. (je / jim / nich)",
+      "answer": "jim"
+    },
+    {
+      "prompt": "Vyberte: Půjdu s ______. (něm / němu / ním)",
+      "answer": "ním"
+    },
+    {
+      "prompt": "Vyberte: Mluvím o ______. (mě / mi / mně)",
+      "answer": "mně"
+    },
+    {
+      "prompt": "Vyberte: Petr si koupil dárek pro ______. (se / si / sebe)",
+      "answer": "sebe"
+    },
+    {
+      "prompt": "Vyberte: Znám ______ už dlouho. (ona, tekil: jí / ji / ni)",
+      "answer": "ji"
+    },
+    {
+      "prompt": "Doplňte: V pondělí jsem ______ ______ ukázala. (ty kısa D, on kısa A)",
+      "answer": "ti ho"
+    },
+    {
+      "prompt": "Düzelt: Děkuji tě za odpověď.",
+      "answer": "Děkuji ti za odpověď.",
+      "alternatives": [
+        "Děkuji tobě za odpověď."
+      ]
+    },
+    {
+      "prompt": "Tek bir erkek hocaya kibar hitap: Pane profesore, ______ jste spokojený? (být, geçmiş)",
+      "answer": "byl"
+    }
+  ]
+}

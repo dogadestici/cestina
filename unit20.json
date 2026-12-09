@@ -1,0 +1,284 @@
+{
+  "questions": [
+    {
+      "prompt": "Já zítra ___ studovat.",
+      "answer": "budu",
+      "options": [
+        "bude",
+        "budu",
+        "budou",
+        "budeme"
+      ]
+    },
+    {
+      "prompt": "My příští týden ___ pracovat.",
+      "answer": "budeme",
+      "options": [
+        "budeme",
+        "budete",
+        "budou",
+        "budeš"
+      ]
+    },
+    {
+      "prompt": "Petr a Jana ___ číst.",
+      "answer": "budou",
+      "options": [
+        "bude",
+        "budou",
+        "budeme",
+        "budu"
+      ]
+    },
+    {
+      "prompt": "Ona ___ doma.",
+      "answer": "bude",
+      "options": [
+        "bude být",
+        "bude",
+        "budu",
+        "jsou"
+      ]
+    },
+    {
+      "prompt": "Ty ___ mít čas?",
+      "answer": "budeš",
+      "options": [
+        "budu",
+        "budou",
+        "budeš",
+        "budeme"
+      ]
+    },
+    {
+      "prompt": "Vy ___ česky.",
+      "answer": "budete mluvit",
+      "options": [
+        "budete mluvíte",
+        "budete mluvit",
+        "bude mluvit",
+        "budou mluvit"
+      ]
+    },
+    {
+      "prompt": "Zítra (já) ___ pracovat. (Olumsuz)",
+      "answer": "nebudu",
+      "options": [
+        "nebudu",
+        "budu ne",
+        "nebudeš",
+        "nejsme"
+      ]
+    },
+    {
+      "prompt": "Zítra ___ (já, učit se).",
+      "answer": "se budu učit",
+      "options": [
+        "se budu učit",
+        "budu se učím",
+        "se bude učit",
+        "budu učím"
+      ]
+    },
+    {
+      "prompt": "Co ___ zítra dělat? (ty)",
+      "answer": "budeš",
+      "options": [
+        "bude",
+        "budeme",
+        "budeš",
+        "budu"
+      ]
+    },
+    {
+      "prompt": "V noci ___ chladno.",
+      "answer": "bude",
+      "options": [
+        "budou",
+        "bude",
+        "budeme",
+        "budete"
+      ]
+    },
+    {
+      "prompt": "Já zítra __________ zprávu. (napsat)",
+      "answer": "napíšu",
+      "alternatives": [
+        "napíši"
+      ]
+    },
+    {
+      "prompt": "My __________ celý článek. (přečíst)",
+      "answer": "přečteme"
+    },
+    {
+      "prompt": "Ty __________ novou knihu. (koupit)",
+      "answer": "koupíš"
+    },
+    {
+      "prompt": "Oni __________ výsledky. (ověřit)",
+      "answer": "ověří"
+    },
+    {
+      "prompt": "Vy __________ úkol. (udělat)",
+      "answer": "uděláte"
+    },
+    {
+      "prompt": "Petr __________ domů pěšky. (jít)",
+      "answer": "půjde"
+    },
+    {
+      "prompt": "Já __________ do Brna vlakem. (jet)",
+      "answer": "pojedu"
+    },
+    {
+      "prompt": "My __________ do Prahy letadlem. (letět)",
+      "answer": "poletíme"
+    },
+    {
+      "prompt": "Každý týden __________ do knihovny. (já, chodit)",
+      "answer": "budu chodit"
+    },
+    {
+      "prompt": "Vy __________ každý den vlakem. (jezdit)",
+      "answer": "budete jezdit"
+    },
+    {
+      "prompt": "Pracuji doma. (já) → Gelecek zaman, Zítra ile başla.",
+      "answer": "Zítra budu pracovat doma."
+    },
+    {
+      "prompt": "Napíšu zprávu. → Olumsuz yap.",
+      "answer": "Nenapíšu zprávu.",
+      "alternatives": [
+        "Nenapíši zprávu."
+      ]
+    },
+    {
+      "prompt": "Půjdeme do školy. → Kam ile yön sorusu sor.",
+      "answer": "Kam půjdeme?"
+    },
+    {
+      "prompt": "Učím se doma. → Gelecek zaman, Zítra ile başla.",
+      "answer": "Zítra se budu učit doma."
+    },
+    {
+      "prompt": "Mám čas. → Gelecek zaman.",
+      "answer": "Budu mít čas."
+    },
+    {
+      "prompt": "Musím odejít. → Gelecekte gitmek zorunda olacağım.",
+      "answer": "Budu muset odejít."
+    },
+    {
+      "prompt": "Mohu přijít. → Gelecekte gelebileceğim.",
+      "answer": "Budu moci přijít.",
+      "alternatives": [
+        "Budu moct přijít."
+      ]
+    },
+    {
+      "prompt": "Budu muset pracovat. → Zorunluluk olmadığını belirt.",
+      "answer": "Nebudu muset pracovat."
+    },
+    {
+      "prompt": "Budu smět vstoupit. → İzin olmayacağını belirt.",
+      "answer": "Nebudu smět vstoupit."
+    },
+    {
+      "prompt": "Zítra pošlu Petrovi zprávu. → Petrovi ve zprávu yerine kısa zamirler kullan.",
+      "answer": "Zítra mu ji pošlu."
+    },
+    {
+      "prompt": "Bütün öğleden sonra yazacağım: Celé odpoledne __________ článek. (já, psát)",
+      "answer": "budu psát"
+    },
+    {
+      "prompt": "Raporu cumaya kadar bitireceğiz: Do pátku __________ zprávu. (my, dokončit)",
+      "answer": "dokončíme"
+    },
+    {
+      "prompt": "Až __________ domů, zavolám ti. (já, přijít)",
+      "answer": "přijdu"
+    },
+    {
+      "prompt": "Pokud __________ pršet, zůstaneme doma. (být, uygun şahıs)",
+      "answer": "bude"
+    },
+    {
+      "prompt": "Sen gelene kadar bekleyeceğim: Počkám, dokud __________. (ty, přijít)",
+      "answer": "nepřijdeš"
+    },
+    {
+      "prompt": "Hata düzelt: Zítra budu napsat zprávu.",
+      "answer": "Zítra napíšu zprávu.",
+      "alternatives": [
+        "Zítra napíši zprávu."
+      ]
+    },
+    {
+      "prompt": "Hata düzelt: Zítra budu jít do knihovny pěšky.",
+      "answer": "Zítra půjdu do knihovny pěšky."
+    },
+    {
+      "prompt": "Hata düzelt: Nikdo přijde na přednášku.",
+      "answer": "Nikdo nepřijde na přednášku."
+    },
+    {
+      "prompt": "Etken → edilgen: Autoři napíšou zprávu.",
+      "answer": "Zpráva bude napsána."
+    },
+    {
+      "prompt": "Etken → edilgen: Výzkumníci ověří výsledky.",
+      "answer": "Výsledky budou ověřeny."
+    },
+    {
+      "prompt": "Příští měsíc __________ každý den česky. (já, studovat)",
+      "answer": "budu studovat"
+    },
+    {
+      "prompt": "Zítra __________ celý článek. (já, přečíst)",
+      "answer": "přečtu"
+    },
+    {
+      "prompt": "V osm __________ doma. (my, být)",
+      "answer": "budeme"
+    },
+    {
+      "prompt": "Zítra __________ vlakem do Brna. (vy, jet)",
+      "answer": "pojedete"
+    },
+    {
+      "prompt": "Každé ráno __________ do parku pěšky. (oni, chodit)",
+      "answer": "budou chodit"
+    },
+    {
+      "prompt": "Kdy __________ česky? (ty, učit se; se de ekle)",
+      "answer": "se budeš učit"
+    },
+    {
+      "prompt": "Zítra __________ novou knihu. (já, koupit si; si de ekle)",
+      "answer": "si koupím"
+    },
+    {
+      "prompt": "Olumsuz yap: Budeme mít čas.",
+      "answer": "Nebudeme mít čas."
+    },
+    {
+      "prompt": "Až __________ čas, napiš mi. (ty, mít)",
+      "answer": "budeš mít"
+    },
+    {
+      "prompt": "Etken → edilgen: Tým analyzuje data. (Edilgeni gelecek zamanda kur.)",
+      "answer": "Data budou analyzována."
+    },
+    {
+      "prompt": "Petr řekl, že zítra __________. (přijít, geleceği koru)",
+      "answer": "přijde"
+    },
+    {
+      "prompt": "Türkçeye çevir ve bude biçiminin işlevini yaz: To bude asi Petr. (Çeviri ve işlevi noktalı virgülle ayır.)",
+      "answer": "Bu herhalde Petr’dir; şimdiki duruma ilişkin tahmin"
+    }
+  ]
+}

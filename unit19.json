@@ -1,0 +1,276 @@
+{
+  "questions": [
+    {
+      "prompt": "Jana: Včera ___ matematiku.",
+      "answer": "studovala jsem",
+      "options": [
+        "studoval jsem",
+        "studovala jsem",
+        "studovala je",
+        "studuji"
+      ]
+    },
+    {
+      "prompt": "Petr ___ doma.",
+      "answer": "byl",
+      "options": [
+        "byl",
+        "byl je",
+        "byla",
+        "byli"
+      ]
+    },
+    {
+      "prompt": "Já (erkek): ___ čas.",
+      "answer": "měl jsem",
+      "options": [
+        "měl jsem",
+        "měla jsem",
+        "měl je",
+        "mám byl"
+      ]
+    },
+    {
+      "prompt": "My (iki kadın) ___ v Brně.",
+      "answer": "byly jsme",
+      "options": [
+        "byli jsme",
+        "byla jsme",
+        "byly jsme",
+        "byly jsou"
+      ]
+    },
+    {
+      "prompt": "Ty (erkek): Kde ___?",
+      "answer": "byl jsi",
+      "options": [
+        "byl jste",
+        "byl jsi",
+        "byla jsi",
+        "byl je"
+      ]
+    },
+    {
+      "prompt": "Ona ___ článek.",
+      "answer": "četla",
+      "options": [
+        "čtela",
+        "četla",
+        "četl",
+        "četla je"
+      ]
+    },
+    {
+      "prompt": "Včera auto ___ pozdě.",
+      "answer": "přijelo",
+      "options": [
+        "přijel",
+        "přijela",
+        "přijelo",
+        "přijeli"
+      ]
+    },
+    {
+      "prompt": "My (karma insan grubu) ___ česky.",
+      "answer": "mluvili jsme",
+      "options": [
+        "mluvily jsme",
+        "mluvili jsme",
+        "mluvili jste",
+        "mluvila jsme"
+      ]
+    },
+    {
+      "prompt": "Jana: ___ doma.",
+      "answer": "Nebyla jsem",
+      "options": [
+        "Nejsem byla",
+        "Nebyla jsem",
+        "Nebyl jsem",
+        "Nebyla je"
+      ]
+    },
+    {
+      "prompt": "Oni (erkekler) ___ poznámky.",
+      "answer": "psali",
+      "options": [
+        "psali",
+        "psaly",
+        "psali jsou",
+        "psala"
+      ]
+    },
+    {
+      "prompt": "Já (kadın) __________ do knihovny. (jít)",
+      "answer": "šla jsem"
+    },
+    {
+      "prompt": "Petr a Jana __________ včas. (přijít)",
+      "answer": "přišli"
+    },
+    {
+      "prompt": "Studentky __________ celý večer. (pracovat)",
+      "answer": "pracovaly"
+    },
+    {
+      "prompt": "Vlaky __________ v osm. (přijet)",
+      "answer": "přijely"
+    },
+    {
+      "prompt": "Děti __________ v parku. (běhat)",
+      "answer": "běhaly"
+    },
+    {
+      "prompt": "Lidé __________ pravdu. (říct)",
+      "answer": "řekli"
+    },
+    {
+      "prompt": "Pět studentů __________ přednášku. (poslouchat)",
+      "answer": "poslouchalo"
+    },
+    {
+      "prompt": "Dvě auta __________ před domem. (stát)",
+      "answer": "stála"
+    },
+    {
+      "prompt": "Pane profesore, __________ ten článek? (číst)",
+      "answer": "četl jste"
+    },
+    {
+      "prompt": "V noci __________. (pršet)",
+      "answer": "pršelo"
+    },
+    {
+      "prompt": "Jana: Pracuji doma. → Geçmiş, včera ile başla.",
+      "answer": "Včera jsem pracovala doma."
+    },
+    {
+      "prompt": "Petr: Četl jsem článek. → Olumsuz yap.",
+      "answer": "Nečetl jsem článek."
+    },
+    {
+      "prompt": "Ty (kadın): Učila ses doma. → Kde ile soru sor.",
+      "answer": "Kde ses učila?"
+    },
+    {
+      "prompt": "My (karma grup): Kupujeme si knihy. → Geçmiş yap.",
+      "answer": "Kupovali jsme si knihy."
+    },
+    {
+      "prompt": "Jana poslala Petrovi zprávu. → Petrovi ve zprávu yerine kısa zamirler kullan.",
+      "answer": "Jana mu ji poslala."
+    },
+    {
+      "prompt": "Jana: Poslala jsem Petrovi zprávu. → İki nesneyi de kısa zamire çevir.",
+      "answer": "Poslala jsem mu ji."
+    },
+    {
+      "prompt": "Petr: Vrátím se domů. → Geçmiş yap.",
+      "answer": "Vrátil jsem se domů."
+    },
+    {
+      "prompt": "Ty (kadın): Koupíš si nový sešit. → Geçmiş yap.",
+      "answer": "Koupila sis nový sešit."
+    },
+    {
+      "prompt": "Jana: Musela jsem odejít. → Zorunluluk olmadığını belirt.",
+      "answer": "Nemusela jsem odejít."
+    },
+    {
+      "prompt": "Jana: Směla jsem vstoupit. → İzin olmadığını belirt.",
+      "answer": "Nesměla jsem vstoupit."
+    },
+    {
+      "prompt": "Jana: Celé odpoledne jsem ___ článek, ale nedokončila jsem ho. (psát / napsat)",
+      "answer": "psala"
+    },
+    {
+      "prompt": "Petr: Za hodinu jsem ___ celou zprávu. (psát / napsat)",
+      "answer": "napsal"
+    },
+    {
+      "prompt": "Jana: Každý den jsem ___ do knihovny pěšky. (jít / chodit)",
+      "answer": "chodila"
+    },
+    {
+      "prompt": "Jana: Včera jsem ___ vlakem do Prahy. (jít / jet)",
+      "answer": "jela"
+    },
+    {
+      "prompt": "Hata düzelt: Včera nejsem četla článek.",
+      "answer": "Včera jsem nečetla článek."
+    },
+    {
+      "prompt": "Hata düzelt: Kdy jsi se vrátila?",
+      "answer": "Kdy ses vrátila?"
+    },
+    {
+      "prompt": "Hata düzelt: Výsledky experimentu potvrdili hypotézu.",
+      "answer": "Výsledky experimentu potvrdily hypotézu."
+    },
+    {
+      "prompt": "Etken → edilgen: Výzkumníci ověřili výsledky.",
+      "answer": "Výsledky byly ověřeny."
+    },
+    {
+      "prompt": "Jana: Když jsem přišla, přednáška už __________. (skončit)",
+      "answer": "skončila"
+    },
+    {
+      "prompt": "Petr: Oznámil jsem, že jsem unavený. → Üçüncü şahıs anlatımına dönüştür, yorgunluk hâlini şimdiki zamanda tut.",
+      "answer": "Petr oznámil, že je unavený."
+    },
+    {
+      "prompt": "Jana: Včera __________ nový článek. (přečíst)",
+      "answer": "jsem přečetla"
+    },
+    {
+      "prompt": "Petr: Nikdy __________ v Brně. (nebýt)",
+      "answer": "jsem nebyl"
+    },
+    {
+      "prompt": "Paní doktorko, __________ výsledky? (vidět)",
+      "answer": "viděla jste"
+    },
+    {
+      "prompt": "Děti a jejich rodiče __________ domů. (odejít)",
+      "answer": "odešli"
+    },
+    {
+      "prompt": "Pět knih __________ na stole. (ležet)",
+      "answer": "leželo"
+    },
+    {
+      "prompt": "Jana: Včera jsem __________. (učit se; boşluğa se ve geçmiş ortacı yaz)",
+      "answer": "se učila"
+    },
+    {
+      "prompt": "Ty (erkek): Co __________ k narozeninám? (koupit si)",
+      "answer": "sis koupil"
+    },
+    {
+      "prompt": "Výsledky __________ automaticky. (analyzovat; se ile edilgen)",
+      "answer": "se analyzovaly"
+    },
+    {
+      "prompt": "Jana: Bylo mi zima. → Türkçeye çevir ve mi zamirinin hâlini yaz. (Çeviri ve hâli noktalı virgülle ayır.)",
+      "answer": "Üşüyordum; Dativ",
+      "alternatives": [
+        "Üşüyordum; D",
+        "Üşüyordum — Dativ (3. hâl)"
+      ]
+    },
+    {
+      "prompt": "Olumsuz yap: Nikdo přišel.",
+      "answer": "Nikdo nepřišel."
+    },
+    {
+      "prompt": "Jana: Přečetla jsem knihu za dvě hodiny. → Tamamlanmayı değil iki saatlik süreci anlat.",
+      "answer": "Četla jsem knihu dvě hodiny."
+    },
+    {
+      "prompt": "Etken → edilgen: Autoři napsali zprávu.",
+      "answer": "Zpráva byla napsána."
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "questions": [
+    {
+      "prompt": "Bydlím v ______.",
+      "answer": "Praze",
+      "options": [
+        "Praha",
+        "Prahy",
+        "Praze",
+        "Prahu"
+      ]
+    },
+    {
+      "prompt": "Studuji na ______.",
+      "answer": "univerzitě",
+      "options": [
+        "univerzitu",
+        "univerzitě",
+        "univerzitou",
+        "univerzita"
+      ]
+    },
+    {
+      "prompt": "Čtu o ______.",
+      "answer": "fyzice",
+      "options": [
+        "fyzice",
+        "fyziku",
+        "fyzikou",
+        "fyzika"
+      ]
+    },
+    {
+      "prompt": "Sedím v ______.",
+      "answer": "pokoji",
+      "options": [
+        "pokoj",
+        "pokoje",
+        "pokojem",
+        "pokoji"
+      ]
+    },
+    {
+      "prompt": "Kniha leží na ______.",
+      "answer": "stole",
+      "options": [
+        "stůl",
+        "stole",
+        "stoly",
+        "stolem"
+      ]
+    },
+    {
+      "prompt": "Mluvíme o ______.",
+      "answer": "kolegovi",
+      "options": [
+        "kolegovi",
+        "kolegu",
+        "kolegou",
+        "kolega"
+      ]
+    },
+    {
+      "prompt": "Při ______ poslouchám hudbu.",
+      "answer": "práci",
+      "options": [
+        "práci",
+        "práce",
+        "prací",
+        "pracím"
+      ]
+    },
+    {
+      "prompt": "Po ______ půjdu domů.",
+      "answer": "obědě",
+      "options": [
+        "oběd",
+        "obědem",
+        "obědě",
+        "obědy"
+      ]
+    },
+    {
+      "prompt": "Jsem v ______.",
+      "answer": "autě",
+      "options": [
+        "auto",
+        "auta",
+        "autem",
+        "autě"
+      ]
+    },
+    {
+      "prompt": "______ mluvíš? (Kimin hakkında?)",
+      "answer": "O kom",
+      "options": [
+        "O koho",
+        "O kom",
+        "Komu",
+        "S kým"
+      ]
+    },
+    {
+      "prompt": "Mluvíme o ______. (student, çoğul)",
+      "answer": "studentech"
+    },
+    {
+      "prompt": "Děti si hrají v ______. (park, çoğul)",
+      "answer": "parcích"
+    },
+    {
+      "prompt": "Čteme o ______. (dítě, çoğul)",
+      "answer": "dětech"
+    },
+    {
+      "prompt": "Mluvím o ______. (člověk, çoğul)",
+      "answer": "lidech"
+    },
+    {
+      "prompt": "Bydlíme v ______. (město, çoğul)",
+      "answer": "městech"
+    },
+    {
+      "prompt": "Píšu o ______. (moře, çoğul)",
+      "answer": "mořích"
+    },
+    {
+      "prompt": "Pracujeme v ______. (ta nová laboratoř, tekil)",
+      "answer": "té nové laboratoři"
+    },
+    {
+      "prompt": "Mluvíme o ______. (ten mladý vědec, tekil)",
+      "answer": "tom mladém vědci",
+      "alternatives": [
+        "tom mladém vědcovi"
+      ]
+    },
+    {
+      "prompt": "Čtu o ______. (to moderní zařízení, tekil)",
+      "answer": "tom moderním zařízení"
+    },
+    {
+      "prompt": "Studuji v ______. (ty velké knihovny, çoğul)",
+      "answer": "těch velkých knihovnách"
+    },
+    {
+      "prompt": "Mluvíš o ______? (já)",
+      "answer": "mně"
+    },
+    {
+      "prompt": "Přemýšlím o ______. (ty)",
+      "answer": "tobě"
+    },
+    {
+      "prompt": "Čtu o ______. (on)",
+      "answer": "něm"
+    },
+    {
+      "prompt": "Mluvili jsme o ______. (ona, tekil)",
+      "answer": "ní"
+    },
+    {
+      "prompt": "Píšeš o ______? (oni)",
+      "answer": "nich"
+    },
+    {
+      "prompt": "Petr mluví o ______. (özne kendisi hakkında)",
+      "answer": "sobě"
+    },
+    {
+      "prompt": "Sním o ______. (můj budoucí život)",
+      "answer": "mém budoucím životě"
+    },
+    {
+      "prompt": "Záleží na ______. (tvůj názor)",
+      "answer": "tvém názoru"
+    },
+    {
+      "prompt": "Pokračujeme v ______. (náš výzkum)",
+      "answer": "našem výzkumu"
+    },
+    {
+      "prompt": "Pracuji na ______. (svůj článek)",
+      "answer": "svém článku"
+    },
+    {
+      "prompt": "Tamamla: Jsem na ______, potom jdu na ______. (pošta, her iki boşluk) (İki boşluğu sırayla noktalı virgülle ayır.)",
+      "answer": "poště; poštu"
+    },
+    {
+      "prompt": "Tamamla: Běhám v ______, večer jdu do ______. (park, her iki boşluk) (İki boşluğu sırayla noktalı virgülle ayır.)",
+      "answer": "parku; parku"
+    },
+    {
+      "prompt": "Tamamla: Mluvím o ______, ale žádám o ______. (stipendium, her iki boşluk) (İki boşluğu sırayla noktalı virgülle ayır.)",
+      "answer": "stipendiu; stipendium"
+    },
+    {
+      "prompt": "Hatayı düzelt: Po zkoušku jdeme domů.",
+      "answer": "Po zkoušce jdeme domů."
+    },
+    {
+      "prompt": "Hatayı düzelt: Bydlím v Brno.",
+      "answer": "Bydlím v Brně."
+    },
+    {
+      "prompt": "Hatayı düzelt: Mluvím o nové metodu.",
+      "answer": "Mluvím o nové metodě."
+    },
+    {
+      "prompt": "Hatayı düzelt: Při měření pracujeme na nový model.",
+      "answer": "Při měření pracujeme na novém modelu."
+    },
+    {
+      "prompt": "Tamamla: Diskutujeme o ______. (pět výsledků)",
+      "answer": "pěti výsledcích"
+    },
+    {
+      "prompt": "İlgi zamiri: Město, ve ______ bydlím, je krásné. (který)",
+      "answer": "kterém"
+    },
+    {
+      "prompt": "İlgi zamiri: Metrika, o ______ píšeme, je stacionární. (jenž / jež)",
+      "answer": "níž"
+    },
+    {
+      "prompt": "O víkendu budu ______.",
+      "answer": "v Praze",
+      "options": [
+        "v Praze",
+        "do Prahy",
+        "na Prahu",
+        "v Prahu"
+      ]
+    },
+    {
+      "prompt": "Výsledek závisí ______ parametru.",
+      "answer": "na",
+      "options": [
+        "k",
+        "do",
+        "na",
+        "s"
+      ]
+    },
+    {
+      "prompt": "Píšu o ______.",
+      "answer": "těchto problémech",
+      "options": [
+        "těchto problémech",
+        "tyto problémy",
+        "těmito problémy",
+        "těmto problémům"
+      ]
+    },
+    {
+      "prompt": "Sejdeme se ______.",
+      "answer": "v pátek",
+      "options": [
+        "v páteku",
+        "v pátek",
+        "v pátku",
+        "na pátek"
+      ]
+    },
+    {
+      "prompt": "Při ______ (řešení, tekil) rovnice používáme numerické metody.",
+      "answer": "řešení"
+    },
+    {
+      "prompt": "Mluvíme o ______. (oba experimenty)",
+      "answer": "obou experimentech"
+    },
+    {
+      "prompt": "Doplň: V ______ jsem studovala v Brně. (rok 2025)",
+      "answer": "roce 2025"
+    },
+    {
+      "prompt": "Hatayı düzelt: Mluvíme o nichům.",
+      "answer": "Mluvíme o nich."
+    },
+    {
+      "prompt": "Hatayı düzelt: Ve třech městům jsou univerzity.",
+      "answer": "Ve třech městech jsou univerzity."
+    },
+    {
+      "prompt": "Çekçeye çevir: Bu makalede genel görelilik hakkında yazıyoruz. (psát)",
+      "answer": "V tomto článku píšeme o obecné relativitě."
+    },
+    {
+      "prompt": "Çekçeye çevir: Sınavdan sonra kütüphanede çalışıyorum. (studovat)",
+      "answer": "Po zkoušce studuji v knihovně."
+    },
+    {
+      "prompt": "Çekçeye çevir: İki yeni yöntem üzerinde çalışıyoruz. (pracovat)",
+      "answer": "Pracujeme na dvou nových metodách."
+    }
+  ]
+}

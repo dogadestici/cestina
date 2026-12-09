@@ -1,0 +1,220 @@
+{
+  "questions": [
+    {
+      "prompt": "Her sabah yıkanıyorum. Každé ráno ___ myju. (se / si)",
+      "answer": "se"
+    },
+    {
+      "prompt": "Čistím ___ zuby. (se / si)",
+      "answer": "si"
+    },
+    {
+      "prompt": "Petr ___ holí. (se / si)",
+      "answer": "se"
+    },
+    {
+      "prompt": "Kupujeme ___ lístky na koncert. (se / si)",
+      "answer": "si"
+    },
+    {
+      "prompt": "Děti ___ smějí. (se / si)",
+      "answer": "se"
+    },
+    {
+      "prompt": "Jana ___ stěžuje na hluk. (se / si)",
+      "answer": "si"
+    },
+    {
+      "prompt": "Učím studenty matematiku. → Kendim matematik öğreniyorum.",
+      "answer": "Učím se matematiku."
+    },
+    {
+      "prompt": "Vracím knihu. → Eve dönüyorum.",
+      "answer": "Vracím se domů."
+    },
+    {
+      "prompt": "Já ___ (zajímat se) o fyziku.",
+      "answer": "se zajímám"
+    },
+    {
+      "prompt": "My ___ (pamatovat si) jeho jméno.",
+      "answer": "si pamatujeme"
+    },
+    {
+      "prompt": "Bojím se ___ (těžká zkouška).",
+      "answer": "těžké zkoušky"
+    },
+    {
+      "prompt": "Věnuje se ___ (moderní fyzika).",
+      "answer": "moderní fyzice"
+    },
+    {
+      "prompt": "Zajímáme se o ___ (obecná relativita).",
+      "answer": "obecnou relativitu"
+    },
+    {
+      "prompt": "Těším se na ___ (nový semestr).",
+      "answer": "nový semestr"
+    },
+    {
+      "prompt": "Účastní se ___ (mezinárodní konference).",
+      "answer": "mezinárodní konference"
+    },
+    {
+      "prompt": "Zabývá se ___ (teoretická mechanika).",
+      "answer": "teoretickou mechanikou"
+    },
+    {
+      "prompt": "Dívám se na ___ (já kendim, vurgulu dönüşlü zamir).",
+      "answer": "sebe"
+    },
+    {
+      "prompt": "Mluvím o ___ (kendi hakkımda).",
+      "answer": "sobě"
+    },
+    {
+      "prompt": "Nejdřív musíš věřit ___ (kendine, vurgulu).",
+      "answer": "sobě"
+    },
+    {
+      "prompt": "Vezmi si ___ (yanına) vodu.",
+      "answer": "s sebou"
+    },
+    {
+      "prompt": "Včera ___ (já, kadın, učit se, geçmiş) doma.",
+      "answer": "jsem se učila"
+    },
+    {
+      "prompt": "Kdy ___ (ty, kadın, vrátit se) domů?",
+      "answer": "ses vrátila"
+    },
+    {
+      "prompt": "Co ___ (ty, erkek, koupit si) včera?",
+      "answer": "sis koupil"
+    },
+    {
+      "prompt": "Děvčata ___ (smát se, geçmiş).",
+      "answer": "se smála"
+    },
+    {
+      "prompt": "Zítra ___ (já, učit se, IPF) česky.",
+      "answer": "se budu učit",
+      "alternatives": [
+        "budu se učit"
+      ]
+    },
+    {
+      "prompt": "Zítra ___ (já, naučit se, PF) deset slov.",
+      "answer": "se naučím"
+    },
+    {
+      "prompt": "Kdy ___ (ty, kadın, vrátit se, koşul)?",
+      "answer": "by ses vrátila"
+    },
+    {
+      "prompt": "Co ___ (ty, kadın, přát si, koşul)?",
+      "answer": "by sis přála"
+    },
+    {
+      "prompt": "Tek kişiye emir: (odpočinout si)!",
+      "answer": "Odpočiň si!"
+    },
+    {
+      "prompt": "Bir gruba olumsuz emir: (bát se)!",
+      "answer": "Nebojte se!"
+    },
+    {
+      "prompt": "Kelimeleri nötr sıraya diz: včera / jsem / si / ho / koupila.",
+      "answer": "Včera jsem si ho koupila."
+    },
+    {
+      "prompt": "Kelimeleri diz: po dlouhé cestě / jsme / si / odpočinuli.",
+      "answer": "Po dlouhé cestě jsme si odpočinuli."
+    },
+    {
+      "prompt": "Düzelt: Nevím, proč jsi si to koupila.",
+      "answer": "Nevím, proč sis to koupila."
+    },
+    {
+      "prompt": "Düzelt: Se učím každý den.",
+      "answer": "Každý den se učím.",
+      "alternatives": [
+        "Učím se každý den."
+      ]
+    },
+    {
+      "prompt": "Karşılıklı anlamda tamamla: Jana a Petr ___ pomáhají.",
+      "answer": "si"
+    },
+    {
+      "prompt": "Karşılıklı anlamda tamamla: Jana a Petr ___ objali.",
+      "answer": "se"
+    },
+    {
+      "prompt": "Dönüşlü edilgene dönüştür: Vědci měří teplotu.",
+      "answer": "Teplota se měří."
+    },
+    {
+      "prompt": "Dönüşlü edilgene dönüştür: Vědci hodnotili výsledky.",
+      "answer": "Výsledky se hodnotily."
+    },
+    {
+      "prompt": "Kişisiz geçmiş: V laboratoři se ___ (pracovat).",
+      "answer": "pracovalo"
+    },
+    {
+      "prompt": "Türünü belirle: Sklo se rozbilo. (gerçek dönüşlü / kendiliğinden değişim)",
+      "answer": "kendiliğinden değişim",
+      "manual": true
+    },
+    {
+      "prompt": "Mám rád svou práci. → Jana ... (aynı anlam, kadın).",
+      "answer": "Jana má ráda svou práci."
+    },
+    {
+      "prompt": "Düzelt: Stěžuji se na nedostatek času.",
+      "answer": "Stěžuji si na nedostatek času."
+    },
+    {
+      "prompt": "Düzelt: Ptám se učiteli.",
+      "answer": "Ptám se učitele."
+    },
+    {
+      "prompt": "Düzelt: Včera jsme se koupili nové knihy.",
+      "answer": "Včera jsme si koupili nové knihy."
+    },
+    {
+      "prompt": "Düzelt: Proč bys se neúčastnila konference?",
+      "answer": "Proč by ses neúčastnila konference?"
+    },
+    {
+      "prompt": "Tamamla: V této práci se ___ (zkoumat, şimdiki) vlastnosti prostoru.",
+      "answer": "zkoumají"
+    },
+    {
+      "prompt": "Tamamla: Včera se mi tato rovnice dobře ___ (řešit, geçmiş).",
+      "answer": "řešila"
+    },
+    {
+      "prompt": "Tamamla: Musím ___ (dinlenmek, PF).",
+      "answer": "si odpočinout"
+    },
+    {
+      "prompt": "Tamamla: Vím, že ___ (ty, kadın, rozhodnout se, geçmiş) studovat v Brně.",
+      "answer": "ses rozhodla"
+    },
+    {
+      "prompt": "Dönüştür: Tým zpracoval data. (být + edilgen ortaç, geçmiş)",
+      "answer": "Data byla zpracována týmem."
+    },
+    {
+      "prompt": "Türünü belirle: Tato kniha se snadno čte.",
+      "answer": "orta yapı / kolaylık bildiren yapı",
+      "manual": true
+    },
+    {
+      "prompt": "Çevir: Dün kendime bir kitap aldım. (kadın, koupit)",
+      "answer": "Včera jsem si koupila knihu."
+    }
+  ]
+}

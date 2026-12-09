@@ -1,0 +1,357 @@
+{
+  "questions": [
+    {
+      "prompt": "To je kniha _____. (student)",
+      "answer": "studenta",
+      "options": [
+        "student",
+        "studenta",
+        "studentovi",
+        "studentem"
+      ]
+    },
+    {
+      "prompt": "Piju čaj bez _____. (cukr)",
+      "answer": "cukru",
+      "options": [
+        "cukru",
+        "cukr",
+        "cukrem",
+        "cukry"
+      ]
+    },
+    {
+      "prompt": "Jdu do _____. (škola)",
+      "answer": "školy",
+      "options": [
+        "škole",
+        "školu",
+        "školy",
+        "školou"
+      ]
+    },
+    {
+      "prompt": "To je výsledek _____. (experiment)",
+      "answer": "experimentu",
+      "options": [
+        "experimentem",
+        "experimentu",
+        "experiment",
+        "experimenty"
+      ]
+    },
+    {
+      "prompt": "Vracíme se z _____. (město)",
+      "answer": "města",
+      "options": [
+        "městě",
+        "městem",
+        "město",
+        "města"
+      ]
+    },
+    {
+      "prompt": "To je kolega _____. (učitel)",
+      "answer": "učitele",
+      "options": [
+        "učitele",
+        "učiteli",
+        "učitel",
+        "učitelem"
+      ]
+    },
+    {
+      "prompt": "Sedím vedle _____. (žena)",
+      "answer": "ženy",
+      "options": [
+        "ženou",
+        "ženu",
+        "ženy",
+        "ženě"
+      ]
+    },
+    {
+      "prompt": "Potřebuji trochu _____. (voda)",
+      "answer": "vody",
+      "options": [
+        "vodu",
+        "vody",
+        "vodě",
+        "vodou"
+      ]
+    },
+    {
+      "prompt": "Jdu od _____. (soudce)",
+      "answer": "soudce",
+      "options": [
+        "soudcem",
+        "soudci",
+        "soudců",
+        "soudce"
+      ]
+    },
+    {
+      "prompt": "Jsme u _____. (moře)",
+      "answer": "moře",
+      "options": [
+        "moře",
+        "mořem",
+        "moři",
+        "moří"
+      ]
+    },
+    {
+      "prompt": "V knihovně je mnoho _____. (kniha)",
+      "answer": "knih"
+    },
+    {
+      "prompt": "Na fakultě studuje pět _____. (student)",
+      "answer": "studentů"
+    },
+    {
+      "prompt": "Potřebujeme několik _____. (počítač)",
+      "answer": "počítačů"
+    },
+    {
+      "prompt": "Ve třídě je šest _____. (dítě)",
+      "answer": "dětí"
+    },
+    {
+      "prompt": "Mám málo _____. (peníze)",
+      "answer": "peněz"
+    },
+    {
+      "prompt": "Připravili jsme deset _____. (otázka)",
+      "answer": "otázek"
+    },
+    {
+      "prompt": "Dům má pět _____. (okno)",
+      "answer": "oken"
+    },
+    {
+      "prompt": "V sále je hodně _____. (člověk)",
+      "answer": "lidí"
+    },
+    {
+      "prompt": "Analyzujeme výsledky několika _____. (měření)",
+      "answer": "měření"
+    },
+    {
+      "prompt": "V seznamu je osm _____. (město)",
+      "answer": "měst"
+    },
+    {
+      "prompt": "Bez _____ nemohu pracovat. (nový počítač)",
+      "answer": "nového počítače"
+    },
+    {
+      "prompt": "To je název _____. (nová metoda)",
+      "answer": "nové metody"
+    },
+    {
+      "prompt": "Bydlím poblíž _____. (moderní univerzita)",
+      "answer": "moderní univerzity"
+    },
+    {
+      "prompt": "Zkoumáme vlastnosti _____. (nové materiály)",
+      "answer": "nových materiálů"
+    },
+    {
+      "prompt": "To je výsledek _____. (naše práce)",
+      "answer": "naší práce"
+    },
+    {
+      "prompt": "Nemohu odejít bez _____. (ty)",
+      "answer": "tebe"
+    },
+    {
+      "prompt": "Bojím se _____. (on, kısa biçim)",
+      "answer": "ho"
+    },
+    {
+      "prompt": "Přišel jsem od _____. (ona)",
+      "answer": "ní"
+    },
+    {
+      "prompt": "Bez _____ (já) to nezvládneš. Geniş edat biçimini de düzelt.",
+      "answer": "beze mě",
+      "alternatives": [
+        "beze mne"
+      ]
+    },
+    {
+      "prompt": "Petr se bojí _____. (svůj učitel)",
+      "answer": "svého učitele"
+    },
+    {
+      "prompt": "Jsem ve škole. → Okuldan dönüyorum. (vracím se)",
+      "answer": "Vracím se ze školy."
+    },
+    {
+      "prompt": "Jdu k lékaři. → Doktorun yanındayım.",
+      "answer": "Jsem u lékaře."
+    },
+    {
+      "prompt": "Mám čaj s cukrem. → Şekersiz çayım var.",
+      "answer": "Mám čaj bez cukru."
+    },
+    {
+      "prompt": "To je kniha. Patří studentovi. → Birleştir: To je ...",
+      "answer": "To je kniha studenta."
+    },
+    {
+      "prompt": "Dva studenti přišli. → Beş öğrenci geldi.",
+      "answer": "Pět studentů přišlo."
+    },
+    {
+      "prompt": "Tři knihy jsou na stole. → Masada altı kitap var.",
+      "answer": "Na stole je šest knih.",
+      "alternatives": [
+        "Šest knih je na stole."
+      ]
+    },
+    {
+      "prompt": "Jsem u sestry. → Kız kardeşimden geliyorum. (jdu)",
+      "answer": "Jdu od sestry."
+    },
+    {
+      "prompt": "Mám hodně času. → Az zamanım var.",
+      "answer": "Mám málo času."
+    },
+    {
+      "prompt": "Jdu z Brna. → Brno’ya gidiyorum.",
+      "answer": "Jdu do Brna."
+    },
+    {
+      "prompt": "Studuji podle pravidel. → Kurallar olmadan çalışıyorum.",
+      "answer": "Studuji bez pravidel."
+    },
+    {
+      "prompt": "Bojím se zkoušku.",
+      "answer": "Bojím se zkoušky."
+    },
+    {
+      "prompt": "Mám málo knihy. (birden fazla kitap kastediliyor)",
+      "answer": "Mám málo knih."
+    },
+    {
+      "prompt": "Jdu do nový školy.",
+      "answer": "Jdu do nové školy."
+    },
+    {
+      "prompt": "Bez ho nemůžeme začít.",
+      "answer": "Bez něho nemůžeme začít.",
+      "alternatives": [
+        "Bez něj nemůžeme začít."
+      ]
+    },
+    {
+      "prompt": "Nemám knihy. (tek bir kitabım yok anlamında, normal nesne)",
+      "answer": "Nemám knihu."
+    },
+    {
+      "prompt": "Pět studentů přišli.",
+      "answer": "Pět studentů přišlo."
+    },
+    {
+      "prompt": "Během _____ jsme zjistili chybu. (podrobná analýza dat)",
+      "answer": "podrobné analýzy dat"
+    },
+    {
+      "prompt": "Termín je do _____. (konec týdne)",
+      "answer": "konce týdne"
+    },
+    {
+      "prompt": "Výsledky _____ jsou přesné. (nový experiment)",
+      "answer": "nového experimentu"
+    },
+    {
+      "prompt": "Odešli bez _____. (dva kolegové)",
+      "answer": "dvou kolegů"
+    },
+    {
+      "prompt": "Přijel jsem _____.",
+      "answer": "z Prahy",
+      "options": [
+        "do Praha",
+        "z Prahy",
+        "z Prahu",
+        "od Prahou"
+      ]
+    },
+    {
+      "prompt": "Potřebujeme litr _____.",
+      "answer": "mléka",
+      "options": [
+        "mléku",
+        "mlékem",
+        "mléka",
+        "mléko"
+      ]
+    },
+    {
+      "prompt": "Bojí se _____.",
+      "answer": "jejího psa",
+      "options": [
+        "jejího psa",
+        "její pes",
+        "jejím psem",
+        "jejího psovi"
+      ]
+    },
+    {
+      "prompt": "Na konferenci vystoupilo deset _____.",
+      "answer": "vědců",
+      "options": [
+        "vědci",
+        "vědcům",
+        "vědce",
+        "vědců"
+      ]
+    },
+    {
+      "prompt": "Bez _____ nepůjdu.",
+      "answer": "tebe",
+      "options": [
+        "ti",
+        "tě",
+        "tebe",
+        "tobě"
+      ]
+    },
+    {
+      "prompt": "To se týká _____.",
+      "answer": "nového projektu",
+      "options": [
+        "nový projekt",
+        "nového projektu",
+        "novým projektem",
+        "novému projektu"
+      ]
+    },
+    {
+      "prompt": "Jdu do _____. (moderní muzeum)",
+      "answer": "moderního muzea"
+    },
+    {
+      "prompt": "Na stole je sedm _____. (nová jablka)",
+      "answer": "nových jablek"
+    },
+    {
+      "prompt": "Düzelt: Všimla si změnu.",
+      "answer": "Všimla si změny."
+    },
+    {
+      "prompt": "Çevir: Öğrencinin yeni kitabı. (nová kniha, student)",
+      "answer": "nová kniha studenta"
+    },
+    {
+      "prompt": "Dönüştür: Čtyři vědci přišli. → Yedi bilim insanı geldi.",
+      "answer": "Sedm vědců přišlo."
+    },
+    {
+      "prompt": "Çevir: Deneyin sonuçları. (výsledky, experiment)",
+      "answer": "výsledky experimentu"
+    }
+  ]
+}

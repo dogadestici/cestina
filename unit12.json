@@ -1,0 +1,132 @@
+{
+  "questions": [
+    {
+      "prompt": "Petr: ______, pojď sem.",
+      "answer": "Petře"
+    },
+    {
+      "prompt": "Jana: ______, máš čas?",
+      "answer": "Jano"
+    },
+    {
+      "prompt": "Marek: ______, kde jsi?",
+      "answer": "Marku"
+    },
+    {
+      "prompt": "učitel: Pane ______, mám otázku.",
+      "answer": "učiteli"
+    },
+    {
+      "prompt": "kolega: Milý ______, děkuji.",
+      "answer": "kolego"
+    },
+    {
+      "prompt": "Marie: ______, počkej!",
+      "answer": "Marie"
+    },
+    {
+      "prompt": "otec: Milý ______, děkuji.",
+      "answer": "otče"
+    },
+    {
+      "prompt": "soudce: Pane ______, prosím.",
+      "answer": "soudce"
+    },
+    {
+      "prompt": "Novák: Dobrý den, pane ______.",
+      "answer": "Nováku"
+    },
+    {
+      "prompt": "Pavel: ______, co děláš?",
+      "answer": "Pavle"
+    },
+    {
+      "prompt": "sestra: Milá ______, pojď dál.",
+      "answer": "sestro"
+    },
+    {
+      "prompt": "Tomáš: ______, jsi doma?",
+      "answer": "Tomáši"
+    },
+    {
+      "prompt": "studenti: Milí ______, vítejte.",
+      "answer": "studenti"
+    },
+    {
+      "prompt": "dítě: Milé ______, pojď sem.",
+      "answer": "dítě"
+    },
+    {
+      "prompt": "Karel: ______, poslouchej.",
+      "answer": "Karle"
+    },
+    {
+      "prompt": "syn: Můj milý ______, počkej.",
+      "answer": "synu"
+    },
+    {
+      "prompt": "profesorka: Vážená paní ______,",
+      "answer": "profesorko"
+    },
+    {
+      "prompt": "docent: Vážený pane ______,",
+      "answer": "docente"
+    },
+    {
+      "prompt": "inženýr: Dobrý den, pane ______.",
+      "answer": "inženýre"
+    },
+    {
+      "prompt": "Nováková: Vážená paní ______,",
+      "answer": "Nováková"
+    },
+    {
+      "prompt": "Düzelt: Děkuji Jano.",
+      "answer": "Děkuji, Jano."
+    },
+    {
+      "prompt": "Düzelt: Pane doktor, můžete mi pomoci?",
+      "answer": "Pane doktore, můžete mi pomoci?"
+    },
+    {
+      "prompt": "Düzelt: Milý kolegové, vítejte.",
+      "answer": "Milí kolegové, vítejte."
+    },
+    {
+      "prompt": "Düzelt: Můžete mi pane profesore pomoci?",
+      "answer": "Můžete mi, pane profesore, pomoci?"
+    },
+    {
+      "prompt": "Aşağıdakini resmî hitaba dönüştür: pan děkan",
+      "answer": "Vážený pane děkane,"
+    },
+    {
+      "prompt": "Doğrudan samimi hitaba dönüştür: Eva je tady. (Eva, burada mısın?)",
+      "answer": "Evo, jsi tady?"
+    },
+    {
+      "prompt": "Düzelt: Vážený pane soudče,",
+      "answer": "Vážený pane soudce,"
+    },
+    {
+      "prompt": "Düzelt: Milá děti, poslouchejte.",
+      "answer": "Milé děti, poslouchejte."
+    },
+    {
+      "prompt": "Kibar tekil biçime dönüştür: Jano, můžeš mi pomoci? (paní doktorka)",
+      "answer": "Paní doktorko, můžete mi pomoci?"
+    },
+    {
+      "prompt": "chlapec: Milý ______, pojď sem.",
+      "answer": "chlapče"
+    },
+    {
+      "prompt": "člověk: Milý ______, poslouchej.",
+      "answer": "člověče"
+    },
+    {
+      "prompt": "Düzelt: Dobrý den pane Novák.",
+      "answer": "Dobrý den, pane Nováku."
+    }
+  ]
+}

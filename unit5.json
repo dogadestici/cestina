@@ -1,0 +1,347 @@
+{
+  "questions": [
+    {
+      "prompt": "___ student čte knihu.",
+      "answer": "Ten",
+      "options": [
+        "Ta",
+        "Ten",
+        "To",
+        "Ti"
+      ]
+    },
+    {
+      "prompt": "___ je nové město.",
+      "answer": "To",
+      "options": [
+        "Ti",
+        "Ty",
+        "To",
+        "Ta"
+      ]
+    },
+    {
+      "prompt": "Ta ___ je velká.",
+      "answer": "škola",
+      "options": [
+        "škola",
+        "školu",
+        "školy",
+        "školou"
+      ]
+    },
+    {
+      "prompt": "Ti noví ___ pracují.",
+      "answer": "studenti",
+      "options": [
+        "studenty",
+        "studentů",
+        "studenta",
+        "studenti"
+      ]
+    },
+    {
+      "prompt": "Ty nové ___ jsou na stole.",
+      "answer": "knihy",
+      "options": [
+        "knihu",
+        "knihy",
+        "knihou",
+        "knih"
+      ]
+    },
+    {
+      "prompt": "___ města jsou velká.",
+      "answer": "Ta",
+      "options": [
+        "Ta",
+        "Ti",
+        "Ten",
+        "Ty"
+      ]
+    },
+    {
+      "prompt": "Petr je ___. (öğrenci, nominativ)",
+      "answer": "student",
+      "options": [
+        "studenta",
+        "studentem",
+        "student",
+        "studentovi"
+      ]
+    },
+    {
+      "prompt": "Kdo čte? — ___ čte.",
+      "answer": "Učitel",
+      "options": [
+        "Učitele",
+        "Učiteli",
+        "Učitelem",
+        "Učitel"
+      ]
+    },
+    {
+      "prompt": "To ___ nové počítače.",
+      "answer": "jsou",
+      "options": [
+        "je",
+        "jsou",
+        "jsi",
+        "jsme"
+      ]
+    },
+    {
+      "prompt": "Věc sözcüğünün doğru belirleyicisi hangisi?",
+      "answer": "ta",
+      "options": [
+        "ta",
+        "ten",
+        "to",
+        "ti"
+      ]
+    },
+    {
+      "prompt": "___ (dům) stojí u řeky.",
+      "answer": "Dům"
+    },
+    {
+      "prompt": "___ (žena, çoğul) pracují.",
+      "answer": "Ženy"
+    },
+    {
+      "prompt": "___ (město, çoğul) jsou velká.",
+      "answer": "Města"
+    },
+    {
+      "prompt": "___ (student, çoğul) studují.",
+      "answer": "Studenti"
+    },
+    {
+      "prompt": "___ (stroj, çoğul) fungují.",
+      "answer": "Stroje"
+    },
+    {
+      "prompt": "___ (kuře, çoğul) jsou malá.",
+      "answer": "Kuřata"
+    },
+    {
+      "prompt": "___ (učitel, çoğul) učí.",
+      "answer": "Učitelé"
+    },
+    {
+      "prompt": "___ (žák, çoğul) čtou.",
+      "answer": "Žáci"
+    },
+    {
+      "prompt": "___ (nový) kniha leží na stole.",
+      "answer": "Nová"
+    },
+    {
+      "prompt": "___ (nový) města vznikají.",
+      "answer": "Nová"
+    },
+    {
+      "prompt": "Ten nový student je doma. (Çoğul yap.)",
+      "answer": "Ti noví studenti jsou doma."
+    },
+    {
+      "prompt": "Ta nová škola je velká. (Çoğul yap.)",
+      "answer": "Ty nové školy jsou velké."
+    },
+    {
+      "prompt": "To nové město je krásné. (Çoğul yap.)",
+      "answer": "Ta nová města jsou krásná."
+    },
+    {
+      "prompt": "Ty nové stoly jsou tady. (Tekil yap.)",
+      "answer": "Ten nový stůl je tady."
+    },
+    {
+      "prompt": "Student vidí učitele. (Özne ile nesnenin görevini değiştir, anlam değişebilir.)",
+      "answer": "Učitel vidí studenta."
+    },
+    {
+      "prompt": "To je nová kniha. (Çoğul yap.)",
+      "answer": "To jsou nové knihy."
+    },
+    {
+      "prompt": "Dítě přišlo. (Çoğul yap.)",
+      "answer": "Děti přišly."
+    },
+    {
+      "prompt": "Petr je učitel. (İsim yüklemini instrumentál yap.)",
+      "answer": "Petr je učitelem."
+    },
+    {
+      "prompt": "Ta nový kniha je na stole.",
+      "answer": "Ta nová kniha je na stole."
+    },
+    {
+      "prompt": "Ti nové studenti pracují.",
+      "answer": "Ti noví studenti pracují."
+    },
+    {
+      "prompt": "To jsou nové město.",
+      "answer": "To je nové město.",
+      "alternatives": [
+        "To jsou nová města."
+      ]
+    },
+    {
+      "prompt": "Děti přišli domů.",
+      "answer": "Děti přišly domů."
+    },
+    {
+      "prompt": "Petr a Eva přišly včas.",
+      "answer": "Petr a Eva přišli včas."
+    },
+    {
+      "prompt": "Vidím studenti.",
+      "answer": "Vidím studenty."
+    },
+    {
+      "prompt": "Pět studentů ___ (přijít, geçmiş zaman).",
+      "answer": "přišlo"
+    },
+    {
+      "prompt": "Dva studenti ___ (přijít, geçmiş zaman).",
+      "answer": "přišli"
+    },
+    {
+      "prompt": "Města a divadla ___ (být, geçmiş zaman) otevřena.",
+      "answer": "byla"
+    },
+    {
+      "prompt": "Škola a muzeum ___ (být, geçmiş zaman) otevřeny.",
+      "answer": "byly"
+    },
+    {
+      "prompt": "Výsledky experimentu jsou přesné. Nominativ olan ismi yaz.",
+      "answer": "Výsledky"
+    },
+    {
+      "prompt": "Čtu knihy. Knihy leží na stole. İki knihy biçiminin hâlini sırayla yaz.",
+      "answer": "akuzativ / nominativ"
+    },
+    {
+      "prompt": "___ kolega je tady.",
+      "answer": "Ten",
+      "options": [
+        "Ta",
+        "Ten",
+        "To",
+        "Ty"
+      ]
+    },
+    {
+      "prompt": "___ moderní města jsou velká.",
+      "answer": "Ta",
+      "options": [
+        "Ti",
+        "Ty",
+        "Ta",
+        "Ten"
+      ]
+    },
+    {
+      "prompt": "Tekil stůl sözcüğünün nominativ çoğulu hangisi?",
+      "answer": "stoly",
+      "options": [
+        "stůly",
+        "stolů",
+        "stolem",
+        "stoly"
+      ]
+    },
+    {
+      "prompt": "Učitelé ___ včera. (přijít)",
+      "answer": "přišli",
+      "options": [
+        "přišli",
+        "přišly",
+        "přišla",
+        "přišel"
+      ]
+    },
+    {
+      "prompt": "To ___ nové knihy.",
+      "answer": "jsou",
+      "options": [
+        "je",
+        "jsou",
+        "jsi",
+        "jsem"
+      ]
+    },
+    {
+      "prompt": "Děti ___ doma. (být, geçmiş)",
+      "answer": "byly",
+      "options": [
+        "byli",
+        "byla",
+        "byly",
+        "byl"
+      ]
+    },
+    {
+      "prompt": "Studenta vidí učitel. Özne hangisidir?",
+      "answer": "učitel",
+      "options": [
+        "Studenta",
+        "vidí",
+        "ikisi de",
+        "učitel"
+      ]
+    },
+    {
+      "prompt": "Ta ___ je dlouhá.",
+      "answer": "píseň",
+      "options": [
+        "píseň",
+        "písni",
+        "písní",
+        "písně"
+      ]
+    },
+    {
+      "prompt": "Pět knih ___ na stole. (ležet, geçmiş)",
+      "answer": "leželo",
+      "options": [
+        "ležely",
+        "leželo",
+        "leželi",
+        "ležel"
+      ]
+    },
+    {
+      "prompt": "Petr se stal ___.",
+      "answer": "učitelem",
+      "options": [
+        "učitel",
+        "učitele",
+        "učitelem",
+        "učiteli"
+      ]
+    },
+    {
+      "prompt": "___ noví žáci čtou.",
+      "answer": "Ti",
+      "options": [
+        "Ty",
+        "Ta",
+        "To",
+        "Ti"
+      ]
+    },
+    {
+      "prompt": "Je mi zima. Cümlesinde nominativ özne?",
+      "answer": "yok",
+      "options": [
+        "yok",
+        "mi",
+        "zima",
+        "je"
+      ]
+    }
+  ]
+}

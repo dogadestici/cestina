@@ -1,0 +1,305 @@
+{
+  "questions": [
+    {
+      "prompt": "Pomáhám ______.",
+      "answer": "studentovi",
+      "options": [
+        "student",
+        "studenta",
+        "studentovi",
+        "studentem"
+      ]
+    },
+    {
+      "prompt": "Píšu ______.",
+      "answer": "sestře",
+      "options": [
+        "sestru",
+        "sestře",
+        "sestrou",
+        "sestra"
+      ]
+    },
+    {
+      "prompt": "Rozumím ______.",
+      "answer": "češtině",
+      "options": [
+        "češtinou",
+        "češtinu",
+        "češtiny",
+        "češtině"
+      ]
+    },
+    {
+      "prompt": "Jdu k ______.",
+      "answer": "lékaři",
+      "options": [
+        "lékaři",
+        "lékaře",
+        "lékařem",
+        "lékař"
+      ]
+    },
+    {
+      "prompt": "Dávám vodu ______.",
+      "answer": "kuřeti",
+      "options": [
+        "kuře",
+        "kuřete",
+        "kuřeti",
+        "kuřetem"
+      ]
+    },
+    {
+      "prompt": "Přibližuji se k ______.",
+      "answer": "stolu",
+      "options": [
+        "stůl",
+        "stolu",
+        "stolem",
+        "stole"
+      ]
+    },
+    {
+      "prompt": "Kniha patří ______.",
+      "answer": "kolegovi",
+      "options": [
+        "kolegu",
+        "kolega",
+        "kolegou",
+        "kolegovi"
+      ]
+    },
+    {
+      "prompt": "Věřím ______.",
+      "answer": "Petrovi",
+      "options": [
+        "Petrovi",
+        "Petra",
+        "Petr",
+        "Petrem"
+      ]
+    },
+    {
+      "prompt": "Jsem proti ______.",
+      "answer": "návrhu",
+      "options": [
+        "návrh",
+        "návrhem",
+        "návrhu",
+        "návrhy"
+      ]
+    },
+    {
+      "prompt": "______ pomáháš? (Kime?)",
+      "answer": "Komu",
+      "options": [
+        "Kdo",
+        "Komu",
+        "Koho",
+        "Kým"
+      ]
+    },
+    {
+      "prompt": "Pomáhám ______. (student, çoğul)",
+      "answer": "studentům"
+    },
+    {
+      "prompt": "Dávám dárky ______. (dítě, çoğul)",
+      "answer": "dětem"
+    },
+    {
+      "prompt": "Děkuji ______. (žena, çoğul)",
+      "answer": "ženám"
+    },
+    {
+      "prompt": "Přibližujeme se k ______. (moře, çoğul)",
+      "answer": "mořím"
+    },
+    {
+      "prompt": "Věřím ______. (člověk, çoğul)",
+      "answer": "lidem"
+    },
+    {
+      "prompt": "Jdeme vstříc ______. (přání, çoğul)",
+      "answer": "přáním"
+    },
+    {
+      "prompt": "Pomáhám ______. (ten nový kolega, tekil)",
+      "answer": "tomu novému kolegovi"
+    },
+    {
+      "prompt": "Věnuji se ______. (ta moderní metoda, tekil)",
+      "answer": "té moderní metodě"
+    },
+    {
+      "prompt": "Přispíváme k ______. (to dobré řešení, tekil)",
+      "answer": "tomu dobrému řešení"
+    },
+    {
+      "prompt": "Píšu ______. (můj dobrý přítel, çoğul)",
+      "answer": "mým dobrým přátelům"
+    },
+    {
+      "prompt": "Petr ______ napsal. (já, vurgusuz)",
+      "answer": "mi"
+    },
+    {
+      "prompt": "Půjčím ______ knihu. (ty, vurgusuz)",
+      "answer": "ti"
+    },
+    {
+      "prompt": "Včera jsem ______ telefonovala. (on, vurgusuz)",
+      "answer": "mu"
+    },
+    {
+      "prompt": "Jdu k ______. (ona, tekil)",
+      "answer": "ní"
+    },
+    {
+      "prompt": "Jsem proti ______. (oni)",
+      "answer": "nim"
+    },
+    {
+      "prompt": "Věříš ______? (my)",
+      "answer": "nám"
+    },
+    {
+      "prompt": "______ věřím, ale jemu ne. (ty, vurgulu)",
+      "answer": "Tobě"
+    },
+    {
+      "prompt": "Koupila jsem ______ sešit. (özne kendisi için)",
+      "answer": "si"
+    },
+    {
+      "prompt": "İki zamiri tamamla: Petr ______ ______ dal. (já, D; ona, A; vurgusuz)",
+      "answer": "mi ji"
+    },
+    {
+      "prompt": "Děkuji ______ za pomoc. (vy)",
+      "answer": "vám"
+    },
+    {
+      "prompt": "Jdu k ______. (doktor, tekil)",
+      "answer": "doktorovi",
+      "alternatives": [
+        "doktoru"
+      ]
+    },
+    {
+      "prompt": "Díky ______ jsme uspěli. (tvá pomoc)",
+      "answer": "tvé pomoci",
+      "alternatives": [
+        "tvojí pomoci"
+      ]
+    },
+    {
+      "prompt": "Kvůli ______ zůstala doma. (nemoc)",
+      "answer": "nemoci"
+    },
+    {
+      "prompt": "Navzdory ______ pokračujeme. (problém, çoğul)",
+      "answer": "problémům"
+    },
+    {
+      "prompt": "Hatayı düzelt: Rozumím tuto otázku.",
+      "answer": "Rozumím této otázce."
+    },
+    {
+      "prompt": "Hatayı düzelt: Jdu k tebe.",
+      "answer": "Jdu k tobě."
+    },
+    {
+      "prompt": "Hatayı düzelt: Je mě dvacet let.",
+      "answer": "Je mi dvacet let."
+    },
+    {
+      "prompt": "Hatayı düzelt: Chutná mi ty jablka.",
+      "answer": "Chutnají mi ta jablka."
+    },
+    {
+      "prompt": "Edilgene dönüştür: Univerzita poskytla studentům podporu. (Studentům ...)",
+      "answer": "Studentům byla poskytnuta podpora."
+    },
+    {
+      "prompt": "İlgi zamiri: Profesor, ______ píšu, pracuje v Brně. (který)",
+      "answer": "kterému"
+    },
+    {
+      "prompt": "Líbí se ______ ten film. (já)",
+      "answer": "mi",
+      "options": [
+        "mě",
+        "mi",
+        "mnou",
+        "já"
+      ]
+    },
+    {
+      "prompt": "Pomáhám ______.",
+      "answer": "pěti studentům",
+      "options": [
+        "pět studentů",
+        "pěti studentů",
+        "pěti studentům",
+        "pět studentům"
+      ]
+    },
+    {
+      "prompt": "Sedím naproti ______.",
+      "answer": "té nové škole",
+      "options": [
+        "té nové škole",
+        "tu novou školu",
+        "tou novou školou",
+        "ta nová škola"
+      ]
+    },
+    {
+      "prompt": "Včera ______ napsala.",
+      "answer": "jsem mu",
+      "options": [
+        "mu jsem",
+        "jsem mu",
+        "jemu jsem mu",
+        "ho jsem"
+      ]
+    },
+    {
+      "prompt": "Kniha patří ______. (Janina sestra)",
+      "answer": "Janině sestře"
+    },
+    {
+      "prompt": "Výsledky odpovídají ______. (matematický model)",
+      "answer": "matematickému modelu"
+    },
+    {
+      "prompt": "Jdu do ______, potom k ______. (nemocnice; lékař) (İki boşluğu sırayla noktalı virgülle ayır.)",
+      "answer": "nemocnice; lékaři",
+      "alternatives": [
+        "nemocnice; lékařovi"
+      ]
+    },
+    {
+      "prompt": "Hatayı düzelt: Děkuji jim za pomoci.",
+      "answer": "Děkuji jim za pomoc."
+    },
+    {
+      "prompt": "Hatayı düzelt: Pomáháme dvě studentky.",
+      "answer": "Pomáháme dvěma studentkám."
+    },
+    {
+      "prompt": "Çekçeye çevir: Kendime bir kahve alıyorum. (kupovat)",
+      "answer": "Kupuji si kávu."
+    },
+    {
+      "prompt": "Çekçeye çevir: Sayısal yöntemler sayesinde problemi çözüyoruz. (řešit)",
+      "answer": "Díky numerickým metodám řešíme problém."
+    },
+    {
+      "prompt": "Çekçeye çevir: Öğrencilere yeni bir kitap gösteriyorum. (ukazovat)",
+      "answer": "Ukazuji studentům novou knihu."
+    }
+  ]
+}

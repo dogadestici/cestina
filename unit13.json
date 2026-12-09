@@ -1,0 +1,324 @@
+{
+  "questions": [
+    {
+      "prompt": "Na univerzitě studují ______ (student, N).",
+      "answer": "studenti"
+    },
+    {
+      "prompt": "Na stole leží ______ (sešit, N).",
+      "answer": "sešity"
+    },
+    {
+      "prompt": "Vidím ______ (student, A).",
+      "answer": "studenty"
+    },
+    {
+      "prompt": "Bez ______ (muž, G) nezačneme.",
+      "answer": "mužů"
+    },
+    {
+      "prompt": "Pomáhám ______ (předseda, D).",
+      "answer": "předsedům"
+    },
+    {
+      "prompt": "Mluvíme o ______ (soudce, L).",
+      "answer": "soudcích"
+    },
+    {
+      "prompt": "Pracujeme se ______ (stroj, I).",
+      "answer": "stroji"
+    },
+    {
+      "prompt": "Na konferenci přijeli ______ (učitel, N).",
+      "answer": "učitelé"
+    },
+    {
+      "prompt": "Vítáme ______ (kolega, A).",
+      "answer": "kolegy"
+    },
+    {
+      "prompt": "V okolí jsou ______ (hrad, N).",
+      "answer": "hrady"
+    },
+    {
+      "prompt": "Na zahradě rostou ______ (růže, N).",
+      "answer": "růže"
+    },
+    {
+      "prompt": "Čtu několik ______ (kniha, G).",
+      "answer": "knih"
+    },
+    {
+      "prompt": "Mluvíme o ______ (píseň, L).",
+      "answer": "písních"
+    },
+    {
+      "prompt": "Zabýváme se ______ (kost, I).",
+      "answer": "kostmi"
+    },
+    {
+      "prompt": "Píšeme ______ (žena, D).",
+      "answer": "ženám"
+    },
+    {
+      "prompt": "Navštěvujeme ______ (město, A).",
+      "answer": "města"
+    },
+    {
+      "prompt": "Na farmě jsou ______ (kuře, N).",
+      "answer": "kuřata"
+    },
+    {
+      "prompt": "Bez ______ (moře, G) by byl svět jiný.",
+      "answer": "moří"
+    },
+    {
+      "prompt": "Mluvíme o ______ (stavení, L).",
+      "answer": "staveních"
+    },
+    {
+      "prompt": "Krmíme ______ (kotě, A).",
+      "answer": "koťata"
+    },
+    {
+      "prompt": "______ (ten nový student, N) přišli.",
+      "answer": "Ti noví studenti"
+    },
+    {
+      "prompt": "Vidím ______ (ten nový student, A).",
+      "answer": "ty nové studenty"
+    },
+    {
+      "prompt": "Bez ______ (nová kniha, G) nezačneme.",
+      "answer": "nových knih"
+    },
+    {
+      "prompt": "Pomáhám ______ (mladý kolega, D).",
+      "answer": "mladým kolegům"
+    },
+    {
+      "prompt": "Diskutujeme o ______ (nová metoda, L).",
+      "answer": "nových metodách"
+    },
+    {
+      "prompt": "Pracujeme s ______ (moderní stroj, I).",
+      "answer": "moderními stroji"
+    },
+    {
+      "prompt": "______ (to malé město, N) vznikla nedávno.",
+      "answer": "Ta malá města"
+    },
+    {
+      "prompt": "Posloucháme ______ (krásná píseň, A).",
+      "answer": "krásné písně"
+    },
+    {
+      "prompt": "Díky ______ (ten dobrý učitel, D) rozumíme teorii.",
+      "answer": "těm dobrým učitelům"
+    },
+    {
+      "prompt": "Milí ______ (kolega, V), vítejte!",
+      "answer": "kolegové"
+    },
+    {
+      "prompt": "Nový student přišel. (student → çoğul)",
+      "answer": "Noví studenti přišli."
+    },
+    {
+      "prompt": "Vidím starý hrad. (hrad → çoğul)",
+      "answer": "Vidím staré hrady."
+    },
+    {
+      "prompt": "Malé město vzniklo. (město → çoğul)",
+      "answer": "Malá města vznikla."
+    },
+    {
+      "prompt": "Mluvím o nové metodě. (metoda → çoğul)",
+      "answer": "Mluvím o nových metodách."
+    },
+    {
+      "prompt": "Pomáhám dobrému příteli. (přítel → çoğul)",
+      "answer": "Pomáhám dobrým přátelům."
+    },
+    {
+      "prompt": "Pracuji s moderním strojem. (stroj → çoğul)",
+      "answer": "Pracuji s moderními stroji."
+    },
+    {
+      "prompt": "Bez té knihy nezačnu. (kniha → çoğul)",
+      "answer": "Bez těch knih nezačnu."
+    },
+    {
+      "prompt": "Jdu na přednášku. (přednáška → çoğul)",
+      "answer": "Jdu na přednášky."
+    },
+    {
+      "prompt": "Jsem na přednášce. (přednáška → çoğul)",
+      "answer": "Jsem na přednáškách."
+    },
+    {
+      "prompt": "Vážený kolego, vítejte! (kolega → çoğul)",
+      "answer": "Vážení kolegové, vítejte!"
+    },
+    {
+      "prompt": "Malé děti přišla domů.",
+      "answer": "Malé děti přišly domů."
+    },
+    {
+      "prompt": "Viděla jsem to vlastními očima.",
+      "answer": "Viděla jsem to vlastníma očima."
+    },
+    {
+      "prompt": "Pět nových studentů přišli.",
+      "answer": "Pět nových studentů přišlo."
+    },
+    {
+      "prompt": "Dveře je otevřené.",
+      "answer": "Dveře jsou otevřené."
+    },
+    {
+      "prompt": "Nová data byly analyzována.",
+      "answer": "Nová data byla analyzována."
+    },
+    {
+      "prompt": "Knihy a sešity zmizeli.",
+      "answer": "Knihy a sešity zmizely."
+    },
+    {
+      "prompt": "Studenti a studentky přišly.",
+      "answer": "Studenti a studentky přišli."
+    },
+    {
+      "prompt": "Potřebujeme pět nových okn.",
+      "answer": "Potřebujeme pět nových oken."
+    },
+    {
+      "prompt": "Mluvili jsme o dobrých přítelích.",
+      "answer": "Mluvili jsme o dobrých přátelích."
+    },
+    {
+      "prompt": "Stůl stojí na kovových nohouch.",
+      "answer": "Stůl stojí na kovových nohách."
+    },
+    {
+      "prompt": "Na konferenci přijeli noví ______.",
+      "answer": "vědci",
+      "options": [
+        "vědce",
+        "vědci",
+        "vědců",
+        "vědcích"
+      ]
+    },
+    {
+      "prompt": "Máme několik nových ______. (metoda)",
+      "answer": "metod",
+      "options": [
+        "metody",
+        "metodách",
+        "metod",
+        "metodám"
+      ]
+    },
+    {
+      "prompt": "Diskutujeme o třech nových ______. (město)",
+      "answer": "městech",
+      "options": [
+        "města",
+        "městům",
+        "měst",
+        "městech"
+      ]
+    },
+    {
+      "prompt": "Vidím dva dobré ______. (učitel)",
+      "answer": "učitele",
+      "options": [
+        "učitelé",
+        "učitele",
+        "učitelů",
+        "učitelům"
+      ]
+    },
+    {
+      "prompt": "Díky novým ______ rozumíme problému. (výsledek)",
+      "answer": "výsledkům",
+      "options": [
+        "výsledky",
+        "výsledků",
+        "výsledkům",
+        "výsledcích"
+      ]
+    },
+    {
+      "prompt": "Pracujeme s těmi ______. (moderní metoda)",
+      "answer": "moderními metodami",
+      "options": [
+        "moderními metodami",
+        "moderních metod",
+        "moderní metody",
+        "moderním metodám"
+      ]
+    },
+    {
+      "prompt": "Tři nová ______ vznikla. (centrum)",
+      "answer": "centra",
+      "options": [
+        "centrum",
+        "center",
+        "centrům",
+        "centra"
+      ]
+    },
+    {
+      "prompt": "Děti ______ na zahradě.",
+      "answer": "běhaly",
+      "options": [
+        "běhali",
+        "běhala",
+        "běhaly",
+        "běhal"
+      ]
+    },
+    {
+      "prompt": "Na stole leží ______ nůžky. (iki adet)",
+      "answer": "dvoje",
+      "options": [
+        "dva",
+        "dvě",
+        "dvoje",
+        "druhé"
+      ]
+    },
+    {
+      "prompt": "Pět výsledků ______ zveřejněno.",
+      "answer": "bylo",
+      "options": [
+        "byly",
+        "byla",
+        "byli",
+        "bylo"
+      ]
+    },
+    {
+      "prompt": "Držela jsem knihu oběma ______. (ruka)",
+      "answer": "rukama",
+      "options": [
+        "ruce",
+        "rukama",
+        "rukou",
+        "rukám"
+      ]
+    },
+    {
+      "prompt": "Nové knihy a staré časopisy ______ na stole.",
+      "answer": "ležely",
+      "options": [
+        "leželi",
+        "ležela",
+        "ležely",
+        "ležel"
+      ]
+    }
+  ]
+}

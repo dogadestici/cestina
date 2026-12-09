@@ -1,0 +1,285 @@
+{
+  "questions": [
+    {
+      "prompt": "Teď ___ pěšky do školy. (já: jít / chodit)",
+      "answer": "jdu"
+    },
+    {
+      "prompt": "Každý den ___ do školy pěšky. (já: jít / chodit)",
+      "answer": "chodím"
+    },
+    {
+      "prompt": "Právě ___ autobusem do centra. (my: jet / jezdit)",
+      "answer": "jedeme"
+    },
+    {
+      "prompt": "Každou sobotu ___ na kole. (my: jet / jezdit)",
+      "answer": "jezdíme"
+    },
+    {
+      "prompt": "Kam teď ___? (ty: jít)",
+      "answer": "jdeš"
+    },
+    {
+      "prompt": "Děti už samy ___. (chodit)",
+      "answer": "chodí"
+    },
+    {
+      "prompt": "Ona právě ___ vlakem do Brna. (jet)",
+      "answer": "jede"
+    },
+    {
+      "prompt": "Oni často ___ na přednášky. (chodit)",
+      "answer": "chodí"
+    },
+    {
+      "prompt": "Dnes ___ pěšky do školy. (já: jít, olumsuz)",
+      "answer": "nejdu"
+    },
+    {
+      "prompt": "Jedu na fakultu. Ulaşımı yaya hareketine çevir.",
+      "answer": "Jdu na fakultu."
+    },
+    {
+      "prompt": "Právě ___ do Vídně. (já: letět / létat)",
+      "answer": "letím"
+    },
+    {
+      "prompt": "Každý měsíc ___ do Vídně. (já: letět / létat)",
+      "answer": "létám"
+    },
+    {
+      "prompt": "Sportovci právě ___ k cíli. (běžet)",
+      "answer": "běží"
+    },
+    {
+      "prompt": "Každé ráno ___ v parku. (já: běhat)",
+      "answer": "běhám"
+    },
+    {
+      "prompt": "Právě ___ těžkou tašku. (já: nést)",
+      "answer": "nesu"
+    },
+    {
+      "prompt": "Každý den ___ knihy do školy. (já: nosit)",
+      "answer": "nosím"
+    },
+    {
+      "prompt": "Právě ___ kolegu autem na nádraží. (my: vézt)",
+      "answer": "vezeme"
+    },
+    {
+      "prompt": "Každé ráno ___ děti autem do školy. (my: vozit)",
+      "answer": "vozíme"
+    },
+    {
+      "prompt": "Včera jsem ___ do školy pěšky. (já, kadın: jít)",
+      "answer": "šla"
+    },
+    {
+      "prompt": "Zítra ___ do Brna vlakem. (já: jet, gelecek)",
+      "answer": "pojedu"
+    },
+    {
+      "prompt": "Od září ___ do školy každý den. (já: chodit, gelecek)",
+      "answer": "budu chodit"
+    },
+    {
+      "prompt": "Zítra ___ v osm. (já: přijít)",
+      "answer": "přijdu"
+    },
+    {
+      "prompt": "Každé ráno ___ do práce v osm. (já: přicházet)",
+      "answer": "přicházím"
+    },
+    {
+      "prompt": "Vlak už ___ v šest ráno. (odjet, geçmiş)",
+      "answer": "odjel"
+    },
+    {
+      "prompt": "Vlak právě ___ ze stanice. (odjíždět)",
+      "answer": "odjíždí"
+    },
+    {
+      "prompt": "Studentka ___ do učebny a zavřela dveře. (vejít, geçmiş)",
+      "answer": "vešla"
+    },
+    {
+      "prompt": "Když studenti ___ do sálu, zazvonil telefon. (vcházet, geçmiş)",
+      "answer": "vcházeli"
+    },
+    {
+      "prompt": "Auto ___ z garáže a zastavilo. (vyjet, geçmiş)",
+      "answer": "vyjelo"
+    },
+    {
+      "prompt": "Letadlo ___ zítra ráno. (odletět)",
+      "answer": "odletí"
+    },
+    {
+      "prompt": "Přijedeme v pátek. Cümleyi “her cuma” alışkanlığına dönüştür.",
+      "answer": "Přijíždíme každý pátek."
+    },
+    {
+      "prompt": "Jdu ___ knihovny. (do / v)",
+      "answer": "do"
+    },
+    {
+      "prompt": "Jsem ___ knihovně. (do / v)",
+      "answer": "v"
+    },
+    {
+      "prompt": "Vracím se ___ knihovny. (z / na)",
+      "answer": "z"
+    },
+    {
+      "prompt": "Jedeme ___ profesorovi. (k / u)",
+      "answer": "k"
+    },
+    {
+      "prompt": "Jdu ___ fakultu. (na / z)",
+      "answer": "na"
+    },
+    {
+      "prompt": "Prošli jsme ___. (tunel, doğru hâl)",
+      "answer": "tunelem"
+    },
+    {
+      "prompt": "Přešla přes ___. (ulice)",
+      "answer": "ulici"
+    },
+    {
+      "prompt": "Jeli jsme do Prahy ___. (vlak)",
+      "answer": "vlakem"
+    },
+    {
+      "prompt": "Přicházím z Brna. Hedefi belirten tek yönlü cümleye çevir: “Brno’ya araçla gidiyorum.”",
+      "answer": "Jedu do Brna."
+    },
+    {
+      "prompt": "Odešla od profesora. Cümlede kaynağı belirten edatın yönettiği hâli yaz.",
+      "answer": "Genitiv (2. pád)",
+      "manual": true
+    },
+    {
+      "prompt": "Právě se ___ po parku. (já: procházet; sadece fiil)",
+      "answer": "procházím"
+    },
+    {
+      "prompt": "Turisté ___ celý park za hodinu. (projít, geçmiş)",
+      "answer": "prošli"
+    },
+    {
+      "prompt": "Musíme ___ ulici na druhou stranu. (přejít / přecházet; tek geçiş)",
+      "answer": "přejít"
+    },
+    {
+      "prompt": "Knihy jsem ti ___ včera. (kadın: přinést)",
+      "answer": "přinesla"
+    },
+    {
+      "prompt": "Materiál jsme ___ nákladním autem. (erkeklerden oluşan grup: přivézt)",
+      "answer": "přivezli"
+    },
+    {
+      "prompt": "Děti jsme ___ do školy autem. (kadınlardan oluşan grup: odvézt)",
+      "answer": "odvezly"
+    },
+    {
+      "prompt": "Ona ___ hosty do sálu. (přivést, geçmiş)",
+      "answer": "přivedla"
+    },
+    {
+      "prompt": "Začala ___ na kurz. (chodit / přijít)",
+      "answer": "chodit"
+    },
+    {
+      "prompt": "Zítra se ___ v osm. (my: sejít se)",
+      "answer": "sejdeme"
+    },
+    {
+      "prompt": "Včera jsme ___ sešli v kavárně. (se / si)",
+      "answer": "se"
+    },
+    {
+      "prompt": "Výsledky ___ z naměřených dat. (vycházet)",
+      "answer": "vycházejí"
+    },
+    {
+      "prompt": "Došli jsme k ___. (závěr)",
+      "answer": "závěru"
+    },
+    {
+      "prompt": "Došlo k ___. (chyba)",
+      "answer": "chybě"
+    },
+    {
+      "prompt": "Přejdeme ___ dalšímu tématu. (k / do)",
+      "answer": "k"
+    },
+    {
+      "prompt": "Výzkum ___ podle plánu. (probíhat)",
+      "answer": "probíhá"
+    },
+    {
+      "prompt": "Převedeme rovnici do jiného ___. (tvar)",
+      "answer": "tvaru"
+    },
+    {
+      "prompt": "Hata düzelt: *Zítra budu jet do Prahy. (tek araç yolculuğu)",
+      "answer": "Zítra pojedu do Prahy."
+    },
+    {
+      "prompt": "Hata düzelt: *Každý týden přicházím do Brna vlakem. (araçla düzenli varış)",
+      "answer": "Každý týden přijíždím do Brna vlakem."
+    },
+    {
+      "prompt": "Hata düzelt: *Včera jsem se přijela do Brna.",
+      "answer": "Včera jsem přijela do Brna."
+    },
+    {
+      "prompt": "Kadın konuşmacı: “Dün on kilometre yürüdüm.” (ujít)",
+      "answer": "Včera jsem ušla deset kilometrů."
+    },
+    {
+      "prompt": "Teď ___ na nádraží pěšky. (já: jít / chodit)",
+      "answer": "jdu"
+    },
+    {
+      "prompt": "V létě často ___ k moři autem. (my: jet / jezdit)",
+      "answer": "jezdíme"
+    },
+    {
+      "prompt": "Zítra ___ do školy pěšky. (ty: jít, gelecek)",
+      "answer": "půjdeš"
+    },
+    {
+      "prompt": "Každý den ___ do práce v sedm. (ona: odcházet)",
+      "answer": "odchází"
+    },
+    {
+      "prompt": "Včera vlak ___ do Brna přesně v osm. (přijet)",
+      "answer": "přijel"
+    },
+    {
+      "prompt": "Studentky ___ z laboratoře. (vyjít, geçmiş)",
+      "answer": "vyšly"
+    },
+    {
+      "prompt": "Jdu ___ lékaři. (k / u)",
+      "answer": "k"
+    },
+    {
+      "prompt": "Přines mi prosím tu knihu. Cümleyi kibar çoğul hitaba çevir.",
+      "answer": "Přineste mi prosím tu knihu."
+    },
+    {
+      "prompt": "Hata düzelt: *Od ledna se budeme sejít každý den v osm. (düzenli buluşma)",
+      "answer": "Od ledna se budeme scházet každý den v osm."
+    },
+    {
+      "prompt": "“Bir sonraki konuya geçeceğiz.” (přejít, k + D)",
+      "answer": "Přejdeme k dalšímu tématu."
+    }
+  ]
+}

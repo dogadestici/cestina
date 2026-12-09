@@ -1,0 +1,315 @@
+{
+  "questions": [
+    {
+      "prompt": "Vidím ______ studenta. (nový)",
+      "answer": "nového",
+      "options": [
+        "nový",
+        "nového",
+        "novému",
+        "novém"
+      ]
+    },
+    {
+      "prompt": "Bez ______ knihy nemohu studovat. (dobrý)",
+      "answer": "dobré",
+      "options": [
+        "dobrá",
+        "dobrou",
+        "dobré",
+        "dobrým"
+      ]
+    },
+    {
+      "prompt": "Jdu k ______ domu. (velký)",
+      "answer": "velkému",
+      "options": [
+        "velkému",
+        "velký",
+        "velkém",
+        "velkého"
+      ]
+    },
+    {
+      "prompt": "Pracuji s ______ metodou. (nový)",
+      "answer": "novou",
+      "options": [
+        "nové",
+        "nová",
+        "novým",
+        "novou"
+      ]
+    },
+    {
+      "prompt": "Mluvím o ______ městě. (starý)",
+      "answer": "starém",
+      "options": [
+        "starého",
+        "starém",
+        "starému",
+        "staré"
+      ]
+    },
+    {
+      "prompt": "Hledám ______ přístroj. (nový)",
+      "answer": "nový",
+      "options": [
+        "nového",
+        "novou",
+        "nový",
+        "novým"
+      ]
+    },
+    {
+      "prompt": "______ děti si hrají. (malý)",
+      "answer": "Malé",
+      "options": [
+        "malí",
+        "malé",
+        "malá",
+        "malých"
+      ]
+    },
+    {
+      "prompt": "______ vědci diskutují. (český)",
+      "answer": "Čeští",
+      "options": [
+        "české",
+        "český",
+        "českí",
+        "čeští"
+      ]
+    },
+    {
+      "prompt": "Vidím ______ města. (krásný)",
+      "answer": "krásná",
+      "options": [
+        "krásná",
+        "krásné",
+        "krásných",
+        "krásnými"
+      ]
+    },
+    {
+      "prompt": "Diskutujeme s ______ studenty. (nový)",
+      "answer": "novými",
+      "options": [
+        "nových",
+        "novým",
+        "novými",
+        "noví"
+      ]
+    },
+    {
+      "prompt": "Bez ______ přístroje experiment nezačne. (moderní)",
+      "answer": "moderního"
+    },
+    {
+      "prompt": "Pomáhám ______ studentovi. (zahraniční)",
+      "answer": "zahraničnímu"
+    },
+    {
+      "prompt": "Navštívila jsem ______ školu. (moderní)",
+      "answer": "moderní"
+    },
+    {
+      "prompt": "Mluvíme o ______ výzkumu. (současný)",
+      "answer": "současném"
+    },
+    {
+      "prompt": "Pracujeme s ______ metodami. (moderní)",
+      "answer": "moderními"
+    },
+    {
+      "prompt": "Bez ______ výsledků nelze rozhodnout. (lepší)",
+      "answer": "lepších"
+    },
+    {
+      "prompt": "Na ______ univerzitě studuje mnoho lidí. (zahraniční)",
+      "answer": "zahraniční"
+    },
+    {
+      "prompt": "______ studenti přijeli včera. (anglický)",
+      "answer": "Angličtí"
+    },
+    {
+      "prompt": "Vidíme ______ studenty. (anglický)",
+      "answer": "anglické"
+    },
+    {
+      "prompt": "______ laboratoře byly otevřeny. (nový)",
+      "answer": "Nové"
+    },
+    {
+      "prompt": "To je ______ kniha. (Petrův)",
+      "answer": "Petrova"
+    },
+    {
+      "prompt": "Bez ______ knihy nezačnu. (Petrův)",
+      "answer": "Petrovy"
+    },
+    {
+      "prompt": "Jdu k ______ domu. (otcův)",
+      "answer": "otcovu"
+    },
+    {
+      "prompt": "Vidím ______ bratra. (Janin)",
+      "answer": "Janina"
+    },
+    {
+      "prompt": "______ přátelé přišli. (Petrův)",
+      "answer": "Petrovi"
+    },
+    {
+      "prompt": "Pozdravila jsem ______ přátele. (Petrův)",
+      "answer": "Petrovy"
+    },
+    {
+      "prompt": "Mluvím s ______ sestrou. (matčin)",
+      "answer": "matčinou"
+    },
+    {
+      "prompt": "______ auta jsou v garáži. (otcův)",
+      "answer": "Otcova"
+    },
+    {
+      "prompt": "Mluvíme o ______ návrhu. (Janin)",
+      "answer": "Janině",
+      "alternatives": [
+        "Janinu"
+      ]
+    },
+    {
+      "prompt": "Pracuji s ______ kolegy. (profesorův)",
+      "answer": "profesorovými"
+    },
+    {
+      "prompt": "Çoğula dönüştür: Nový student přišel.",
+      "answer": "Noví studenti přišli."
+    },
+    {
+      "prompt": "Çoğula dönüştür: Vidím českého vědce.",
+      "answer": "Vidím české vědce."
+    },
+    {
+      "prompt": "Çoğula dönüştür: Nové město vzniklo.",
+      "answer": "Nová města vznikla."
+    },
+    {
+      "prompt": "Bez ile yeniden yaz: moderní přístroj → Bez ______ nezačneme.",
+      "answer": "moderního přístroje"
+    },
+    {
+      "prompt": "K ile yeniden yaz: nová škola → Jdu k ______.",
+      "answer": "nové škole"
+    },
+    {
+      "prompt": "S ile yeniden yaz: dobrý učitel → Mluvím s ______.",
+      "answer": "dobrým učitelem"
+    },
+    {
+      "prompt": "Konumdan yöne dönüştür: Jsem na nové univerzitě. → Jdu na ______.",
+      "answer": "novou univerzitu"
+    },
+    {
+      "prompt": "Yönden konuma dönüştür: Jdu před nový dům. → Stojím před ______.",
+      "answer": "novým domem"
+    },
+    {
+      "prompt": "Genitiv yerine iyelik sıfatı kullan: kniha Jany → ______",
+      "answer": "Janina kniha"
+    },
+    {
+      "prompt": "İyelik sıfatı yerine Genitiv kullan: Petrovo auto → ______",
+      "answer": "auto Petra"
+    },
+    {
+      "prompt": "Tek sıfat hatasını düzelt: Vidím noví studenty.",
+      "answer": "Vidím nové studenty."
+    },
+    {
+      "prompt": "Tek sıfat hatasını düzelt: Bez moderním přístroje nezačneme.",
+      "answer": "Bez moderního přístroje nezačneme."
+    },
+    {
+      "prompt": "Tek sıfat hatasını düzelt: Petrovy přátelé přišli.",
+      "answer": "Petrovi přátelé přišli."
+    },
+    {
+      "prompt": "Tek sıfat hatasını düzelt: S novým metodami pracujeme.",
+      "answer": "S novými metodami pracujeme."
+    },
+    {
+      "prompt": "Standart biçimi yaz: dívka s ______ očima. (modrý)",
+      "answer": "modrýma"
+    },
+    {
+      "prompt": "Standart biçimi yaz: stůl s ______ nohami. (kovový)",
+      "answer": "kovovými"
+    },
+    {
+      "prompt": "Pět ______ studentů přišlo. (nový)",
+      "answer": "nových"
+    },
+    {
+      "prompt": "K pěti ______ studentům se přidal učitel. (nový)",
+      "answer": "novým"
+    },
+    {
+      "prompt": "Student a studentka jsou ______. (připravený, uzun sıfat biçimi)",
+      "answer": "připravení"
+    },
+    {
+      "prompt": "Jsem ______, že jste přišli. (rád; konuşan kadın)",
+      "answer": "ráda"
+    },
+    {
+      "prompt": "Bez ______ počátečních podmínek nelze začít. (přesný)",
+      "answer": "přesných"
+    },
+    {
+      "prompt": "Výsledky odpovídají ______ modelu. (původní)",
+      "answer": "původnímu"
+    },
+    {
+      "prompt": "Hledáme ______ řešení. (přesnější)",
+      "answer": "přesnější"
+    },
+    {
+      "prompt": "Diskutujeme o ______ modelech. (teoretický)",
+      "answer": "teoretických"
+    },
+    {
+      "prompt": "Pracuji s ______ teorií. (obecný)",
+      "answer": "obecnou"
+    },
+    {
+      "prompt": "______ rodiče čekají venku. (dobrý)",
+      "answer": "Dobří"
+    },
+    {
+      "prompt": "______ děti jsou ve škole. (zdravý)",
+      "answer": "Zdravé"
+    },
+    {
+      "prompt": "Mluvím s ______ vedoucím. (nový; erkek yönetici)",
+      "answer": "novým"
+    },
+    {
+      "prompt": "Vidím dvě ______ auta. (nový)",
+      "answer": "nová"
+    },
+    {
+      "prompt": "Bez ______ moderního přístroje to nejde. (nový)",
+      "answer": "nového"
+    },
+    {
+      "prompt": "______ pane profesore, děkuji za odpověď. (vážený)",
+      "answer": "Vážený"
+    },
+    {
+      "prompt": "Přečtu si ______ články. (matčin)",
+      "answer": "matčiny"
+    }
+  ]
+}

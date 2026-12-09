@@ -1,0 +1,348 @@
+{
+  "questions": [
+    {
+      "prompt": "Vidím ______.",
+      "answer": "studenta",
+      "options": [
+        "student",
+        "studenta",
+        "studentovi",
+        "studentem"
+      ]
+    },
+    {
+      "prompt": "Čtu ______.",
+      "answer": "knihu",
+      "options": [
+        "kniha",
+        "knihou",
+        "knihu",
+        "knize"
+      ]
+    },
+    {
+      "prompt": "Mám ______.",
+      "answer": "počítač",
+      "options": [
+        "počítačem",
+        "počítači",
+        "počítače",
+        "počítač"
+      ]
+    },
+    {
+      "prompt": "Znám ______.",
+      "answer": "kolegu",
+      "options": [
+        "kolegu",
+        "kolega",
+        "kolegovi",
+        "kolegou"
+      ]
+    },
+    {
+      "prompt": "Kupuji ______.",
+      "answer": "růži",
+      "options": [
+        "růže",
+        "růži",
+        "růží",
+        "růžím"
+      ]
+    },
+    {
+      "prompt": "Otevřu ______.",
+      "answer": "okno",
+      "options": [
+        "oknem",
+        "oknu",
+        "okna",
+        "okno"
+      ]
+    },
+    {
+      "prompt": "Slyším ______.",
+      "answer": "hudbu",
+      "options": [
+        "hudbu",
+        "hudba",
+        "hudbě",
+        "hudbou"
+      ]
+    },
+    {
+      "prompt": "Hledám ______.",
+      "answer": "psa",
+      "options": [
+        "pes",
+        "psovi",
+        "psa",
+        "psem"
+      ]
+    },
+    {
+      "prompt": "Navštívím ______.",
+      "answer": "Prahu",
+      "options": [
+        "Praha",
+        "Prahu",
+        "Praze",
+        "Prahou"
+      ]
+    },
+    {
+      "prompt": "_____ znáš? (Kimi tanıyorsun?)",
+      "answer": "Koho",
+      "options": [
+        "Komu",
+        "Kdo",
+        "Kým",
+        "Koho"
+      ]
+    },
+    {
+      "prompt": "Vidím ______. (student, çoğul)",
+      "answer": "studenty"
+    },
+    {
+      "prompt": "Znám ______. (muž, çoğul)",
+      "answer": "muže"
+    },
+    {
+      "prompt": "Hledám ______. (kolega, çoğul)",
+      "answer": "kolegy"
+    },
+    {
+      "prompt": "Vidíme ______. (soudce, çoğul)",
+      "answer": "soudce"
+    },
+    {
+      "prompt": "Kupuji ______. (stroj, çoğul)",
+      "answer": "stroje"
+    },
+    {
+      "prompt": "Čteme ______. (kniha, çoğul)",
+      "answer": "knihy"
+    },
+    {
+      "prompt": "Slyším ______. (píseň, çoğul)",
+      "answer": "písně"
+    },
+    {
+      "prompt": "Navštěvujeme ______. (město, çoğul)",
+      "answer": "města"
+    },
+    {
+      "prompt": "Vidím ______. (dítě, çoğul)",
+      "answer": "děti"
+    },
+    {
+      "prompt": "Znám ______. (člověk, çoğul)",
+      "answer": "lidi"
+    },
+    {
+      "prompt": "Vidím ______. (ten nový student, tekil)",
+      "answer": "toho nového studenta"
+    },
+    {
+      "prompt": "Mám ______. (ta zajímavá kniha, tekil)",
+      "answer": "tu zajímavou knihu"
+    },
+    {
+      "prompt": "Kupuji ______. (to moderní auto, tekil)",
+      "answer": "to moderní auto"
+    },
+    {
+      "prompt": "Hledám ______. (ten dobrý počítač, tekil)",
+      "answer": "ten dobrý počítač"
+    },
+    {
+      "prompt": "Vidím ______. (ti noví studenti, çoğul)",
+      "answer": "ty nové studenty"
+    },
+    {
+      "prompt": "Čtu ______. (můj nový článek, tekil)",
+      "answer": "můj nový článek"
+    },
+    {
+      "prompt": "Znám ______. (Janina sestra, tekil)",
+      "answer": "Janinu sestru"
+    },
+    {
+      "prompt": "Petr ______ zná. (já, vurgusuz)",
+      "answer": "mě"
+    },
+    {
+      "prompt": "Čekám na ______. (ona, tekil)",
+      "answer": "ni"
+    },
+    {
+      "prompt": "Vidím ______. (oni, çoğul)",
+      "answer": "je"
+    },
+    {
+      "prompt": "Jdu na ______. (univerzita)",
+      "answer": "univerzitu"
+    },
+    {
+      "prompt": "Jsem na ______. (univerzita)",
+      "answer": "univerzitě"
+    },
+    {
+      "prompt": "Položím tašku pod ______. (stůl)",
+      "answer": "stůl"
+    },
+    {
+      "prompt": "Taška je pod ______. (stůl)",
+      "answer": "stolem"
+    },
+    {
+      "prompt": "Dárek je pro ______. (maminka)",
+      "answer": "maminku"
+    },
+    {
+      "prompt": "Jdeme přes ______. (ulice)",
+      "answer": "ulici"
+    },
+    {
+      "prompt": "Bydlíme mimo ______. (město)",
+      "answer": "město"
+    },
+    {
+      "prompt": "Žádám o ______. (finanční podpora)",
+      "answer": "finanční podporu"
+    },
+    {
+      "prompt": "Děkuji za ______. (pomoc)",
+      "answer": "pomoc"
+    },
+    {
+      "prompt": "Čekám na ______. (ty)",
+      "answer": "tebe"
+    },
+    {
+      "prompt": "Hatayı düzelt: Nemám nová kniha.",
+      "answer": "Nemám novou knihu."
+    },
+    {
+      "prompt": "Hatayı düzelt: Vidím noví studenti.",
+      "answer": "Vidím nové studenty."
+    },
+    {
+      "prompt": "Hatayı düzelt: Znám jí. (ona)",
+      "answer": "Znám ji."
+    },
+    {
+      "prompt": "Hatayı düzelt: Dárek je pro tě.",
+      "answer": "Dárek je pro tebe."
+    },
+    {
+      "prompt": "Hatayı düzelt: Studuji celý týdnem.",
+      "answer": "Studuji celý týden."
+    },
+    {
+      "prompt": "Mám ______. (pět, kniha)",
+      "answer": "pět knih"
+    },
+    {
+      "prompt": "Píšu ______. (dva, článek)",
+      "answer": "dva články"
+    },
+    {
+      "prompt": "Dám studentovi ______. (nová kniha)",
+      "answer": "novou knihu"
+    },
+    {
+      "prompt": "Edilgene dönüştür: Studentka napsala zprávu. (Zpráva ...)",
+      "answer": "Zpráva byla napsána."
+    },
+    {
+      "prompt": "İlgi zamirini tamamla: Kniha, ______ čtu, je zajímavá.",
+      "answer": "kterou"
+    },
+    {
+      "prompt": "Kterého ______ znáš?",
+      "answer": "studenta",
+      "options": [
+        "student",
+        "studenta",
+        "studentem",
+        "studentovi"
+      ]
+    },
+    {
+      "prompt": "Mám ______.",
+      "answer": "nová auta",
+      "options": [
+        "nová auta",
+        "nové auta",
+        "noví auta",
+        "novou auta"
+      ]
+    },
+    {
+      "prompt": "Vidím ______.",
+      "answer": "malé děti",
+      "options": [
+        "malé děti",
+        "malá děti",
+        "malí děti",
+        "malých děti"
+      ]
+    },
+    {
+      "prompt": "Mluvím o fyzice, ale zajímám se o ______.",
+      "answer": "fyziku",
+      "options": [
+        "fyzice",
+        "fyzikou",
+        "fyziku",
+        "fyziky"
+      ]
+    },
+    {
+      "prompt": "Koupil jsem to za ______.",
+      "answer": "sto korun",
+      "options": [
+        "sto korun",
+        "stem korun",
+        "stu korun",
+        "sto koruny"
+      ]
+    },
+    {
+      "prompt": "Pracuji každou ______.",
+      "answer": "sobotu",
+      "options": [
+        "sobota",
+        "sobotě",
+        "sobotou",
+        "sobotu"
+      ]
+    },
+    {
+      "prompt": "Vidím ______. (ten dobrý přítel, tekil)",
+      "answer": "toho dobrého přítele"
+    },
+    {
+      "prompt": "Čekáme na ______. (oni, çoğul)",
+      "answer": "ně"
+    },
+    {
+      "prompt": "Položím tužku mezi ______. (kniha, çoğul)",
+      "answer": "knihy"
+    },
+    {
+      "prompt": "Hatayı düzelt: Potřebuji šest knihy.",
+      "answer": "Potřebuji šest knih."
+    },
+    {
+      "prompt": "Çekçeye çevir: İki yeni kitap okuyorum.",
+      "answer": "Čtu dvě nové knihy."
+    },
+    {
+      "prompt": "Çekçeye çevir: Bilim insanları uygun bir çözüm arıyor.",
+      "answer": "Vědci hledají vhodné řešení."
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "questions": [
+    {
+      "prompt": "Píšu ___ (pero).",
+      "answer": "perem"
+    },
+    {
+      "prompt": "Jedu ___ (vlak).",
+      "answer": "vlakem"
+    },
+    {
+      "prompt": "Mluvím s ___ (učitel).",
+      "answer": "učitelem"
+    },
+    {
+      "prompt": "Pracuji s ___ (kolega).",
+      "answer": "kolegou"
+    },
+    {
+      "prompt": "Jdu se ___ (sestra).",
+      "answer": "sestrou"
+    },
+    {
+      "prompt": "Procházím ___ (ulice).",
+      "answer": "ulicí"
+    },
+    {
+      "prompt": "Zabývám se ___ (fyzika).",
+      "answer": "fyzikou"
+    },
+    {
+      "prompt": "Cestuji ___ (auto).",
+      "answer": "autem"
+    },
+    {
+      "prompt": "Hraji si s ___ (kuře).",
+      "answer": "kuřetem"
+    },
+    {
+      "prompt": "Stojím před ___ (nádraží).",
+      "answer": "nádražím"
+    },
+    {
+      "prompt": "Mluvím se ___ (student, çoğul).",
+      "answer": "studenty"
+    },
+    {
+      "prompt": "Pracuji s ___ (učitel, çoğul).",
+      "answer": "učiteli"
+    },
+    {
+      "prompt": "Cestujeme ___ (vlak, çoğul).",
+      "answer": "vlaky"
+    },
+    {
+      "prompt": "Pracujeme s ___ (počítač, çoğul).",
+      "answer": "počítači"
+    },
+    {
+      "prompt": "Jdu s ___ (kamarádka, çoğul).",
+      "answer": "kamarádkami"
+    },
+    {
+      "prompt": "Pracuji s ___ (růže, çoğul).",
+      "answer": "růžemi"
+    },
+    {
+      "prompt": "Zabývá se ___ (píseň, çoğul).",
+      "answer": "písněmi"
+    },
+    {
+      "prompt": "Pracuje s ___ (kost, çoğul).",
+      "answer": "kostmi"
+    },
+    {
+      "prompt": "Mluvím s ___ (nový kolega).",
+      "answer": "novým kolegou"
+    },
+    {
+      "prompt": "Jedu ___ (moderní auto).",
+      "answer": "moderním autem"
+    },
+    {
+      "prompt": "Půjdeš se ___? (já)",
+      "answer": "mnou"
+    },
+    {
+      "prompt": "Půjdu s ___ (ty).",
+      "answer": "tebou"
+    },
+    {
+      "prompt": "Mluvím s ___ (on).",
+      "answer": "ním"
+    },
+    {
+      "prompt": "Pracuji s ___ (ona).",
+      "answer": "ní"
+    },
+    {
+      "prompt": "Pojďte s ___ (my).",
+      "answer": "námi"
+    },
+    {
+      "prompt": "Souhlasím s ___ (vy).",
+      "answer": "vámi"
+    },
+    {
+      "prompt": "Setkám se s ___ (oni).",
+      "answer": "nimi"
+    },
+    {
+      "prompt": "Řídím se ___ (pravidlo, çoğul).",
+      "answer": "pravidly"
+    },
+    {
+      "prompt": "Plýtvá ___ (čas).",
+      "answer": "časem"
+    },
+    {
+      "prompt": "Jsem spokojená s ___ (výsledek).",
+      "answer": "výsledkem"
+    },
+    {
+      "prompt": "Konum: Kniha je pod ___ (stůl).",
+      "answer": "stolem"
+    },
+    {
+      "prompt": "Hedef: Dám knihu pod ___ (stůl).",
+      "answer": "stůl"
+    },
+    {
+      "prompt": "Stojím před ___ (škola).",
+      "answer": "školou"
+    },
+    {
+      "prompt": "Jdu před ___ (škola).",
+      "answer": "školu"
+    },
+    {
+      "prompt": "Před ___ (dva rok; zaman ifadesi) jsem přijela.",
+      "answer": "dvěma lety"
+    },
+    {
+      "prompt": "Píšu ___ (vlastní ruka, çoğul).",
+      "answer": "vlastníma rukama"
+    },
+    {
+      "prompt": "Dívá se na mě ___ (modrý oko, çoğul).",
+      "answer": "modrýma očima"
+    },
+    {
+      "prompt": "Pracuji s ___ (pět student).",
+      "answer": "pěti studenty"
+    },
+    {
+      "prompt": "Stala se ___ (vědkyně).",
+      "answer": "vědkyní"
+    },
+    {
+      "prompt": "Článek byl napsán ___ (autor).",
+      "answer": "autorem"
+    },
+    {
+      "prompt": "Jedu ___ (autobus).",
+      "answer": "autobusem"
+    },
+    {
+      "prompt": "Mluvím s ___ (ten nový student).",
+      "answer": "tím novým studentem"
+    },
+    {
+      "prompt": "Půjdu s ___ (můj + sestra).",
+      "answer": "mou sestrou",
+      "alternatives": [
+        "mojí sestrou"
+      ]
+    },
+    {
+      "prompt": "Pracuji s ___ (malý dítě, çoğul).",
+      "answer": "malými dětmi"
+    },
+    {
+      "prompt": "Mluvím s ___ (člověk, çoğul).",
+      "answer": "lidmi"
+    },
+    {
+      "prompt": "Mezi ___ (dva model) je rozdíl.",
+      "answer": "dvěma modely"
+    },
+    {
+      "prompt": "Výsledky byly ověřeny ___ (numerická metoda).",
+      "answer": "numerickou metodou"
+    },
+    {
+      "prompt": "Setkala jsem se s ___ (náš profesor).",
+      "answer": "naším profesorem"
+    },
+    {
+      "prompt": "Doplň: kolega, se ___ (který) pracuji.",
+      "answer": "kterým"
+    },
+    {
+      "prompt": "Je spokojený se ___ (dönüşlü zamir).",
+      "answer": "sebou"
+    },
+    {
+      "prompt": "Lampa visí nad ___ (stůl).",
+      "answer": "stolem"
+    },
+    {
+      "prompt": "Stůl se čtyřmi ___ (noha, çoğul; masa ayağı).",
+      "answer": "nohami"
+    }
+  ]
+}

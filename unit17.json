@@ -1,0 +1,335 @@
+{
+  "questions": [
+    {
+      "prompt": "Jdu do ___ (nová knihovna).",
+      "answer": "nové knihovny"
+    },
+    {
+      "prompt": "Pracuji bez ___ (počítač).",
+      "answer": "počítače"
+    },
+    {
+      "prompt": "Vracím se z ___ (Praha).",
+      "answer": "Prahy"
+    },
+    {
+      "prompt": "Čekáme u ___ (hlavní vchod).",
+      "answer": "hlavního vchodu"
+    },
+    {
+      "prompt": "Dostal jsem zprávu od ___ (profesor).",
+      "answer": "profesora"
+    },
+    {
+      "prompt": "Podle ___ (nová pravidla) musíme počkat.",
+      "answer": "nových pravidel"
+    },
+    {
+      "prompt": "Během ___ (přednáška) si dělám poznámky.",
+      "answer": "přednášky"
+    },
+    {
+      "prompt": "Sedíme vedle ___ (okno).",
+      "answer": "okna"
+    },
+    {
+      "prompt": "Místo ___ (káva) piju čaj.",
+      "answer": "kávy"
+    },
+    {
+      "prompt": "Cena je uvedena včetně ___ (daň).",
+      "answer": "daně"
+    },
+    {
+      "prompt": "Jdu k ___ (lékař).",
+      "answer": "lékaři",
+      "alternatives": [
+        "lékařovi"
+      ]
+    },
+    {
+      "prompt": "Díky ___ (stipendium) může studovat.",
+      "answer": "stipendiu"
+    },
+    {
+      "prompt": "Kvůli ___ (silný déšť) zůstáváme doma.",
+      "answer": "silnému dešti"
+    },
+    {
+      "prompt": "Jsme proti ___ (nový návrh).",
+      "answer": "novému návrhu"
+    },
+    {
+      "prompt": "Bydlím naproti ___ (škola).",
+      "answer": "škole"
+    },
+    {
+      "prompt": "Chová se slušně vůči ___ (kolegové).",
+      "answer": "kolegům"
+    },
+    {
+      "prompt": "Navzdory ___ (potíže) pokračujeme.",
+      "answer": "potížím"
+    },
+    {
+      "prompt": "Přispívá k ___ (vývoj) teorie.",
+      "answer": "vývoji"
+    },
+    {
+      "prompt": "Přistoupil ke ___ (dveře, çoğul).",
+      "answer": "dveřím"
+    },
+    {
+      "prompt": "Díky ___ (ty) jsem to zvládl.",
+      "answer": "tobě"
+    },
+    {
+      "prompt": "Dárek je pro ___ (mladá studentka).",
+      "answer": "mladou studentku"
+    },
+    {
+      "prompt": "Přejdeme přes ___ (most).",
+      "answer": "most"
+    },
+    {
+      "prompt": "Žádám o ___ (finanční podpora).",
+      "answer": "finanční podporu"
+    },
+    {
+      "prompt": "Čekám na ___ (nový učitel).",
+      "answer": "nového učitele"
+    },
+    {
+      "prompt": "Bydlím mimo ___ (velké město).",
+      "answer": "velké město"
+    },
+    {
+      "prompt": "Mluvíme o ___ (nová teorie).",
+      "answer": "nové teorii"
+    },
+    {
+      "prompt": "Studuji na ___ (univerzita).",
+      "answer": "univerzitě"
+    },
+    {
+      "prompt": "Po ___ (oběd) půjdu domů.",
+      "answer": "obědě"
+    },
+    {
+      "prompt": "Při ___ (experiment) měříme tlak.",
+      "answer": "experimentu"
+    },
+    {
+      "prompt": "Procházíme se po ___ (park).",
+      "answer": "parku"
+    },
+    {
+      "prompt": "Mluvím s ___ (dobrý přítel).",
+      "answer": "dobrým přítelem"
+    },
+    {
+      "prompt": "Auto stojí před ___ (dům).",
+      "answer": "domem"
+    },
+    {
+      "prompt": "Pes leží pod ___ (židle).",
+      "answer": "židlí"
+    },
+    {
+      "prompt": "Pták letí nad ___ (řeka).",
+      "answer": "řekou"
+    },
+    {
+      "prompt": "Sedíme mezi ___ (studenti).",
+      "answer": "studenty"
+    },
+    {
+      "prompt": "Jsem ve škole. Hedef bildirerek yeniden yaz: Jdu ___.",
+      "answer": "do školy"
+    },
+    {
+      "prompt": "Jsem na poště. Hedef bildirerek yaz: Jdu ___.",
+      "answer": "na poštu"
+    },
+    {
+      "prompt": "Jsem u lékaře. Çıkış bildirerek yaz: Vracím se ___.",
+      "answer": "od lékaře"
+    },
+    {
+      "prompt": "Kniha leží na stole. Yerleştirme bildir: Položím knihu ___.",
+      "answer": "na stůl"
+    },
+    {
+      "prompt": "Obraz visí nad postelí. Yerleştirme bildir: Pověsím obraz ___.",
+      "answer": "nad postel"
+    },
+    {
+      "prompt": "Saat sekizde: Přijdu v ___ (osm hodin).",
+      "answer": "osm hodin"
+    },
+    {
+      "prompt": "Ocak ayında: Odjedu v ___ (leden).",
+      "answer": "lednu"
+    },
+    {
+      "prompt": "İki haftalığına: Odjedu na ___ (dva týdny).",
+      "answer": "dva týdny"
+    },
+    {
+      "prompt": "İki hafta önce: Přijel před ___ (dva týdny).",
+      "answer": "dvěma týdny"
+    },
+    {
+      "prompt": "Bir saat sonra: Přijdu za ___ (jedna hodina).",
+      "answer": "jednu hodinu"
+    },
+    {
+      "prompt": "Savaş sırasında: Za ___ (válka) lidé trpěli.",
+      "answer": "války"
+    },
+    {
+      "prompt": "Sıcaklık üç derece arttı: Teplota stoupla o ___ (tři stupně).",
+      "answer": "tři stupně"
+    },
+    {
+      "prompt": "Hata düzelt: Jdu k mu.",
+      "answer": "Jdu k němu."
+    },
+    {
+      "prompt": "Hata düzelt: Mluvím o ni. (kadın hakkında)",
+      "answer": "Mluvím o ní."
+    },
+    {
+      "prompt": "Hata düzelt: Pojedu s vlakem. (trenle ulaşım)",
+      "answer": "Pojedu vlakem."
+    },
+    {
+      "prompt": "Na základě ___ (nové výsledky) měníme model.",
+      "answer": "nových výsledků"
+    },
+    {
+      "prompt": "Vzhledem k ___ (omezené zdroje) musíme počkat.",
+      "answer": "omezeným zdrojům"
+    },
+    {
+      "prompt": "Bez ohledu na ___ (počasí) přijdeme.",
+      "answer": "počasí"
+    },
+    {
+      "prompt": "V souladu s ___ (nová pravidla) postupujeme opatrně.",
+      "answer": "novými pravidly"
+    },
+    {
+      "prompt": "V závislosti na ___ (teplota) se mění tlak.",
+      "answer": "teplotě"
+    },
+    {
+      "prompt": "Na rozdíl od ___ (původní model) je tento stabilní.",
+      "answer": "původního modelu"
+    },
+    {
+      "prompt": "V důsledku ___ (technická chyba) byl pokus přerušen.",
+      "answer": "technické chyby"
+    },
+    {
+      "prompt": "Za účelem ___ (ověření) provedeme další pokus.",
+      "answer": "ověření"
+    },
+    {
+      "prompt": "Přelož: Meslektaşımla araştırma hakkında konuşuyorum. (kolega, výzkum)",
+      "answer": "Mluvím s kolegou o výzkumu."
+    },
+    {
+      "prompt": "Hata düzelt: Výsledek závisí od teploty.",
+      "answer": "Výsledek závisí na teplotě."
+    },
+    {
+      "prompt": "Seç: Jdu ___ knihovny.",
+      "answer": "do",
+      "options": [
+        "v",
+        "do",
+        "k",
+        "na"
+      ]
+    },
+    {
+      "prompt": "Seç: Jsem ___ konferenci.",
+      "answer": "na",
+      "options": [
+        "na",
+        "do",
+        "k",
+        "od"
+      ]
+    },
+    {
+      "prompt": "Seç: Vracím se ___ doktora.",
+      "answer": "od",
+      "options": [
+        "k",
+        "s",
+        "od",
+        "ve"
+      ]
+    },
+    {
+      "prompt": "Seç: Mluvili jsme ___ výsledcích.",
+      "answer": "o",
+      "options": [
+        "pro",
+        "o",
+        "bez",
+        "k"
+      ]
+    },
+    {
+      "prompt": "Seç: Položil jsem tašku pod ___.",
+      "answer": "stůl",
+      "options": [
+        "stolem",
+        "stolu",
+        "stůl",
+        "stole"
+      ]
+    },
+    {
+      "prompt": "Seç: Čekám na ___. (kadın)",
+      "answer": "ni",
+      "options": [
+        "ní",
+        "ni",
+        "jí",
+        "ona"
+      ]
+    },
+    {
+      "prompt": "Seç: Vrátil se ___ dvěma dny. (iki gün önce)",
+      "answer": "před",
+      "options": [
+        "za",
+        "po",
+        "do",
+        "před"
+      ]
+    },
+    {
+      "prompt": "Seç: Kvůli ___ nemůžeme pokračovat.",
+      "answer": "problému",
+      "options": [
+        "problému",
+        "problémem",
+        "problém",
+        "problémech"
+      ]
+    },
+    {
+      "prompt": "Dönüştür: Jdu na univerzitu. Konumu bildir: Jsem ___.",
+      "answer": "na univerzitě"
+    },
+    {
+      "prompt": "Hata düzelt: Studie je v souladu s nové výsledky.",
+      "answer": "Studie je v souladu s novými výsledky."
+    }
+  ]
+}

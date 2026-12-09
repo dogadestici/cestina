@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "prompt": "Doplňte komparativ. (nový) Tento článek je __________ než ten předchozí.",
+      "answer": "novější"
+    },
+    {
+      "prompt": "Doplňte superlativ. (dobrý) To je __________ výsledek ze všech.",
+      "answer": "nejlepší"
+    },
+    {
+      "prompt": "Doplňte komparativ. (dlouhý) Druhá přednáška je __________.",
+      "answer": "delší"
+    },
+    {
+      "prompt": "Doplňte komparativ. (vysoký) Tato hora je __________ než tamta.",
+      "answer": "vyšší"
+    },
+    {
+      "prompt": "Doplňte superlativ. (malý) Tohle je __________ část přístroje.",
+      "answer": "nejmenší"
+    },
+    {
+      "prompt": "Doplňte komparativ. (lehký) Nová taška je __________.",
+      "answer": "lehčí"
+    },
+    {
+      "prompt": "Doplňte komparativ. (drahý) Tento kurz je __________ než minulý.",
+      "answer": "dražší"
+    },
+    {
+      "prompt": "Doplňte komparativ ve správném pádě. Hledám __________ (zkušený) kolegu.",
+      "answer": "zkušenějšího"
+    },
+    {
+      "prompt": "Doplňte komparativ ve správném pádě. Pracujeme s __________ (přesný) přístroji.",
+      "answer": "přesnějšími"
+    },
+    {
+      "prompt": "Doplňte superlativ ve správném pádě. Mluvíme o __________ (nový) modelu.",
+      "answer": "nejnovějším"
+    },
+    {
+      "prompt": "Vyberte správnou možnost. Výpočet nyní probíhá ___.",
+      "answer": "rychleji",
+      "options": [
+        "rychlejší",
+        "rychleji",
+        "nejrychlý",
+        "rychlejšího"
+      ]
+    },
+    {
+      "prompt": "Vyberte správnou možnost. Dnes pracuji ___.",
+      "answer": "lépe",
+      "options": [
+        "lepší",
+        "dobrý",
+        "lépe",
+        "nejlepšího"
+      ]
+    },
+    {
+      "prompt": "Vyberte správnou možnost. Tato metoda je ___ přesná než původní.",
+      "answer": "méně",
+      "options": [
+        "méně",
+        "nej",
+        "méně přesnější",
+        "lépe"
+      ]
+    },
+    {
+      "prompt": "Vyberte správnou možnost. Jana je stejně vysoká ___ Eva.",
+      "answer": "jako",
+      "options": [
+        "než",
+        "jako",
+        "o",
+        "ze"
+      ]
+    },
+    {
+      "prompt": "Vyberte správnou možnost. Pavel je starší ___ jeho bratr.",
+      "answer": "než",
+      "options": [
+        "jako",
+        "z",
+        "než",
+        "mezi"
+      ]
+    },
+    {
+      "prompt": "Vyberte správnou možnost. Přednáška trvala o dvě hodiny ___.",
+      "answer": "déle",
+      "options": [
+        "dlouhý",
+        "delší",
+        "déle",
+        "nejdelší"
+      ]
+    },
+    {
+      "prompt": "Přepište s méně. Metoda A je přesnější než metoda B. (B jako podmět)",
+      "answer": "Metoda B je méně přesná než metoda A."
+    },
+    {
+      "prompt": "Přepište se stejně … jako. Petr a Jana jsou stejně staří. (Petr jako podmět)",
+      "answer": "Petr je stejně starý jako Jana."
+    },
+    {
+      "prompt": "Doplňte správný tvar. Je to jedna z __________ (dobrý, superlativ) knih.",
+      "answer": "nejlepších"
+    },
+    {
+      "prompt": "Opravte chybu. Musíme dokončit výpočet co nejrychlejší.",
+      "answer": "Musíme dokončit výpočet co nejrychleji."
+    },
+    {
+      "prompt": "Vyberte správnou možnost. Čím více cvičím, tím ___ výsledky mám.",
+      "answer": "lepší",
+      "options": [
+        "dobrý",
+        "lépe",
+        "lepší",
+        "nejlépe"
+      ]
+    },
+    {
+      "prompt": "Doplňte spojku a čárku, je-li potřeba. Výsledek je lepší ___ jsme čekali.",
+      "answer": "Výsledek je lepší, než jsme čekali.",
+      "alternatives": [
+        ", než"
+      ]
+    },
+    {
+      "prompt": "Doplňte spojku a čárku, je-li potřeba. Tento text je kratší ___ tamten.",
+      "answer": "Tento text je kratší než tamten.",
+      "alternatives": [
+        "než"
+      ]
+    },
+    {
+      "prompt": "Opravte chybu. Nový model je více lepší než starý.",
+      "answer": "Nový model je lepší než starý."
+    },
+    {
+      "prompt": "Opravte chybu. Je o tři roků mladší než já.",
+      "answer": "Je o tři roky mladší než já."
+    },
+    {
+      "prompt": "Doplňte komparativ. Čím __________ (vysoký) je teplota, tím __________ (rychle) probíhá reakce. (İki cevabı sırayla noktalı virgülle ayır.)",
+      "answer": "vyšší; rychleji"
+    },
+    {
+      "prompt": "Přepište s co nej-. Odpovězte tak brzy, jak je to možné.",
+      "answer": "Odpovězte co nejdříve."
+    },
+    {
+      "prompt": "Doplňte správný tvar. Zvolili jsme __________ (vhodný, nejméně) variantu.",
+      "answer": "nejméně vhodnou"
+    },
+    {
+      "prompt": "Doplňte superlativ. Toto je __________ (hluboký) jezero v této oblasti.",
+      "answer": "nejhlubší"
+    },
+    {
+      "prompt": "Doplňte správný tvar. Bez __________ (spolehlivý, komparativ) údajů nemůžeme rozhodnout.",
+      "answer": "spolehlivějších"
+    },
+    {
+      "prompt": "Přeložte. En az beş örneğe ihtiyacımız var. (potřebovat, vzorek)",
+      "answer": "Potřebujeme nejméně pět vzorků.",
+      "alternatives": [
+        "Potřebujeme alespoň pět vzorků."
+      ]
+    },
+    {
+      "prompt": "Přeložte. Yöntem, beklediğimizden çok daha hassas. (metoda, očekávat)",
+      "answer": "Metoda je mnohem přesnější, než jsme očekávali.",
+      "alternatives": [
+        "Metoda je mnohem přesnější, než jsme očekávaly."
+      ]
+    }
+  ]
+}

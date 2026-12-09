@@ -1,0 +1,370 @@
+{
+  "questions": [
+    {
+      "prompt": "Já každý den ___ úkol. (dělat)",
+      "answer": "dělám",
+      "options": [
+        "děláš",
+        "dělám",
+        "dělají"
+      ]
+    },
+    {
+      "prompt": "Ty ___ na autobus. (čekat)",
+      "answer": "čekáš",
+      "options": [
+        "čekáš",
+        "čeká",
+        "čekám"
+      ]
+    },
+    {
+      "prompt": "Studenti ___ odpověď. (hledat)",
+      "answer": "hledají",
+      "options": [
+        "hledá",
+        "hledáme",
+        "hledají"
+      ]
+    },
+    {
+      "prompt": "My ___ hudbu. (poslouchat)",
+      "answer": "posloucháme"
+    },
+    {
+      "prompt": "Vy ___ dveře. (zavírat)",
+      "answer": "zavíráte"
+    },
+    {
+      "prompt": "Ona ___ na tramvaj. (čekat)",
+      "answer": "čeká"
+    },
+    {
+      "prompt": "Já ___ klíče. (hledat)",
+      "answer": "hledám"
+    },
+    {
+      "prompt": "Dělám úkol. → My ___ úkol.",
+      "answer": "děláme"
+    },
+    {
+      "prompt": "Ty posloucháš hudbu. → Oni ___ hudbu.",
+      "answer": "poslouchají"
+    },
+    {
+      "prompt": "Düzelt: My děláte úkol.",
+      "answer": "My děláme úkol."
+    },
+    {
+      "prompt": "Já ___ česky. (mluvit)",
+      "answer": "mluvím"
+    },
+    {
+      "prompt": "Ty ___ dobře. (vidět)",
+      "answer": "vidíš"
+    },
+    {
+      "prompt": "My ___ otázce. (rozumět)",
+      "answer": "rozumíme"
+    },
+    {
+      "prompt": "Vy ___ plavat. (umět)",
+      "answer": "umíte"
+    },
+    {
+      "prompt": "Ona ___ v Brně. (bydlet)",
+      "answer": "bydlí"
+    },
+    {
+      "prompt": "Oni ___ česky. (mluvit)",
+      "answer": "mluví"
+    },
+    {
+      "prompt": "Zahradníci ___ stromy. (sázet)",
+      "answer": "sázejí",
+      "alternatives": [
+        "sází"
+      ]
+    },
+    {
+      "prompt": "Já ___ o projektu. (myslet)",
+      "answer": "myslím"
+    },
+    {
+      "prompt": "Düzelt: Oni mluvíjí česky.",
+      "answer": "Oni mluví česky."
+    },
+    {
+      "prompt": "Düzelt: Vy rozumíš otázce.",
+      "answer": "Vy rozumíte otázce."
+    },
+    {
+      "prompt": "Já ___ matematiku. (studovat)",
+      "answer": "studuji",
+      "options": [
+        "studuji",
+        "studovám",
+        "studuje"
+      ]
+    },
+    {
+      "prompt": "Oni ___ v laboratoři. (pracovat)",
+      "answer": "pracují",
+      "options": [
+        "pracovájí",
+        "pracují",
+        "pracujeme"
+      ]
+    },
+    {
+      "prompt": "My ___ kávu. (pít)",
+      "answer": "pijeme",
+      "options": [
+        "píme",
+        "pijete",
+        "pijeme"
+      ]
+    },
+    {
+      "prompt": "Ty ___ knihu. (číst)",
+      "answer": "čteš"
+    },
+    {
+      "prompt": "Vy ___ článek. (psát)",
+      "answer": "píšete"
+    },
+    {
+      "prompt": "Já ___ tašku. (nést)",
+      "answer": "nesu"
+    },
+    {
+      "prompt": "Oni ___ knihy. (brát)",
+      "answer": "berou"
+    },
+    {
+      "prompt": "Ona ___ vodu. (pít)",
+      "answer": "pije"
+    },
+    {
+      "prompt": "Düzelt: My pracováme doma.",
+      "answer": "My pracujeme doma."
+    },
+    {
+      "prompt": "Düzelt: Já psám dopis.",
+      "answer": "Já píšu dopis.",
+      "alternatives": [
+        "Já píši dopis."
+      ]
+    },
+    {
+      "prompt": "Já teď ___ dokument. (tisknout)",
+      "answer": "tisknu"
+    },
+    {
+      "prompt": "My zítra ___ pracovat. (začít)",
+      "answer": "začneme"
+    },
+    {
+      "prompt": "Ty ___ dopis. (číst)",
+      "answer": "čteš"
+    },
+    {
+      "prompt": "Oni zítra ___ budovu. (minout)",
+      "answer": "minou"
+    },
+    {
+      "prompt": "Ona ___ chleba. (péct)",
+      "answer": "peče"
+    },
+    {
+      "prompt": "My ___ text. (mazat)",
+      "answer": "mažeme"
+    },
+    {
+      "prompt": "Vy ___ tým. (vést)",
+      "answer": "vedete"
+    },
+    {
+      "prompt": "Tisknu dokument. → Oni ___ dokument.",
+      "answer": "tisknou"
+    },
+    {
+      "prompt": "Ty čteš knihu. → My ___ knihu.",
+      "answer": "čteme"
+    },
+    {
+      "prompt": "Anlamı seç: Zítra začnu.",
+      "answer": "Yarın başlayacağım.",
+      "options": [
+        "Yarın başlayacağım.",
+        "Şu an başlıyorum."
+      ]
+    },
+    {
+      "prompt": "Oni ___ večeři. (jíst)",
+      "answer": "jedí",
+      "options": [
+        "jí",
+        "jedí",
+        "jíme"
+      ]
+    },
+    {
+      "prompt": "Oni ___, kde je knihovna. (vědět)",
+      "answer": "vědí",
+      "options": [
+        "víme",
+        "víš",
+        "vědí"
+      ]
+    },
+    {
+      "prompt": "Oni ___ studovat. (chtít)",
+      "answer": "chtějí",
+      "options": [
+        "chtějí",
+        "chci",
+        "chcou"
+      ]
+    },
+    {
+      "prompt": "Já ___ čas. (mít)",
+      "answer": "mám"
+    },
+    {
+      "prompt": "My ___ do knihovny pěšky. (jít)",
+      "answer": "jdeme"
+    },
+    {
+      "prompt": "Vy ___ do Prahy autem. (jet)",
+      "answer": "jedete"
+    },
+    {
+      "prompt": "Ty ___ pracovat. (muset)",
+      "answer": "musíš"
+    },
+    {
+      "prompt": "Já ___ odejít. (moci; resmî biçim)",
+      "answer": "mohu"
+    },
+    {
+      "prompt": "Düzelt: Oni chci číst.",
+      "answer": "Oni chtějí číst."
+    },
+    {
+      "prompt": "Düzelt: Já musím pracuji.",
+      "answer": "Já musím pracovat."
+    },
+    {
+      "prompt": "Olumsuz yap: Pracuji doma.",
+      "answer": "Nepracuji doma."
+    },
+    {
+      "prompt": "Olumsuz yap: Víme odpověď.",
+      "answer": "Nevíme odpověď."
+    },
+    {
+      "prompt": "Olumsuz yap: Je v Praze.",
+      "answer": "Není v Praze."
+    },
+    {
+      "prompt": "Nikdo ___. (psát; olumsuz)",
+      "answer": "nepíše"
+    },
+    {
+      "prompt": "Nic ___. (vědět; já, olumsuz)",
+      "answer": "nevím"
+    },
+    {
+      "prompt": "Sırala: Dnes / učím / se / česky.",
+      "answer": "Dnes se učím česky."
+    },
+    {
+      "prompt": "Sırala: Kde / učíš / se?",
+      "answer": "Kde se učíš?"
+    },
+    {
+      "prompt": "Sırala: Každý den / kupuji / si / kávu.",
+      "answer": "Každý den si kupuji kávu."
+    },
+    {
+      "prompt": "Teď ___ dopis. (süren süreç)",
+      "answer": "píšu",
+      "options": [
+        "píšu",
+        "napíšu"
+      ]
+    },
+    {
+      "prompt": "Zítra ___ dopis. (tamamlanacak sonuç)",
+      "answer": "napíšu",
+      "options": [
+        "budu napsat",
+        "napíšu"
+      ]
+    },
+    {
+      "prompt": "Oni ___ na autobus. (čekat)",
+      "answer": "čekají",
+      "options": [
+        "čeká",
+        "čekají",
+        "čekou"
+      ]
+    },
+    {
+      "prompt": "My ___ v Brně. (bydlet)",
+      "answer": "bydlíme",
+      "options": [
+        "bydlíme",
+        "bydleme",
+        "bydlíte"
+      ]
+    },
+    {
+      "prompt": "Vy ___ na univerzitě. (studovat)",
+      "answer": "studujete",
+      "options": [
+        "studujete",
+        "studováte",
+        "studují"
+      ]
+    },
+    {
+      "prompt": "Ty ___ dopis. (psát)",
+      "answer": "píšeš",
+      "options": [
+        "psáš",
+        "píšete",
+        "píšeš"
+      ]
+    },
+    {
+      "prompt": "Oni ___ dokumenty. (tisknout)",
+      "answer": "tisknou"
+    },
+    {
+      "prompt": "My ___, kde je fakulta. (vědět)",
+      "answer": "víme"
+    },
+    {
+      "prompt": "Düzelt: Nikdo píše článek.",
+      "answer": "Nikdo nepíše článek."
+    },
+    {
+      "prompt": "Düzelt: Dnes učím se česky.",
+      "answer": "Dnes se učím česky."
+    },
+    {
+      "prompt": "Resmî biçime çevir: Oni můžou přijít.",
+      "answer": "Oni mohou přijít."
+    },
+    {
+      "prompt": "Çevir: Yarın mektubu yazıp bitireceğim. (napsat, dopis)",
+      "answer": "Zítra napíšu dopis.",
+      "alternatives": [
+        "Zítra napíši dopis."
+      ]
+    }
+  ]
+}

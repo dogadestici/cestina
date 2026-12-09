@@ -1,0 +1,230 @@
+{
+  "questions": [
+    {
+      "prompt": "To je ______ (já) telefon.",
+      "answer": "můj"
+    },
+    {
+      "prompt": "To je ______ (ty) taška.",
+      "answer": "tvoje",
+      "alternatives": [
+        "tvá"
+      ]
+    },
+    {
+      "prompt": "To je ______ (my) auto.",
+      "answer": "naše"
+    },
+    {
+      "prompt": "Petr má sestru. ______ sestra studuje.",
+      "answer": "Jeho"
+    },
+    {
+      "prompt": "Eva má bratra. ______ bratr studuje.",
+      "answer": "Její"
+    },
+    {
+      "prompt": "Bez ______ (já) učitele nezačneme.",
+      "answer": "mého"
+    },
+    {
+      "prompt": "Dám to ______ (ty) sestře.",
+      "answer": "tvojí",
+      "alternatives": [
+        "tvé"
+      ]
+    },
+    {
+      "prompt": "Vidím ______ (my) kolegu.",
+      "answer": "našeho"
+    },
+    {
+      "prompt": "Mluvíme o ______ (vy) projektu.",
+      "answer": "vašem"
+    },
+    {
+      "prompt": "Pracuji s ______ (ona; sahip Eva) bratrem.",
+      "answer": "jejím"
+    },
+    {
+      "prompt": "Petr čte ______ článek. (makale Petr’in)",
+      "answer": "svůj"
+    },
+    {
+      "prompt": "Eva hledá ______ knihu. (kitap Petr’in)",
+      "answer": "jeho"
+    },
+    {
+      "prompt": "Eva čte ______ knihu. (kendi kitabı)",
+      "answer": "svou",
+      "alternatives": [
+        "svoji"
+      ]
+    },
+    {
+      "prompt": "______ (ten) studenti už přišli.",
+      "answer": "Ti"
+    },
+    {
+      "prompt": "Vidím ______ (ten) studenty.",
+      "answer": "ty"
+    },
+    {
+      "prompt": "Bez ______ (tento) dokumentu nezačneme.",
+      "answer": "tohoto"
+    },
+    {
+      "prompt": "Mluvím o ______ (ten) metodě.",
+      "answer": "té"
+    },
+    {
+      "prompt": "S ______ (tenhle) knihou jsem spokojená.",
+      "answer": "touhle"
+    },
+    {
+      "prompt": "K ______ (tamten) domu vede cesta.",
+      "answer": "tamtomu"
+    },
+    {
+      "prompt": "V ______ (tento) rovnicích je chyba.",
+      "answer": "těchto"
+    },
+    {
+      "prompt": "______ čeká venku. (birisi)",
+      "answer": "Někdo"
+    },
+    {
+      "prompt": "Hledám ______ (někdo).",
+      "answer": "někoho"
+    },
+    {
+      "prompt": "Pomáhám ______ (někdo).",
+      "answer": "někomu"
+    },
+    {
+      "prompt": "Mluvíme o ______ (něco).",
+      "answer": "něčem"
+    },
+    {
+      "prompt": "Chci něco ______ (nový).",
+      "answer": "nového"
+    },
+    {
+      "prompt": "Můžeš mluvit s ______ (kdokoli).",
+      "answer": "kýmkoli",
+      "alternatives": [
+        "kýmkoliv"
+      ]
+    },
+    {
+      "prompt": "______ z nich nepřišel. (hiç kimse)",
+      "answer": "Nikdo"
+    },
+    {
+      "prompt": "Nikomu ______ neřeknu. (hiçbir şey)",
+      "answer": "nic"
+    },
+    {
+      "prompt": "O ______ (nic) nevím.",
+      "answer": "ničem"
+    },
+    {
+      "prompt": "Nemáme ______ (žádný) důkazy.",
+      "answer": "žádné"
+    },
+    {
+      "prompt": "Petr má vlastní auto. Petr opravuje auto. (svůj ile tek cümle)",
+      "answer": "Petr opravuje své auto.",
+      "alternatives": [
+        "Petr opravuje svoje auto."
+      ]
+    },
+    {
+      "prompt": "Mám svou knihu. (sahibi Eva olacak şekilde değiştir)",
+      "answer": "Mám její knihu."
+    },
+    {
+      "prompt": "Ten student je tady. (çoğul yap)",
+      "answer": "Ti studenti jsou tady."
+    },
+    {
+      "prompt": "Čtu tuto knihu. (kitapları okuyorum: çoğul yap)",
+      "answer": "Čtu tyto knihy."
+    },
+    {
+      "prompt": "Mluvím o tomto výsledku. (çoğul yap)",
+      "answer": "Mluvím o těchto výsledcích."
+    },
+    {
+      "prompt": "Někdo přišel. (hiç kimse gelmedi: olumsuz yap)",
+      "answer": "Nikdo nepřišel."
+    },
+    {
+      "prompt": "Něco jsem našla. (hiçbir şey bulmadım: olumsuz yap)",
+      "answer": "Nic jsem nenašla."
+    },
+    {
+      "prompt": "Dám to někomu. (herhangi birine: serbest seçim)",
+      "answer": "Dám to komukoli.",
+      "alternatives": [
+        "Dám to komukoliv."
+      ]
+    },
+    {
+      "prompt": "Každý student přišel. (všichni ile yeniden yaz)",
+      "answer": "Všichni studenti přišli."
+    },
+    {
+      "prompt": "Tato metoda je účinná. (bu yöntemin yardımıyla: pomocí ile grup kur)",
+      "answer": "pomocí této metody"
+    },
+    {
+      "prompt": "Bez ______ (náš) poznámek to nezvládneme.",
+      "answer": "našich"
+    },
+    {
+      "prompt": "Pomáhám ______ (náš) studentům.",
+      "answer": "našim"
+    },
+    {
+      "prompt": "Pracuji s ______ (náš) studentem.",
+      "answer": "naším"
+    },
+    {
+      "prompt": "Doplň ______ (všechen) údaje.",
+      "answer": "všechny"
+    },
+    {
+      "prompt": "______ (všechen) data jsou dostupná.",
+      "answer": "Všechna"
+    },
+    {
+      "prompt": "Hata düzelt: Nikdo přišel na přednášku. (anlam: kimse gelmedi)",
+      "answer": "Nikdo nepřišel na přednášku."
+    },
+    {
+      "prompt": "Hata düzelt: Mluvím o ten projektu.",
+      "answer": "Mluvím o tom projektu."
+    },
+    {
+      "prompt": "Hata düzelt: Vidím naší kolegyni.",
+      "answer": "Vidím naši kolegyni."
+    },
+    {
+      "prompt": "Eva řekla, že Petr čte ______ článek. (makale Petr’in)",
+      "answer": "svůj"
+    },
+    {
+      "prompt": "Výsledky ______ (týž) metody jsme porovnali.",
+      "answer": "téže"
+    },
+    {
+      "prompt": "Některé z ______ (náš) výsledků jsou předběžné.",
+      "answer": "našich"
+    },
+    {
+      "prompt": "Nemluvila jsem s ______ (nikdo).",
+      "answer": "nikým"
+    }
+  ]
+}

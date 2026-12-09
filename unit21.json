@@ -1,0 +1,295 @@
+{
+  "questions": [
+    {
+      "prompt": "Právě ___ článek. (čtu / přečtu)",
+      "answer": "čtu"
+    },
+    {
+      "prompt": "Každý večer ___ deník. (píšu / napíšu; alışkanlığa odaklan)",
+      "answer": "píšu"
+    },
+    {
+      "prompt": "Zítra ___ celou knihu. (budu číst / přečtu; bitirme hedefi)",
+      "answer": "přečtu"
+    },
+    {
+      "prompt": "Včera jsem dvě hodiny ___ zprávu, ale nedokončila jsem ji. (psala / napsala)",
+      "answer": "psala"
+    },
+    {
+      "prompt": "Včera jsem ___ zprávu a odeslala ji. (psala / napsala; tamamlanmış yazma)",
+      "answer": "napsala"
+    },
+    {
+      "prompt": "Určete vid: koupit. (IPF / PF)",
+      "answer": "PF"
+    },
+    {
+      "prompt": "Určete vid: kupovat. (IPF / PF)",
+      "answer": "IPF"
+    },
+    {
+      "prompt": "Určete vid: stárnout. (IPF / PF)",
+      "answer": "IPF"
+    },
+    {
+      "prompt": "Určete vid: říct. (IPF / PF)",
+      "answer": "PF"
+    },
+    {
+      "prompt": "IPF mutlaka yarım kalmış olay mı demektir? Türkçe açıklayın.",
+      "answer": "Hayır.",
+      "manual": true
+    },
+    {
+      "prompt": "PF karşılığını yaz: dělat.",
+      "answer": "udělat"
+    },
+    {
+      "prompt": "PF karşılığını yaz: číst (okuyup bitirmek).",
+      "answer": "přečíst"
+    },
+    {
+      "prompt": "IPF karşılığını yaz: koupit.",
+      "answer": "kupovat"
+    },
+    {
+      "prompt": "IPF karşılığını yaz: dát.",
+      "answer": "dávat"
+    },
+    {
+      "prompt": "IPF karşılığını yaz: vzít.",
+      "answer": "brát"
+    },
+    {
+      "prompt": "PF karşılığını yaz: zavírat.",
+      "answer": "zavřít"
+    },
+    {
+      "prompt": "IPF karşılığını yaz: podepsat.",
+      "answer": "podepisovat"
+    },
+    {
+      "prompt": "IPF karşılığını yaz: vysvětlit.",
+      "answer": "vysvětlovat"
+    },
+    {
+      "prompt": "PF karşılığını yaz: učit se (bir beceriyi edinmek).",
+      "answer": "naučit se"
+    },
+    {
+      "prompt": "IPF karşılığını yaz: rozhodnout se.",
+      "answer": "rozhodovat se"
+    },
+    {
+      "prompt": "Zítra (já) ___ článek. (číst, IPF gelecek)",
+      "answer": "budu číst"
+    },
+    {
+      "prompt": "Zítra (ty) ___ článek. (přečíst, PF gelecek)",
+      "answer": "přečteš"
+    },
+    {
+      "prompt": "Teď (my) ___ zprávu. (psát)",
+      "answer": "píšeme"
+    },
+    {
+      "prompt": "Do pátku (vy) ___ zprávu. (napsat)",
+      "answer": "napíšete"
+    },
+    {
+      "prompt": "Oni zítra ___ celý den. (pracovat, IPF)",
+      "answer": "budou pracovat"
+    },
+    {
+      "prompt": "Včera jsem ___ knihu. (přečíst; kadın konuşmacı)",
+      "answer": "přečetla"
+    },
+    {
+      "prompt": "Včera jsme ___ dopisy. (psát; iki kadın)",
+      "answer": "psaly"
+    },
+    {
+      "prompt": "Zítra (já) ___ do školy pěšky. (jít, özel gelecek)",
+      "answer": "půjdu"
+    },
+    {
+      "prompt": "Zítra (my) ___ vlakem. (jet, özel gelecek)",
+      "answer": "pojedeme"
+    },
+    {
+      "prompt": "Düzelt: Zítra budu napsat e-mail.",
+      "answer": "Zítra napíšu e-mail."
+    },
+    {
+      "prompt": "Doplň: Petr začal ___ knihu. (číst / přečíst)",
+      "answer": "číst"
+    },
+    {
+      "prompt": "Doplň: Jana přestala ___. (kouřit / zakouřit si)",
+      "answer": "kouřit"
+    },
+    {
+      "prompt": "Doplň: Chci ___ celý článek ještě dnes. (číst / přečíst; bitirmek)",
+      "answer": "přečíst"
+    },
+    {
+      "prompt": "Doplň: Musím pravidelně ___ češtinu. (studovat / nastudovat)",
+      "answer": "studovat"
+    },
+    {
+      "prompt": "Dönüştür: Pokračovala ve čtení. (nepřestala + mastar; kesinti olmadığını varsay)",
+      "answer": "Nepřestala číst."
+    },
+    {
+      "prompt": "Tek seferlik sonuç emri: ___ mi zprávu. (Piš / Napiš)",
+      "answer": "Napiš"
+    },
+    {
+      "prompt": "Alışkanlık emri: ___ mi každý týden. (Piš / Napiš; faaliyeti vurgula)",
+      "answer": "Piš"
+    },
+    {
+      "prompt": "Genel yasak: ___ na zeď! (Nepiš / Nenapiš)",
+      "answer": "Nepiš"
+    },
+    {
+      "prompt": "Uyarı: Pozor, ___! (nepadat / nespadnout; emir, ty)",
+      "answer": "nespadni"
+    },
+    {
+      "prompt": "Düzelt: Začala přečíst učebnici.",
+      "answer": "Začala číst učebnici."
+    },
+    {
+      "prompt": "Přepsat ile psát neden her zaman görünüş çifti değildir? Türkçe yaz.",
+      "answer": "Přepsat yeniden yazmak/kopyalamak, psát yazmak demektir.",
+      "manual": true
+    },
+    {
+      "prompt": "IPF karşılığını yaz: přepsat.",
+      "answer": "přepisovat"
+    },
+    {
+      "prompt": "PF karşılığını yaz: zapomínat.",
+      "answer": "zapomenout"
+    },
+    {
+      "prompt": "IPF karşılığını yaz: vrátit se.",
+      "answer": "vracet se"
+    },
+    {
+      "prompt": "Sınırı vurgula: Zprávu jsem ___ za hodinu. (psala / napsala)",
+      "answer": "napsala"
+    },
+    {
+      "prompt": "Süreci vurgula: Celou hodinu jsem ___ zprávu. (psala / napsala)",
+      "answer": "psala"
+    },
+    {
+      "prompt": "Za hodinu přijdu cümlesinde za hodinu ne anlama gelir?",
+      "answer": "Bir saat sonra.",
+      "manual": true
+    },
+    {
+      "prompt": "Každý den napsal jednu stránku cümlesi doğru olabilir mi? Neden?",
+      "answer": "Evet.",
+      "manual": true
+    },
+    {
+      "prompt": "Poseděli jsme dvě hodiny ifadesinde PF kullanımı neden mümkün?",
+      "answer": "Süreli fakat sınırlandırılmış bir bütün olarak sunulur.",
+      "manual": true
+    },
+    {
+      "prompt": "Rozplakat se (ağlamaya başlamak) neden PF olabilir?",
+      "answer": "Başlangıç olayını sınırlı bütün olarak sunar.",
+      "manual": true
+    },
+    {
+      "prompt": "Až ___ článek, pošlu ti shrnutí. (já, přečíst)",
+      "answer": "přečtu"
+    },
+    {
+      "prompt": "Zatímco ___, připravíš kávu. (já, číst; gelecek süreç)",
+      "answer": "budu číst"
+    },
+    {
+      "prompt": "Pokud ___ práci do pátku, pošleme ji. (my, dokončit)",
+      "answer": "dokončíme"
+    },
+    {
+      "prompt": "Kdybych měla čas, ___ každý den. (číst, kadın; alışkanlık)",
+      "answer": "četla bych"
+    },
+    {
+      "prompt": "Kdybych měla čas, ___ celou knihu. (přečíst, kadın)",
+      "answer": "přečetla bych"
+    },
+    {
+      "prompt": "Jít ve chodit hangi görünüşe aittir?",
+      "answer": "İkisi de IPF.",
+      "manual": true
+    },
+    {
+      "prompt": "PF karşılığını yaz: přicházet.",
+      "answer": "přijít"
+    },
+    {
+      "prompt": "Etken → edilgen: Tým napsal zprávu.",
+      "answer": "Zpráva byla napsána týmem."
+    },
+    {
+      "prompt": "Sonuç durumu: Mám článek ___. (přečíst, sıfat biçimi)",
+      "answer": "přečtený"
+    },
+    {
+      "prompt": "İsimleştir: přečíst článek. (sonuç odaklı ad)",
+      "answer": "přečtení článku"
+    },
+    {
+      "prompt": "Právě ___ data. (my, analyzovat)",
+      "answer": "analyzujeme"
+    },
+    {
+      "prompt": "Düzelt: Příští týden budeme dokončit projekt.",
+      "answer": "Příští týden dokončíme projekt."
+    },
+    {
+      "prompt": "Včera jsem článek nepřečetla. Kadın konuşmacı kesinlikle hiç okumamış mıdır?",
+      "answer": "Hayır.",
+      "manual": true
+    },
+    {
+      "prompt": "Doplň: Už jsi někdy ___ tuto knihu? (číst, erkek; deneyim sorusu)",
+      "answer": "četl"
+    },
+    {
+      "prompt": "Doplň: ___ už celou knihu? (ty, přečíst, kadın; geçmiş)",
+      "answer": "Přečetla jsi"
+    },
+    {
+      "prompt": "Düzelt: Přestali vyřešit úlohu. (çözmeye çalışmayı bıraktılar)",
+      "answer": "Přestali řešit úlohu."
+    },
+    {
+      "prompt": "Genel yasak: ___ dveře během experimentu. (otevírat, vy; olumsuz emir)",
+      "answer": "Neotevírejte"
+    },
+    {
+      "prompt": "Son tarih: Do zítřka (já) ___ výsledky. (zkontrolovat)",
+      "answer": "zkontroluji",
+      "alternatives": [
+        "zkontroluju"
+      ]
+    },
+    {
+      "prompt": "Çevir: Deney sırasında sıcaklığı ölçüyorduk. (my, měřit; geçmiş, karma grup)",
+      "answer": "Během experimentu jsme měřili teplotu."
+    },
+    {
+      "prompt": "Çevir: Deney sonunda sıcaklığı ölçtük. (my, změřit; tek tamamlanmış ölçüm, karma grup)",
+      "answer": "Na konci experimentu jsme změřili teplotu."
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "questions": [
+    {
+      "prompt": "Já ___ čas.",
+      "answer": "mám",
+      "options": [
+        "mám",
+        "máš",
+        "mají"
+      ]
+    },
+    {
+      "prompt": "Ona ___ novou knihu.",
+      "answer": "má",
+      "options": [
+        "máme",
+        "má",
+        "máte"
+      ]
+    },
+    {
+      "prompt": "My ___ odejít, je pozdě. (zorunluluk)",
+      "answer": "musíme",
+      "options": [
+        "musíme",
+        "musíte",
+        "musím"
+      ]
+    },
+    {
+      "prompt": "Vy ___ použít slovník. (izin: smět)",
+      "answer": "smíte",
+      "options": [
+        "smí",
+        "smíte",
+        "smím"
+      ]
+    },
+    {
+      "prompt": "Oni ___ studovat v Brně. (istek)",
+      "answer": "chtějí",
+      "options": [
+        "chce",
+        "chci",
+        "chtějí"
+      ]
+    },
+    {
+      "prompt": "Ty ___ plavat? (öğrenilmiş beceri)",
+      "answer": "umíš",
+      "options": [
+        "umíš",
+        "umím",
+        "umí"
+      ]
+    },
+    {
+      "prompt": "Dnes ___ přijít, jsem nemocná. (imkânsızlık)",
+      "answer": "nemůžu",
+      "options": [
+        "nesmím",
+        "nemůžu",
+        "nemusím"
+      ]
+    },
+    {
+      "prompt": "Vstup je zakázán. Tady ___ vstoupit.",
+      "answer": "nesmíte",
+      "options": [
+        "nemusíte",
+        "nechcete",
+        "nesmíte"
+      ]
+    },
+    {
+      "prompt": "Zítra je volno. ___ vstávat brzy. (gerek yok, já)",
+      "answer": "Nemusím",
+      "options": [
+        "Nemusím",
+        "Nesmím",
+        "Neumím"
+      ]
+    },
+    {
+      "prompt": "Petr ___ pomoc. (ihtiyaç)",
+      "answer": "potřebuje",
+      "options": [
+        "potřebuji",
+        "potřebuje",
+        "potřebujeme"
+      ]
+    },
+    {
+      "prompt": "Ty ___ hlad. (mít)",
+      "answer": "máš"
+    },
+    {
+      "prompt": "Děti ___ čas. (mít, olumsuz)",
+      "answer": "nemají"
+    },
+    {
+      "prompt": "Já ___ číst. (chtít)",
+      "answer": "chci"
+    },
+    {
+      "prompt": "My ___ přijít zítra. (moci)",
+      "answer": "můžeme"
+    },
+    {
+      "prompt": "Vy ___ čekat. (muset, olumsuz)",
+      "answer": "nemusíte"
+    },
+    {
+      "prompt": "Petr a Jana ___ řídit. (umět)",
+      "answer": "umějí",
+      "alternatives": [
+        "umí"
+      ]
+    },
+    {
+      "prompt": "Já ___ kouřit tady. (smět, olumsuz)",
+      "answer": "nesmím"
+    },
+    {
+      "prompt": "Ona ___ pomoc. (potřebovat)",
+      "answer": "potřebuje"
+    },
+    {
+      "prompt": "Ty ___ odevzdat úkol. (mít)",
+      "answer": "máš"
+    },
+    {
+      "prompt": "My ___ odejít. (chtít, olumsuz)",
+      "answer": "nechceme"
+    },
+    {
+      "prompt": "Mám čas. → Olumsuz yap.",
+      "answer": "Nemám čas."
+    },
+    {
+      "prompt": "Musíš čekat. → Zorunluluk yok.",
+      "answer": "Nemusíš čekat."
+    },
+    {
+      "prompt": "Smíte fotografovat. → Yasak.",
+      "answer": "Nesmíte fotografovat."
+    },
+    {
+      "prompt": "Umím vařit. → My öznesiyle yaz.",
+      "answer": "Umíme vařit."
+    },
+    {
+      "prompt": "Petr chce studovat. → Petr a Jana öznesiyle yaz.",
+      "answer": "Petr a Jana chtějí studovat."
+    },
+    {
+      "prompt": "Musím pracovat. → Dün, kadın konuşan.",
+      "answer": "Včera jsem musela pracovat."
+    },
+    {
+      "prompt": "Můžu přijít. → Yarın, gelecek zaman.",
+      "answer": "Zítra budu moci přijít.",
+      "alternatives": [
+        "Zítra budu moct přijít."
+      ]
+    },
+    {
+      "prompt": "Chci čaj. → Kibar koşul kipi, kadın konuşan.",
+      "answer": "Chtěla bych čaj."
+    },
+    {
+      "prompt": "Düzelt: Já má čas.",
+      "answer": "Já mám čas."
+    },
+    {
+      "prompt": "Düzelt: My musíte odejít.",
+      "answer": "My musíme odejít."
+    },
+    {
+      "prompt": "Düzelt: Chci studuju fyziku.",
+      "answer": "Chci studovat fyziku."
+    },
+    {
+      "prompt": "Düzelt: Oni chce pracovat.",
+      "answer": "Oni chtějí pracovat."
+    },
+    {
+      "prompt": "Düzelt: Dnes musím se učit.",
+      "answer": "Dnes se musím učit."
+    },
+    {
+      "prompt": "Düzelt: Včera jsem musím pracovat. (kadın)",
+      "answer": "Včera jsem musela pracovat."
+    },
+    {
+      "prompt": "To ___ být chyba. (güçlü çıkarım, muset)",
+      "answer": "musí"
+    },
+    {
+      "prompt": "Zítra ___ muset vstávat brzy. (já, gelecek, gerek yok)",
+      "answer": "nebudu"
+    },
+    {
+      "prompt": "___ byste mi pomoci? (moci, kadın muhatap)",
+      "answer": "Mohla"
+    },
+    {
+      "prompt": "Chci, abys ___. (odejít, erkek muhatap)",
+      "answer": "odešel"
+    },
+    {
+      "prompt": "Musím ___ článek do zítřka. (yazıp bitirmek: psát/napsat)",
+      "answer": "napsat"
+    },
+    {
+      "prompt": "Dnes ___ musím učit. (se/si)",
+      "answer": "se"
+    },
+    {
+      "prompt": "Já ___ nový počítač. (mít)",
+      "answer": "mám"
+    },
+    {
+      "prompt": "Ona ___ čekat. (chtít, olumsuz)",
+      "answer": "nechce"
+    },
+    {
+      "prompt": "Ders iptal edildi, gitmek zorunda değiliz. ___ tam jít.",
+      "answer": "Nemusíme",
+      "options": [
+        "Nemusíme",
+        "Nesmíme"
+      ]
+    },
+    {
+      "prompt": "Sigara içmek yasak. Tady se ___ kouřit.",
+      "answer": "nesmí"
+    },
+    {
+      "prompt": "Petr yüzmeyi biliyor. Petr ___ plavat. (umět/moci)",
+      "answer": "umí",
+      "options": [
+        "umí",
+        "může"
+      ]
+    },
+    {
+      "prompt": "Havuz kapalı, yüzemiyorum. Dnes ___ plavat. (moci, olumsuz)",
+      "answer": "nemůžu",
+      "alternatives": [
+        "nemohu"
+      ]
+    },
+    {
+      "prompt": "Včera jsem ___ odejít. (muset, kadın konuşan)",
+      "answer": "musela"
+    },
+    {
+      "prompt": "Zítra ___ moci přijít. (my, gelecek)",
+      "answer": "budeme"
+    },
+    {
+      "prompt": "___ bych čaj. (chtít, erkek konuşan)",
+      "answer": "Chtěl"
+    },
+    {
+      "prompt": "Měl ___ odpočívat. (ty, erkek muhatap, koşul)",
+      "answer": "bys"
+    },
+    {
+      "prompt": "Düzelt: Dnes musím se učit.",
+      "answer": "Dnes se musím učit."
+    },
+    {
+      "prompt": "Chci, abys ___. (přijít, kadın muhatap)",
+      "answer": "přišla"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "questions": [
+    {
+      "prompt": "Bez ______ nemůžeme pokračovat. (výsledek)",
+      "answer": "výsledku",
+      "options": [
+        "výsledkem",
+        "výsledku",
+        "výsledek",
+        "výsledky"
+      ]
+    },
+    {
+      "prompt": "Pomáhám ______. (mladý student)",
+      "answer": "mladému studentovi",
+      "options": [
+        "mladého studenta",
+        "mladým studentem",
+        "mladému studentovi",
+        "mladý student"
+      ]
+    },
+    {
+      "prompt": "Vidím ______. (nový stroj)",
+      "answer": "nový stroj",
+      "options": [
+        "nový stroj",
+        "nového stroje",
+        "novému stroji",
+        "novým strojem"
+      ]
+    },
+    {
+      "prompt": "Mluvíme o ______. (nová kniha)",
+      "answer": "nové knize",
+      "options": [
+        "novou knihu",
+        "novou knihou",
+        "nové knihy",
+        "nové knize"
+      ]
+    },
+    {
+      "prompt": "Píšu ______. (tužka)",
+      "answer": "tužkou",
+      "options": [
+        "tužce",
+        "tužkou",
+        "tužku",
+        "tužky"
+      ]
+    },
+    {
+      "prompt": "______ , můžete mi pomoci? (pan doktor)",
+      "answer": "Pane doktore",
+      "options": [
+        "Pan doktor",
+        "Panu doktorovi",
+        "Pane doktore",
+        "Pana doktora"
+      ]
+    },
+    {
+      "prompt": "______ leží na stole. (nová kniha)",
+      "answer": "Nová kniha",
+      "options": [
+        "Nové knihy",
+        "Novou knihu",
+        "Nové knize",
+        "Nová kniha"
+      ]
+    },
+    {
+      "prompt": "Bojí se ______. (pes)",
+      "answer": "psa",
+      "options": [
+        "psa",
+        "psovi",
+        "psem",
+        "pes"
+      ]
+    },
+    {
+      "prompt": "Jdeme ______. (škola, içine)",
+      "answer": "do školy",
+      "options": [
+        "ve škole",
+        "do školy",
+        "ze školy",
+        "školou"
+      ]
+    },
+    {
+      "prompt": "Zabývá se ______. (matematika)",
+      "answer": "matematikou",
+      "options": [
+        "matematiku",
+        "matematice",
+        "matematikou",
+        "matematika"
+      ]
+    },
+    {
+      "prompt": "Na stole leží (tři nové knihy).",
+      "answer": "tři nové knihy"
+    },
+    {
+      "prompt": "Čtu (zajímavé články).",
+      "answer": "zajímavé články"
+    },
+    {
+      "prompt": "Bez (dobré knihy, çoğul) se neobejdu.",
+      "answer": "dobrých knih"
+    },
+    {
+      "prompt": "Pomáháme (malé děti).",
+      "answer": "malým dětem"
+    },
+    {
+      "prompt": "Mluví o (nová města, çoğul).",
+      "answer": "nových městech"
+    },
+    {
+      "prompt": "Cestujeme s (naši přátelé).",
+      "answer": "našimi přáteli"
+    },
+    {
+      "prompt": "Na konferenci přišli (mladí vědci).",
+      "answer": "mladí vědci"
+    },
+    {
+      "prompt": "Hledáme (zkušení odborníci).",
+      "answer": "zkušené odborníky"
+    },
+    {
+      "prompt": "Získali jsme pět (nový údaj, çoğul).",
+      "answer": "nových údajů"
+    },
+    {
+      "prompt": "Viděl jsem to (vlastní oči).",
+      "answer": "vlastníma očima"
+    },
+    {
+      "prompt": "Petr mi dal knihu. → Petr mi ___ dal. (kniha yerine kısa zamir)",
+      "answer": "ji"
+    },
+    {
+      "prompt": "Mluvím s (ona).",
+      "answer": "ní"
+    },
+    {
+      "prompt": "Bez (on) to nezvládnu.",
+      "answer": "něho",
+      "alternatives": [
+        "něj"
+      ]
+    },
+    {
+      "prompt": "Věřím (ty, kısa zamir).",
+      "answer": "ti"
+    },
+    {
+      "prompt": "Mluví o (já).",
+      "answer": "mně"
+    },
+    {
+      "prompt": "Vidím (ona, vurgusuz).",
+      "answer": "ji"
+    },
+    {
+      "prompt": "Dám (ona, kısa) nový sešit.",
+      "answer": "jí"
+    },
+    {
+      "prompt": "Petr si koupil (svůj nový počítač).",
+      "answer": "svůj nový počítač"
+    },
+    {
+      "prompt": "Přijdu k (váš profesor).",
+      "answer": "vašemu profesorovi",
+      "alternatives": [
+        "vašemu profesoru"
+      ]
+    },
+    {
+      "prompt": "Včera jsem poslal Petrovi dopis. → Alıcı ve nesneyi kısa zamirle değiştir.",
+      "answer": "Včera jsem mu ho poslal."
+    },
+    {
+      "prompt": "Jsem ve škole. → Okula gidiyorum (jít).",
+      "answer": "Jdu do školy."
+    },
+    {
+      "prompt": "Taška je pod stolem. → Çantayı masanın altına koyuyorum (dát).",
+      "answer": "Dávám tašku pod stůl."
+    },
+    {
+      "prompt": "Vědci analyzovali data. → Edilgen, yapanı da belirt.",
+      "answer": "Data byla analyzována vědci."
+    },
+    {
+      "prompt": "Učitel vysvětlil studentům teorii. → Edilgen, yapanı belirtme.",
+      "answer": "Teorie byla vysvětlena studentům."
+    },
+    {
+      "prompt": "Dva studenti přišli. → Beş öğrenci geldi.",
+      "answer": "Pět studentů přišlo."
+    },
+    {
+      "prompt": "Mám knihu. → Olumsuz yap.",
+      "answer": "Nemám knihu."
+    },
+    {
+      "prompt": "To je profesor. → Hocama doğrudan seslen: Vážený ...",
+      "answer": "Vážený pane profesore,"
+    },
+    {
+      "prompt": "Znám studenta. Student studuje fyziku. → Který ile birleştir, student özne olsun.",
+      "answer": "Student, kterého znám, studuje fyziku."
+    },
+    {
+      "prompt": "Pomáhám studentovi. Student studuje fyziku. → Který ile birleştir.",
+      "answer": "Student, kterému pomáhám, studuje fyziku."
+    },
+    {
+      "prompt": "Výsledek analýzy dat je důležitý. → k + (výsledek analýzy dat) öbeğini çek.",
+      "answer": "k výsledku analýzy dat"
+    },
+    {
+      "prompt": "Výsledky jsme získali (nová metoda).",
+      "answer": "novou metodou"
+    },
+    {
+      "prompt": "Navzdory (technický problém) jsme pokračovali.",
+      "answer": "technickému problému"
+    },
+    {
+      "prompt": "Čekáme na (dva kolegové).",
+      "answer": "dva kolegy"
+    },
+    {
+      "prompt": "Diskutujeme o (pět nových návrhů).",
+      "answer": "pěti nových návrzích"
+    },
+    {
+      "prompt": "Hata düzelt: Děti byli unavení.",
+      "answer": "Děti byly unavené."
+    },
+    {
+      "prompt": "Hata düzelt: Vidím nového stroj.",
+      "answer": "Vidím nový stroj."
+    },
+    {
+      "prompt": "Hata düzelt: Včera jsem ho jí dal. (vurgusuz iki kısa zamir)",
+      "answer": "Včera jsem jí ho dal."
+    },
+    {
+      "prompt": "Hata düzelt: Bez pět knih to nepůjde.",
+      "answer": "Bez pěti knih to nepůjde."
+    },
+    {
+      "prompt": "Přelož: Araştırma sırasında verileri inceliyoruz. (během, výzkum, analyzovat, data)",
+      "answer": "Během výzkumu analyzujeme data."
+    },
+    {
+      "prompt": "Přelož: Yeni meslektaşıma sonuçları gösteriyorum. (ukazovat, můj nový kolega, výsledky)",
+      "answer": "Ukazuji svému novému kolegovi výsledky."
+    },
+    {
+      "prompt": "Při analýze výsledků experimentu jsme našli chybu. → analýze, výsledků, experimentu, chybu: hâlleri yaz. (N, G, D, A, V, L, I kısaltmalarını virgülle sırala.)",
+      "answer": "L, G, G, A"
+    },
+    {
+      "prompt": "Vědci se zabývají (teorie), (který) nerozumím. (İki yanıtı virgülle ayır.)",
+      "answer": "teorií, které"
+    }
+  ]
+}

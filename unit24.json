@@ -1,0 +1,314 @@
+{
+  "questions": [
+    {
+      "prompt": "V laboratoři čeká ___ studentka.",
+      "answer": "jedna",
+      "options": [
+        "jeden",
+        "jedna",
+        "jedno",
+        "jednu"
+      ]
+    },
+    {
+      "prompt": "Vidím ___ mladého vědce.",
+      "answer": "jednoho",
+      "options": [
+        "jeden",
+        "jedním",
+        "jednoho",
+        "jedné"
+      ]
+    },
+    {
+      "prompt": "Na stole leží ___ knihy.",
+      "answer": "dvě",
+      "options": [
+        "dva",
+        "dvě",
+        "dvou",
+        "dvěma"
+      ]
+    },
+    {
+      "prompt": "Bez ___ měření nemůžeme pokračovat.",
+      "answer": "jednoho",
+      "options": [
+        "jedno",
+        "jednom",
+        "jedním",
+        "jednoho"
+      ]
+    },
+    {
+      "prompt": "Mluvili jsme o ___ teoriích.",
+      "answer": "třech",
+      "options": [
+        "tři",
+        "třem",
+        "třech",
+        "třemi"
+      ]
+    },
+    {
+      "prompt": "Pomáhám ___ studentům. (dva)",
+      "answer": "dvěma"
+    },
+    {
+      "prompt": "Pracuji se ___ kolegyněmi. (čtyři)",
+      "answer": "čtyřmi"
+    },
+    {
+      "prompt": "Výsledky ___ experimentů jsou stejné. (oba)",
+      "answer": "obou"
+    },
+    {
+      "prompt": "Na konferenci přijely ___ vědkyně. (tři)",
+      "answer": "tři"
+    },
+    {
+      "prompt": "Koupila jsem ___ sešit a ___ tužku. (jeden, jeden) (İki cevabı sırayla noktalı virgülle ayır.)",
+      "answer": "jeden; jednu",
+      "alternatives": [
+        "jeden / jednu"
+      ]
+    },
+    {
+      "prompt": "Na stole je pět ___.",
+      "answer": "knih",
+      "options": [
+        "kniha",
+        "knihy",
+        "knih",
+        "knihám"
+      ]
+    },
+    {
+      "prompt": "Mluvím s pěti ___.",
+      "answer": "studenty",
+      "options": [
+        "studentů",
+        "studenty",
+        "studenti",
+        "studentech"
+      ]
+    },
+    {
+      "prompt": "K ___ novým vzorkům přidáme vodu.",
+      "answer": "osmi",
+      "options": [
+        "osm",
+        "osmi",
+        "osma",
+        "osmý"
+      ]
+    },
+    {
+      "prompt": "Do místnosti vstoupilo ___.",
+      "answer": "šest lidí",
+      "options": [
+        "šest lidí",
+        "šest lidé",
+        "šesti lidi",
+        "šest lidmi"
+      ]
+    },
+    {
+      "prompt": "Cena je dvě ___ korun.",
+      "answer": "stě",
+      "options": [
+        "sto",
+        "sta",
+        "stě",
+        "set"
+      ]
+    },
+    {
+      "prompt": "Diskutujeme o ___ (deset, nový výsledek).",
+      "answer": "deseti nových výsledcích"
+    },
+    {
+      "prompt": "Bez ___ (sedm, přesný údaj) analýzu nedokončíme.",
+      "answer": "sedmi přesných údajů"
+    },
+    {
+      "prompt": "Odevzdali jsme práci ___ (pět, zkušený odborník).",
+      "answer": "pěti zkušeným odborníkům"
+    },
+    {
+      "prompt": "Napiš slovy: 3 500 korun.",
+      "answer": "tři tisíce pět set korun"
+    },
+    {
+      "prompt": "Napiš slovy: 2 000 000 obyvatel.",
+      "answer": "dva miliony obyvatel"
+    },
+    {
+      "prompt": "Studuji ve ___ ročníku. (druhý)",
+      "answer": "druhém"
+    },
+    {
+      "prompt": "Čtu ___ kapitolu. (třetí)",
+      "answer": "třetí"
+    },
+    {
+      "prompt": "Po ___ zkoušce jsem odešla. (první)",
+      "answer": "první"
+    },
+    {
+      "prompt": "Do ___ patra pojedeme výtahem. (čtvrtý)",
+      "answer": "čtvrtého"
+    },
+    {
+      "prompt": "Narodila se ___ května. (pátý)",
+      "answer": "pátého"
+    },
+    {
+      "prompt": "Napiš slovy: v 8.30. (použij půl)",
+      "answer": "v půl deváté"
+    },
+    {
+      "prompt": "Napiš slovy: 3. prosince.",
+      "answer": "třetího prosince"
+    },
+    {
+      "prompt": "Přepiš číslicemi: ve dvacátém druhém ročníku.",
+      "answer": "ve 22. ročníku"
+    },
+    {
+      "prompt": "Doplň jednotku: délka je 2,6 ___. (metr; formální text)",
+      "answer": "metru"
+    },
+    {
+      "prompt": "Měřili jsme tlak před ___ hodinami. (tři)",
+      "answer": "třemi"
+    },
+    {
+      "prompt": "Dönüştür: Vidím dva studenty. → Vidím pět ___.",
+      "answer": "studentů"
+    },
+    {
+      "prompt": "Dönüştür: Mluvím s jedním kolegou. → Mluvím s pěti ___.",
+      "answer": "kolegy"
+    },
+    {
+      "prompt": "Dönüştür: Tři studentky přišly. → Šest studentek ___.",
+      "answer": "přišlo"
+    },
+    {
+      "prompt": "Düzelt: *S dvou studenty pracujeme na projektu.",
+      "answer": "Se dvěma studenty pracujeme na projektu."
+    },
+    {
+      "prompt": "Düzelt: *Čtyři města vznikly v tomto období.",
+      "answer": "Čtyři města vznikla v tomto období."
+    },
+    {
+      "prompt": "Düzelt: *K pěti nových knihám přidám další.",
+      "answer": "K pěti novým knihám přidám další."
+    },
+    {
+      "prompt": "Doplň: Vypila jsem ___ vody. (půl, litr)",
+      "answer": "půl litru"
+    },
+    {
+      "prompt": "Doplň: V laboratoři jsou ___ dveře. (dvoje / dvojí; iki kapı)",
+      "answer": "dvoje"
+    },
+    {
+      "prompt": "Doplň: Měření jsme opakovali ___. (3 kez, -krát)",
+      "answer": "třikrát"
+    },
+    {
+      "prompt": "Doplň: ___ vědců připravila článek. (üç kişilik grup, isim)",
+      "answer": "Trojice"
+    },
+    {
+      "prompt": "Karma: Bez ___ vzorků nelze výsledek ověřit.",
+      "answer": "dvou",
+      "options": [
+        "dvěma",
+        "dva",
+        "dvou",
+        "dvě"
+      ]
+    },
+    {
+      "prompt": "Karma: S ___ kolegy jsme konzultovali postup.",
+      "answer": "čtyřmi",
+      "options": [
+        "čtyř",
+        "čtyřmi",
+        "čtyřem",
+        "čtyři"
+      ]
+    },
+    {
+      "prompt": "Karma: Dvě ___ byly otevřeny.",
+      "answer": "okna",
+      "options": [
+        "okno",
+        "oken",
+        "oknem",
+        "okna"
+      ]
+    },
+    {
+      "prompt": "Karma: ___ studentů se přihlásilo.",
+      "answer": "Pět",
+      "options": [
+        "Pět",
+        "Pěti",
+        "Pátý",
+        "Páté"
+      ]
+    },
+    {
+      "prompt": "Karma: O ___ experimentech se diskutovalo.",
+      "answer": "několika",
+      "options": [
+        "několik",
+        "několika",
+        "několikrát",
+        "některý"
+      ]
+    },
+    {
+      "prompt": "Karma: Výzkum probíhal ve sto dvaceti ___.",
+      "answer": "případech",
+      "options": [
+        "případů",
+        "případy",
+        "případech",
+        "případům"
+      ]
+    },
+    {
+      "prompt": "Doplň: Pět procent vzorků ___ poškozeno. (být, geçmiş)",
+      "answer": "bylo"
+    },
+    {
+      "prompt": "Doplň: Z ___ rovnic jsme vybrali dvě. (pět)",
+      "answer": "pěti"
+    },
+    {
+      "prompt": "Doplň: Mezi ___ očima jsme si promluvili. (čtyři; kalıp ifade)",
+      "answer": "čtyřma"
+    },
+    {
+      "prompt": "Düzelt: *Před třemi let jsem přijela do Brna.",
+      "answer": "Před třemi lety jsem přijela do Brna."
+    },
+    {
+      "prompt": "Dönüştür: Dvacet čtyři studenti přišli. → G çoğul örüntüsü kullan.",
+      "answer": "Dvacet čtyři studentů přišlo."
+    },
+    {
+      "prompt": "Çekçeye çevir: İkinci deneyde beş yeni numuneyle çalıştık. (experiment, vzorek)",
+      "answer": "Ve druhém experimentu jsme pracovali s pěti novými vzorky.",
+      "alternatives": [
+        "Ve druhém experimentu jsme pracovaly s pěti novými vzorky."
+      ]
+    }
+  ]
+}

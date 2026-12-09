@@ -1,0 +1,344 @@
+{
+  "questions": [
+    {
+      "prompt": "To je ______ kniha. (yeni)",
+      "answer": "nová",
+      "options": [
+        "nový",
+        "nová",
+        "nové",
+        "noví"
+      ]
+    },
+    {
+      "prompt": "______ studenti studují fyziku. (genç)",
+      "answer": "Mladí",
+      "options": [
+        "Mladé",
+        "Mladá",
+        "Mladí",
+        "Mladý"
+      ]
+    },
+    {
+      "prompt": "To jsou ______ města. (büyük)",
+      "answer": "velká",
+      "options": [
+        "velké",
+        "velcí",
+        "velký",
+        "velká"
+      ]
+    },
+    {
+      "prompt": "To je ______ počítač. (modern)",
+      "answer": "moderní",
+      "options": [
+        "moderní",
+        "moderná",
+        "moderný",
+        "moderné"
+      ]
+    },
+    {
+      "prompt": "______ stoly jsou v učebně. (yeni)",
+      "answer": "Nové",
+      "options": [
+        "Nová",
+        "Noví",
+        "Nové",
+        "Nový"
+      ]
+    },
+    {
+      "prompt": "Studentka je ______. (hazır, uzun biçim)",
+      "answer": "připravená",
+      "options": [
+        "připravený",
+        "připravená",
+        "připravené",
+        "připravení"
+      ]
+    },
+    {
+      "prompt": "To jsou ______ vědci. (Çek)",
+      "answer": "čeští",
+      "options": [
+        "české",
+        "český",
+        "česká",
+        "čeští"
+      ]
+    },
+    {
+      "prompt": "To je ______ auto. (yeni)",
+      "answer": "nové",
+      "options": [
+        "nové",
+        "nový",
+        "nová",
+        "novou"
+      ]
+    },
+    {
+      "prompt": "Student pracuje ______. (iyi)",
+      "answer": "dobře",
+      "options": [
+        "dobrý",
+        "dobrá",
+        "dobře",
+        "dobré"
+      ]
+    },
+    {
+      "prompt": "To jsou ______ děti. (küçük)",
+      "answer": "malé",
+      "options": [
+        "malí",
+        "malá",
+        "malý",
+        "malé"
+      ]
+    },
+    {
+      "prompt": "To je ______ univerzita. (moderní)",
+      "answer": "moderní"
+    },
+    {
+      "prompt": "______ rovnice jsou důležité. (diferenciální)",
+      "answer": "Diferenciální"
+    },
+    {
+      "prompt": "______ studenti jsou tady. (anglický)",
+      "answer": "Angličtí"
+    },
+    {
+      "prompt": "______ psi běhají v parku. (velký)",
+      "answer": "Velcí"
+    },
+    {
+      "prompt": "______ auta jsou drahá. (nový)",
+      "answer": "Nová"
+    },
+    {
+      "prompt": "To jsou ______ učitelé. (dobrý)",
+      "answer": "dobří"
+    },
+    {
+      "prompt": "To je ______ kniha. (Petr; iyelik sıfatı)",
+      "answer": "Petrova"
+    },
+    {
+      "prompt": "To jsou ______ sešity. (Jana; iyelik sıfatı)",
+      "answer": "Janiny"
+    },
+    {
+      "prompt": "To je ______ auto. (matka; iyelik sıfatı)",
+      "answer": "matčino"
+    },
+    {
+      "prompt": "To jsou ______ bratři. (Petr; iyelik sıfatı)",
+      "answer": "Petrovi"
+    },
+    {
+      "prompt": "Tekili çoğula dönüştür: Nový student je připravený.",
+      "answer": "Noví studenti jsou připravení."
+    },
+    {
+      "prompt": "Tekili çoğula dönüştür: Velké město je krásné.",
+      "answer": "Velká města jsou krásná."
+    },
+    {
+      "prompt": "Tekili çoğula dönüştür: Moderní škola je otevřená.",
+      "answer": "Moderní školy jsou otevřené."
+    },
+    {
+      "prompt": "Tekili çoğula dönüştür: Český vědec pracuje.",
+      "answer": "Čeští vědci pracují."
+    },
+    {
+      "prompt": "İyelik sıfatıyla yeniden yaz: To je kniha Petra.",
+      "answer": "To je Petrova kniha."
+    },
+    {
+      "prompt": "İyelik sıfatıyla yeniden yaz: To je auto Jany.",
+      "answer": "To je Janino auto."
+    },
+    {
+      "prompt": "Yüklem sıfatına dönüştür: To je důležitý problém. (Problém ...)",
+      "answer": "Problém je důležitý."
+    },
+    {
+      "prompt": "Yüklem sıfatına dönüştür: To jsou zajímavé knihy. (Knihy ...)",
+      "answer": "Knihy jsou zajímavé."
+    },
+    {
+      "prompt": "Bez edatıyla yaz: nová kniha → bez ...",
+      "answer": "bez nové knihy"
+    },
+    {
+      "prompt": "S edatıyla yaz: moderní student → s ...",
+      "answer": "s moderním studentem"
+    },
+    {
+      "prompt": "Nový studenti jsou v knihovně.",
+      "answer": "Noví studenti jsou v knihovně."
+    },
+    {
+      "prompt": "Nové auta stojí venku.",
+      "answer": "Nová auta stojí venku."
+    },
+    {
+      "prompt": "To je moderná škola.",
+      "answer": "To je moderní škola."
+    },
+    {
+      "prompt": "Studentka je připravený.",
+      "answer": "Studentka je připravená."
+    },
+    {
+      "prompt": "Vidím nový studenta.",
+      "answer": "Vidím nového studenta."
+    },
+    {
+      "prompt": "Mluvím s moderní studentem.",
+      "answer": "Mluvím s moderním studentem."
+    },
+    {
+      "prompt": "Petr a Jana jsou připravené.",
+      "answer": "Petr a Jana jsou připravení."
+    },
+    {
+      "prompt": "Pět noví studentů přišlo.",
+      "answer": "Pět nových studentů přišlo."
+    },
+    {
+      "prompt": "Jana říká: Jsem rád, že jsi tady.",
+      "answer": "Jana říká: Jsem ráda, že jsi tady."
+    },
+    {
+      "prompt": "To jsou modré oko.",
+      "answer": "To jsou modré oči."
+    },
+    {
+      "prompt": "______ učitelé jsou v učebně. (iyi)",
+      "answer": "Dobří",
+      "options": [
+        "Dobré",
+        "Dobří",
+        "Dobrá",
+        "Dobrý"
+      ]
+    },
+    {
+      "prompt": "To jsou ______ knihy. (yabancı)",
+      "answer": "cizí",
+      "options": [
+        "cizé",
+        "cizá",
+        "cizí",
+        "cizý"
+      ]
+    },
+    {
+      "prompt": "Vidím ______ ženu. (genç)",
+      "answer": "mladou",
+      "options": [
+        "mladá",
+        "mladé",
+        "mladého",
+        "mladou"
+      ]
+    },
+    {
+      "prompt": "Bez ______ počítače nemůžu pracovat. (yeni)",
+      "answer": "nového",
+      "options": [
+        "nového",
+        "novým",
+        "nové",
+        "nový"
+      ]
+    },
+    {
+      "prompt": "Mluvím s ______ kolegyní. (yeni)",
+      "answer": "novou",
+      "options": [
+        "nové",
+        "novým",
+        "novou",
+        "nová"
+      ]
+    },
+    {
+      "prompt": "______ knihy leží na stole. (Petr’e ait)",
+      "answer": "Petrovy",
+      "options": [
+        "Petrův",
+        "Petrovy",
+        "Petrovi",
+        "Petrova"
+      ]
+    },
+    {
+      "prompt": "Pět ______ rovnic je na tabuli. (zor)",
+      "answer": "obtížných",
+      "options": [
+        "obtížné",
+        "obtížní",
+        "obtížnou",
+        "obtížných"
+      ]
+    },
+    {
+      "prompt": "Kola a auta jsou ______. (yeni)",
+      "answer": "nová",
+      "options": [
+        "nová",
+        "nové",
+        "noví",
+        "nový"
+      ]
+    },
+    {
+      "prompt": "Tato metoda je ______ než předchozí. (iyi, karşılaştırma)",
+      "answer": "lepší",
+      "options": [
+        "dobrá",
+        "nejlepší",
+        "lepší",
+        "dobře"
+      ]
+    },
+    {
+      "prompt": "Děti jsou ______. (küçük)",
+      "answer": "malé",
+      "options": [
+        "malá",
+        "malé",
+        "malí",
+        "malý"
+      ]
+    },
+    {
+      "prompt": "Muž s ______ očima. (mavi, doğal çift)",
+      "answer": "modrýma",
+      "options": [
+        "modrými",
+        "modrých",
+        "modré",
+        "modrýma"
+      ]
+    },
+    {
+      "prompt": "Studentka říká: ______ čtu české knihy. (severek)",
+      "answer": "Ráda",
+      "options": [
+        "Rád",
+        "Rádi",
+        "Ráda",
+        "Rády"
+      ]
+    }
+  ]
+}
