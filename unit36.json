@@ -1,0 +1,299 @@
+{
+  "questions": [
+    {
+      "prompt": "Já ______ studentka. (být, şimdiki zaman)",
+      "answer": "jsem"
+    },
+    {
+      "prompt": "Vyber: ten / ta / to univerzita.",
+      "answer": "ta"
+    },
+    {
+      "prompt": "Doplň: Každé ráno ______ kávu. (pít, já)",
+      "answer": "piju",
+      "alternatives": [
+        "piji"
+      ]
+    },
+    {
+      "prompt": "Burada sigara içmek yasak: Tady ______ kouřit. (nesmět, vy)",
+      "answer": "nesmíte"
+    },
+    {
+      "prompt": "Çoğul yap: Student je připravený.",
+      "answer": "Studenti jsou připraveni.",
+      "alternatives": [
+        "Studenti jsou připravení."
+      ]
+    },
+    {
+      "prompt": "Vidím ______. (nový student)",
+      "answer": "nového studenta"
+    },
+    {
+      "prompt": "Jdu do ______. (knihovna)",
+      "answer": "knihovny"
+    },
+    {
+      "prompt": "Pomáhám ______. (sestra)",
+      "answer": "sestře"
+    },
+    {
+      "prompt": "Mluvíme o ______. (město)",
+      "answer": "městě"
+    },
+    {
+      "prompt": "Píšu ______. (tužka, araç)",
+      "answer": "tužkou"
+    },
+    {
+      "prompt": "Hitap biçimini yaz: Dobrý den, pan profesor!",
+      "answer": "Dobrý den, pane profesore!"
+    },
+    {
+      "prompt": "Beş çocuk: pět ______. (dítě)",
+      "answer": "dětí"
+    },
+    {
+      "prompt": "Bez ______ výsledků nelze pokračovat. (přesný)",
+      "answer": "přesných"
+    },
+    {
+      "prompt": "Dám ______ knihu. (ty, kısa zamir)",
+      "answer": "ti"
+    },
+    {
+      "prompt": "Petr čte ______ knihu. (kendi kitabını, svůj)",
+      "answer": "svou",
+      "alternatives": [
+        "svoji"
+      ]
+    },
+    {
+      "prompt": "Kde? Bydlím ______ Praze. (v / do / z)",
+      "answer": "v"
+    },
+    {
+      "prompt": "Kam? Jdu ______ poštu. (na / o / s)",
+      "answer": "na"
+    },
+    {
+      "prompt": "Doplň: s ______. (dva dobré kamarády; sayı ve sıfatı da çek)",
+      "answer": "dvěma dobrými kamarády"
+    },
+    {
+      "prompt": "Düzelt: Bez dobrý důvod nemůžeme odejít.",
+      "answer": "Bez dobrého důvodu nemůžeme odejít."
+    },
+    {
+      "prompt": "Sıfatı çek: Vidím ______ okna. (velký, çoğul)",
+      "answer": "velká"
+    },
+    {
+      "prompt": "Doplň (kadın konuşmacı): Včera ______ doma. (být, já)",
+      "answer": "jsem byla"
+    },
+    {
+      "prompt": "Doplň: Děti ______ venku. (běhat, geçmiş zaman)",
+      "answer": "běhaly"
+    },
+    {
+      "prompt": "Zítra ______ studovat. (já, gelecek zaman)",
+      "answer": "budu"
+    },
+    {
+      "prompt": "Zítra ______ dopis do konce. (napsat, já)",
+      "answer": "napíšu",
+      "alternatives": [
+        "napíši"
+      ]
+    },
+    {
+      "prompt": "Her gün okuyor: Každý den ______ jednu kapitolu. (číst / přečíst, devam eden alışkanlığı vurgula)",
+      "answer": "čte"
+    },
+    {
+      "prompt": "Şu anda yaya gidiyorum: Teď ______ do školy. (jít / chodit, já)",
+      "answer": "jdu"
+    },
+    {
+      "prompt": "Her hafta trenle Brno'ya gideriz: Každý týden ______ vlakem do Brna. (jet / jezdit, my)",
+      "answer": "jezdíme"
+    },
+    {
+      "prompt": "Doplň: Zajímám ______ o fyziku. (se / si)",
+      "answer": "se"
+    },
+    {
+      "prompt": "Düzelt: Včera jsi se učil česky. (standart birleşik biçim)",
+      "answer": "Včera ses učil česky."
+    },
+    {
+      "prompt": "Doplň: Pět studentů ______ na přednášce. (být, geçmiş zaman)",
+      "answer": "bylo"
+    },
+    {
+      "prompt": "Bu kitap daha iyi: Tato kniha je ______ než tamta. (dobrý)",
+      "answer": "lepší"
+    },
+    {
+      "prompt": "Yavaşça yaz: Piš ______. (pomalu, daha yavaş)",
+      "answer": "pomaleji",
+      "alternatives": [
+        "pomalej"
+      ]
+    },
+    {
+      "prompt": "Ty için olumlu emir: číst.",
+      "answer": "Čti!"
+    },
+    {
+      "prompt": "Vy için yasak: otevírat dveře.",
+      "answer": "Neotevírejte dveře!"
+    },
+    {
+      "prompt": "Doplň: Kdybych měl čas, ______ ti pomohl. (koşul kipi)",
+      "answer": "bych"
+    },
+    {
+      "prompt": "Kadın konuşmacı: Kdybych ______ čas, studovala bych. (mít)",
+      "answer": "měla"
+    },
+    {
+      "prompt": "Sırala, Včera ile başla: mu / jsem / to / dal / včera.",
+      "answer": "Včera jsem mu to dal."
+    },
+    {
+      "prompt": "Doplň: Chci, ______ přišel. (že / aby)",
+      "answer": "aby"
+    },
+    {
+      "prompt": "Virgül ekle: Až přijdu domů zavolám ti.",
+      "answer": "Až přijdu domů, zavolám ti."
+    },
+    {
+      "prompt": "Doplň: To je kniha, ______ čtu. (který)",
+      "answer": "kterou"
+    },
+    {
+      "prompt": "To je kolega, s ______ pracuji. (který)",
+      "answer": "kterým"
+    },
+    {
+      "prompt": "Etkeni edilgene çevir, fail kalsın: Tým dokončil projekt.",
+      "answer": "Projekt byl dokončen týmem."
+    },
+    {
+      "prompt": "Doplň: Okna byla ______. (otevřít, kısa edilgen ortaç)",
+      "answer": "otevřena"
+    },
+    {
+      "prompt": "Petr: „Jsem unavený.“ Dolaylı aktar: Petr řekl, …",
+      "answer": "Petr řekl, že je unavený."
+    },
+    {
+      "prompt": "Dolaylı soru: „Přijde Jana?“ Nevím, …",
+      "answer": "Nevím, zda/jestli Jana přijde."
+    },
+    {
+      "prompt": "Doplň: Je ______ zima. (já, kısa zamir)",
+      "answer": "mi"
+    },
+    {
+      "prompt": "Doplň: Zabýváme se ______. (tento problém)",
+      "answer": "tímto problémem"
+    },
+    {
+      "prompt": "İsimleştir: ověřit hypotézu → ověření ______.",
+      "answer": "hypotézy"
+    },
+    {
+      "prompt": "Seç: ______ přístroj (měřicí / měřící; ölçmek için tasarlanmış cihaz)",
+      "answer": "měřicí"
+    },
+    {
+      "prompt": "Düzelt: Na základě výsledky lze model upravit.",
+      "answer": "Na základě výsledků lze model upravit."
+    },
+    {
+      "prompt": "Akademik -li biçimine dönüştür: Pokud platí A, platí B.",
+      "answer": "Platí-li A, platí B."
+    },
+    {
+      "prompt": "Doplň: Funkce, ______ derivaci známe, je spojitá. (iyelik bildiren ilgi zamiri)",
+      "answer": "jejíž"
+    },
+    {
+      "prompt": "Doplň: Data ______ zpracována. (být, geçmiş zaman)",
+      "answer": "byla"
+    },
+    {
+      "prompt": "İsimleştir: Poté co vypočítáme integrál, porovnáme výsledky. (Po...)",
+      "answer": "Po vypočítání integrálu porovnáme výsledky."
+    },
+    {
+      "prompt": "Virgülleri ekle: Víme že metoda kterou používáme funguje.",
+      "answer": "Víme, že metoda, kterou používáme, funguje."
+    },
+    {
+      "prompt": "Doplň: V předchozí kapitole ______ se zabývali modelem. (my, geçmiş zaman)",
+      "answer": "jsme"
+    },
+    {
+      "prompt": "Doplň: Výsledek závisí na ______. (počáteční podmínky)",
+      "answer": "počátečních podmínkách"
+    },
+    {
+      "prompt": "Doplň: Čím více studuješ, ______ lépe rozumíš textu.",
+      "answer": "tím"
+    },
+    {
+      "prompt": "Doplň: Výsledky naznačují, ______ model může fungovat. (že / aby)",
+      "answer": "že"
+    },
+    {
+      "prompt": "Düzelt: Nikdo přišel na přednášku.",
+      "answer": "Nikdo nepřišel na přednášku."
+    },
+    {
+      "prompt": "Doplň: Včera jsme se setkali s ______. (oni, edatlı biçim)",
+      "answer": "nimi"
+    },
+    {
+      "prompt": "Doplň: Učitelé a studentky ______ do auly. (přijít, geçmiş)",
+      "answer": "přišli"
+    },
+    {
+      "prompt": "Doplň: Mluvili jsme o ______. (tři nové metody)",
+      "answer": "třech nových metodách"
+    },
+    {
+      "prompt": "Doplň: Kdybych včera ______ (vědět, erkek konuşmacı), pomohl bych ti.",
+      "answer": "věděl"
+    },
+    {
+      "prompt": "Doplň: Nejdříve ______ rovnici a potom výsledek ověříme. (vyřešit, my, gelecek)",
+      "answer": "vyřešíme"
+    },
+    {
+      "prompt": "Doplň: Při výpočtu ______ nám podařilo najít řešení. (se / si)",
+      "answer": "se"
+    },
+    {
+      "prompt": "Dolaylı emir: Profesor studentům řekl: „Přečtěte si článek.“ → Profesor studentům řekl, …",
+      "answer": "Profesor studentům řekl, aby si přečetli článek."
+    },
+    {
+      "prompt": "Düzelt: Pět měření byly provedena.",
+      "answer": "Pět měření bylo provedeno."
+    },
+    {
+      "prompt": "Doplň: Nelze vyloučit, ______ se model změnil. (že / aby)",
+      "answer": "že"
+    },
+    {
+      "prompt": "Düzelt (iki hata): Z výsledky plyne že metoda funguje.",
+      "answer": "Z výsledků plyne, že metoda funguje."
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "questions": [
+    {
+      "prompt": "Dopis byl ____ (napsat).",
+      "answer": "napsán",
+      "options": [
+        "napsána",
+        "napsán",
+        "napsáno",
+        "napsány"
+      ]
+    },
+    {
+      "prompt": "Žádost byla ____ (schválit).",
+      "answer": "schválena",
+      "options": [
+        "schválen",
+        "schváleny",
+        "schválena",
+        "schváleni"
+      ]
+    },
+    {
+      "prompt": "Pravidlo bylo ____ (vysvětlit).",
+      "answer": "vysvětleno",
+      "options": [
+        "vysvětleno",
+        "vysvětlen",
+        "vysvětlena",
+        "vysvětleny"
+      ]
+    },
+    {
+      "prompt": "Özne olarak hangi öge kullanılır? Komise vybrala kandidáta.",
+      "answer": "kandidát",
+      "options": [
+        "komisí",
+        "kandidáta",
+        "komise",
+        "kandidát"
+      ]
+    },
+    {
+      "prompt": "Přijmout fiilinin eril tekil edilgen ortacı nedir?",
+      "answer": "přijat",
+      "options": [
+        "přijel",
+        "přijat",
+        "přijímá",
+        "přijatý"
+      ]
+    },
+    {
+      "prompt": "Přečíst fiilinin kısa edilgen ortacını seç.",
+      "answer": "přečten",
+      "options": [
+        "přečetl",
+        "přečíst",
+        "přečten",
+        "přečtěn"
+      ]
+    },
+    {
+      "prompt": "Vědci ověřili hypotézu. Edilgen karşılığı hangisi?",
+      "answer": "Hypotéza byla ověřena.",
+      "options": [
+        "Hypotéza byla ověřena.",
+        "Hypotézu byl ověřen.",
+        "Vědci byli ověřeni.",
+        "Hypotéza byla ověřil."
+      ]
+    },
+    {
+      "prompt": "Metoda byla použita ____ (technik).",
+      "answer": "technikem",
+      "options": [
+        "technik",
+        "technika",
+        "technikovi",
+        "technikem"
+      ]
+    },
+    {
+      "prompt": "Öğrencilere talimatlar gönderildi:",
+      "answer": "Studentům byly zaslány pokyny.",
+      "options": [
+        "Studenti byli zasláni.",
+        "Studentům byly zaslány pokyny.",
+        "Studentům byl zaslán pokyny.",
+        "Pokyny zaslali studentům byli."
+      ]
+    },
+    {
+      "prompt": "Okno bylo ____ (otevřít).",
+      "answer": "otevřeno",
+      "options": [
+        "otevřen",
+        "otevřelo",
+        "otevřeno",
+        "otevřeni"
+      ]
+    },
+    {
+      "prompt": "Studenti ____ (být, geçmiş) ____ (pozvat) na konferenci.",
+      "answer": "byli pozváni"
+    },
+    {
+      "prompt": "Zprávy ____ (být, geçmiş) ____ (zveřejnit) včera.",
+      "answer": "byly zveřejněny"
+    },
+    {
+      "prompt": "Data ____ (být, geçmiş) ____ (analyzovat).",
+      "answer": "byla analyzována"
+    },
+    {
+      "prompt": "Děti ____ (být, geçmiş) ____ (vybrat).",
+      "answer": "byly vybrány"
+    },
+    {
+      "prompt": "Dokumenty ____ (být, gelecek) ____ (podepsat).",
+      "answer": "budou podepsány"
+    },
+    {
+      "prompt": "Jana: Včera ____ (být, geçmiş, 1. tekil) ____ (pozvat).",
+      "answer": "jsem byla pozvána",
+      "alternatives": [
+        "byla jsem pozvána"
+      ]
+    },
+    {
+      "prompt": "Petr a Jana ____ (být, geçmiş) ____ (přijmout).",
+      "answer": "byli přijati"
+    },
+    {
+      "prompt": "Rovnice ____ (být, şimdiki, olumsuz) ____ (vyřešit).",
+      "answer": "není vyřešena"
+    },
+    {
+      "prompt": "Zítra ____ (být, gelecek) ____ (ukončit) experiment.",
+      "answer": "bude ukončen"
+    },
+    {
+      "prompt": "Všechny úlohy ____ (být, şimdiki) ____ (kontrolovat).",
+      "answer": "jsou kontrolovány"
+    },
+    {
+      "prompt": "V obchodě se ____ (prodávat, şimdiki) knihy.",
+      "answer": "prodávají"
+    },
+    {
+      "prompt": "V knihovně se ____ (půjčovat, şimdiki) časopis.",
+      "answer": "půjčuje"
+    },
+    {
+      "prompt": "Včera se o návrzích ____ (diskutovat, geçmiş).",
+      "answer": "diskutovalo"
+    },
+    {
+      "prompt": "V této místnosti se nesmí ____ (kouřit).",
+      "answer": "kouřit"
+    },
+    {
+      "prompt": "Včera se ____ (zveřejnit, geçmiş) výsledky.",
+      "answer": "zveřejnily"
+    },
+    {
+      "prompt": "V sále se tančilo. Yapı türünü yaz.",
+      "answer": "Kişisiz se"
+    },
+    {
+      "prompt": "Petr se holí. Yapı türünü yaz.",
+      "answer": "Gerçek dönüşlülük"
+    },
+    {
+      "prompt": "Přátelé se objali. Yapı türünü yaz (birbirlerine sarıldılar).",
+      "answer": "Karşılıklı eylem"
+    },
+    {
+      "prompt": "V laboratoři / měří / teplota / se. Sözcükleri nötr dizilime koy.",
+      "answer": "V laboratoři se měří teplota."
+    },
+    {
+      "prompt": "Studentům ____ (se / jsou) pomáhá.",
+      "answer": "se"
+    },
+    {
+      "prompt": "Komise schválila návrh. → Analitik edilgen, faili koru.",
+      "answer": "Návrh byl schválen komisí."
+    },
+    {
+      "prompt": "Technici opraví přístroj zítra. → Analitik edilgen, faili koru.",
+      "answer": "Přístroj bude zítra opraven techniky."
+    },
+    {
+      "prompt": "Každý týden kontrolujeme údaje. → Se yapısı.",
+      "answer": "Každý týden se kontrolují údaje."
+    },
+    {
+      "prompt": "Včera diskutovali o teorii. → Kişisiz se.",
+      "answer": "Včera se diskutovalo o teorii."
+    },
+    {
+      "prompt": "Učitel vysvětlil studentce pravidlo. → Analitik edilgen, faili belirtme.",
+      "answer": "Pravidlo bylo studentce vysvětleno."
+    },
+    {
+      "prompt": "Most byl stavěn tři roky. → Tamamlanma olayını 2020 yılıyla ifade et.",
+      "answer": "Most byl postaven v roce 2020."
+    },
+    {
+      "prompt": "Dveře byly zavřeny v osm. → Şu anki durumu uzun sıfatla ifade et.",
+      "answer": "Dveře jsou zavřené."
+    },
+    {
+      "prompt": "Autorka napsala článek. → Analitik edilgen, faili belirt.",
+      "answer": "Článek byl napsán autorkou."
+    },
+    {
+      "prompt": "Hata düzelt: Data byly analyzovány.",
+      "answer": "Data byla analyzována."
+    },
+    {
+      "prompt": "Hata düzelt: V knihovně se prodává knihy.",
+      "answer": "V knihovně se prodávají knihy."
+    },
+    {
+      "prompt": "Výsledky musí být ____ (ověřit).",
+      "answer": "ověřeny",
+      "options": [
+        "ověřit",
+        "ověřeny",
+        "ověřeno",
+        "ověřen"
+      ]
+    },
+    {
+      "prompt": "Model by mohl být ____ (upravit).",
+      "answer": "upraven"
+    },
+    {
+      "prompt": "Je nutné, aby ____ (být) údaje ____ (zkontrolovat).",
+      "answer": "byly zkontrolovány"
+    },
+    {
+      "prompt": "Kdyby ____ (být) metoda ____ (použít) dříve, ušetřili bychom čas.",
+      "answer": "byla použita"
+    },
+    {
+      "prompt": "Bylo ____ (prokázat), že řešení existuje.",
+      "answer": "prokázáno"
+    },
+    {
+      "prompt": "Předpokládáme, že funkce je spojitá. → Fail belirtmeden se yapısına dönüştür.",
+      "answer": "Předpokládá se, že funkce je spojitá."
+    },
+    {
+      "prompt": "Ölçümler cihazla yapıldı. Instrumentál aracı tamamla: Měření byla provedena ____ (přístroj).",
+      "answer": "přístrojem"
+    },
+    {
+      "prompt": "Hata düzelt: Studentům byli zaslány pokyny.",
+      "answer": "Studentům byly zaslány pokyny."
+    },
+    {
+      "prompt": "Daha uygun biçimi seç (belirli fail belirtilsin):",
+      "answer": "Text byl napsán autorem.",
+      "options": [
+        "Text se napsal autorem.",
+        "Text byl napsán autorem."
+      ]
+    },
+    {
+      "prompt": "Úkol bude ____ (splnit) do pátku.",
+      "answer": "splněn"
+    },
+    {
+      "prompt": "Hata düzelt: O výsledcích se diskutovaly.",
+      "answer": "O výsledcích se diskutovalo."
+    },
+    {
+      "prompt": "Vědci odvodili rovnici z předpokladů. → Analitik edilgen, faili belirtme.",
+      "answer": "Rovnice byla odvozena z předpokladů."
+    }
+  ]
+}

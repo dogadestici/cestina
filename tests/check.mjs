@@ -84,3 +84,13 @@ for (const [n,count] of [[26,32],[27,62],[28,52],[29,52],[30,52]]) {
  }
  console.log(`${n}. ünite: ${count} soru ve seçenekler doğrulandı.`);
 }
+for (const [n,count] of [[31,52],[32,52],[33,52],[34,62],[35,62],[36,70]]) {
+ const unit=JSON.parse(await readFile(new URL(`../unit${n}.json`,import.meta.url),'utf8'));
+ assert.equal(unit.questions.length,count);
+ for (const q of unit.questions) {
+  assert.ok(q.prompt && q.answer);
+  assert.doesNotMatch(JSON.stringify(q), /CZECH GRAMMAR|ANSWER KEY/);
+  if (q.options) assert.ok(q.options.length >= 2 && q.options.includes(q.answer));
+ }
+ console.log(`${n}. ünite: ${count} soru ve seçenekler doğrulandı.`);
+}

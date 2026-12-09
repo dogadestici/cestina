@@ -1,0 +1,236 @@
+{
+  "questions": [
+    {
+      "prompt": "Dün yağmur yağıyordu. Včera ______. (pršet, geçmiş)",
+      "answer": "pršelo"
+    },
+    {
+      "prompt": "Zítra ______ sněžit. (být, gelecek)",
+      "answer": "bude"
+    },
+    {
+      "prompt": "V noci ______. (mrznout, geçmiş)",
+      "answer": "mrzlo"
+    },
+    {
+      "prompt": "Je ______ chladno. (já, kısa zamir)",
+      "answer": "mi"
+    },
+    {
+      "prompt": "Bylo ______ špatně. (ona, kısa zamir)",
+      "answer": "jí"
+    },
+    {
+      "prompt": "Včera ______ nám dobře. (být, geçmiş)",
+      "answer": "bylo"
+    },
+    {
+      "prompt": "Aşağıdakilerden öznesiz olanı seç:",
+      "answer": "Sněží.",
+      "options": [
+        "Studuji.",
+        "Sněží.",
+        "Petr spí.",
+        "Knihy leží na stole."
+      ]
+    },
+    {
+      "prompt": "Geleceğe dönüştür: Je nutné čekat.",
+      "answer": "Bude nutné čekat."
+    },
+    {
+      "prompt": "Geçmişe dönüştür: Je mi teplo.",
+      "answer": "Bylo mi teplo."
+    },
+    {
+      "prompt": "Hatalı cümleyi düzelt: Včera pršela. (Yağmur yağdı.)",
+      "answer": "Včera pršelo."
+    },
+    {
+      "prompt": "Bolí ______ hlava. (já, kısa zamir)",
+      "answer": "mě"
+    },
+    {
+      "prompt": "Je ______ dvacet let. (ty, kısa zamir)",
+      "answer": "ti"
+    },
+    {
+      "prompt": "Včera se mi ______ ta kniha. (líbit, geçmiş)",
+      "answer": "líbila"
+    },
+    {
+      "prompt": "Včera mě ______ záda. (bolet, geçmiş)",
+      "answer": "bolela"
+    },
+    {
+      "prompt": "Je ______ líto, že odcházíte. (my)",
+      "answer": "nám"
+    },
+    {
+      "prompt": "Çevir: Verileri doğrulamak gerekir. (je třeba)",
+      "answer": "Je třeba ověřit data."
+    },
+    {
+      "prompt": "Olumsuz yap: Lze to ověřit.",
+      "answer": "Nelze to ověřit."
+    },
+    {
+      "prompt": "Anlamı seç: Není nutné čekat.",
+      "answer": "Beklemek gerekmiyor.",
+      "options": [
+        "Beklemek yasak.",
+        "Beklemek gerekmiyor.",
+        "Beklemek mümkün değil."
+      ]
+    },
+    {
+      "prompt": "Geçmişe dönüştür: Dá se to vysvětlit.",
+      "answer": "Dalo se to vysvětlit."
+    },
+    {
+      "prompt": "Geleceğe dönüştür: Nelze pokračovat. (být + možné)",
+      "answer": "Nebude možné pokračovat."
+    },
+    {
+      "prompt": "Včera se v laboratoři dlouho ______. (pracovat, geçmiş)",
+      "answer": "pracovalo"
+    },
+    {
+      "prompt": "Včera se ______ výsledky. (kontrolovat, geçmiş)",
+      "answer": "kontrolovaly"
+    },
+    {
+      "prompt": "Včera se ______ data. (zpracovávat, geçmiş)",
+      "answer": "zpracovávala"
+    },
+    {
+      "prompt": "Sırala: nám / včera / pracovalo / se / dobře",
+      "answer": "Včera se nám dobře pracovalo."
+    },
+    {
+      "prompt": "Kişisiz genel kurala çevir: Lidé tady nekouří.",
+      "answer": "Tady se nekouří."
+    },
+    {
+      "prompt": "Petr se směje. Buradaki se hangi işlevde?",
+      "answer": "Sözlüksel",
+      "options": [
+        "Edilgen",
+        "Sözlüksel",
+        "Dativ"
+      ]
+    },
+    {
+      "prompt": "Pomáhám ______. (kolega)",
+      "answer": "kolegovi"
+    },
+    {
+      "prompt": "Bojíme se ______. (chyba)",
+      "answer": "chyby"
+    },
+    {
+      "prompt": "Zabývá se ______. (fyzika)",
+      "answer": "fyzikou"
+    },
+    {
+      "prompt": "Výsledek závisí na ______. (podmínky, çoğul)",
+      "answer": "podmínkách"
+    },
+    {
+      "prompt": "Dosáhli jsme ______. (cíl)",
+      "answer": "cíle"
+    },
+    {
+      "prompt": "Rozumím ______. (nová teorie)",
+      "answer": "nové teorii"
+    },
+    {
+      "prompt": "Řídíme se ______. (pravidla, çoğul)",
+      "answer": "pravidly"
+    },
+    {
+      "prompt": "Vycházíme z ______. (tento předpoklad)",
+      "answer": "tohoto předpokladu"
+    },
+    {
+      "prompt": "Čekáme na ______. (nová odpověď)",
+      "answer": "novou odpověď"
+    },
+    {
+      "prompt": "Záleží na ______. (nová odpověď)",
+      "answer": "nové odpovědi"
+    },
+    {
+      "prompt": "Přispěli k ______. (rozvoj)",
+      "answer": "rozvoji"
+    },
+    {
+      "prompt": "Požádala ______ o ______. (kolega, rada) (İki cevabı sırayla / ile ayır.)",
+      "answer": "kolegu / radu"
+    },
+    {
+      "prompt": "Doplň edatı: Odpovídá ______ projekt. (projeden sorumlu)",
+      "answer": "za"
+    },
+    {
+      "prompt": "Doplň edatı: Liší se ______ původního modelu.",
+      "answer": "od"
+    },
+    {
+      "prompt": "Chci, ______ přišla. (ty, kadın muhatap)",
+      "answer": "abys"
+    },
+    {
+      "prompt": "Slíbila Petrovi přijít. Kim gelecek?",
+      "answer": "Sözü veren kadın",
+      "options": [
+        "Petr",
+        "Sözü veren kadın"
+      ]
+    },
+    {
+      "prompt": "Doporučila Petrovi přijít. Kim gelecek?",
+      "answer": "Petr",
+      "options": [
+        "Petr",
+        "Öneren kadın"
+      ]
+    },
+    {
+      "prompt": "Přinutili studenta odejít. Kim ayrılacak?",
+      "answer": "student"
+    },
+    {
+      "prompt": "Hatalı cümleyi düzelt: Snažím porozumět teorii.",
+      "answer": "Snažím se porozumět teorii."
+    },
+    {
+      "prompt": "Hatalı cümleyi düzelt: Závěr závisí na novou definici.",
+      "answer": "Závěr závisí na nové definici."
+    },
+    {
+      "prompt": "Çevir: Modelin geçerli olmadığı ortaya çıktı. (ukázat se)",
+      "answer": "Ukázalo se, že model neplatí."
+    },
+    {
+      "prompt": "Çevir: Bu olasılık dışlanamaz. (nelze, vyloučit)",
+      "answer": "Tuto možnost nelze vyloučit."
+    },
+    {
+      "prompt": "Geçmişe dönüştür: V práci se vychází z této definice.",
+      "answer": "V práci se vycházelo z této definice."
+    },
+    {
+      "prompt": "Hâli belirle: Výsledek vyplývá z výpočtu. (výpočtu)",
+      "answer": "Genitiv"
+    },
+    {
+      "prompt": "Kişisiz biçime dönüştür: Musíme rozlišit dva případy. (je třeba)",
+      "answer": "Je třeba rozlišit dva případy."
+    },
+    {
+      "prompt": "Çevir: Yöntemin işe yaradığı ispatlanmıştır. (dokázat, geçmiş edilgen)",
+      "answer": "Bylo dokázáno, že metoda funguje."
+    }
+  ]
+}

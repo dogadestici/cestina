@@ -1,0 +1,274 @@
+{
+  "questions": [
+    {
+      "prompt": "Jana včera ___ (psát) článek.",
+      "answer": "psala"
+    },
+    {
+      "prompt": "Já (kadın) ___ (číst, geçmiş zaman) knihu.",
+      "answer": "jsem četla"
+    },
+    {
+      "prompt": "Studenti ___ (pracovat, geçmiş zaman) v laboratoři.",
+      "answer": "pracovali"
+    },
+    {
+      "prompt": "Data ___ (být, geçmiş zaman) zpracována.",
+      "answer": "byla"
+    },
+    {
+      "prompt": "Rovnice byla ___ (vyřešit, kısa edilgen ortaç).",
+      "answer": "vyřešena"
+    },
+    {
+      "prompt": "Dopis byl ___ (napsat, kısa edilgen ortaç).",
+      "answer": "napsán"
+    },
+    {
+      "prompt": "Okna byla ___ (otevřít, kısa edilgen ortaç).",
+      "answer": "otevřena"
+    },
+    {
+      "prompt": "Výsledky byly ___ (ověřit, kısa edilgen ortaç).",
+      "answer": "ověřeny"
+    },
+    {
+      "prompt": "S ___ rovnicí (vyřešený) můžeme dál pracovat.",
+      "answer": "vyřešenou"
+    },
+    {
+      "prompt": "Kısa edilgen yapıyı sıfat öbeğine dönüştür: Článek byl napsán. → ___ článek.",
+      "answer": "napsaný"
+    },
+    {
+      "prompt": "Student, který čte knihu. → Student ___ knihu.",
+      "answer": "čtoucí"
+    },
+    {
+      "prompt": "Vědkyně, která zkoumá gravitaci. → Vědkyně ___ gravitaci.",
+      "answer": "zkoumající"
+    },
+    {
+      "prompt": "S vědcem ___ (pracující) v Brně.",
+      "answer": "pracujícím"
+    },
+    {
+      "prompt": "Bez studenta ___ (studující) fyziku.",
+      "answer": "studujícího"
+    },
+    {
+      "prompt": "Pomáháme studentům ___ (píšící) diplomovou práci.",
+      "answer": "píšícím"
+    },
+    {
+      "prompt": "Ölçüm cihazı (işlev): ___ přístroj.",
+      "answer": "měřicí",
+      "options": [
+        "měřicí",
+        "měřící"
+      ]
+    },
+    {
+      "prompt": "Sıcaklığı ölçen cihaz: přístroj ___ teplotu.",
+      "answer": "měřící",
+      "options": [
+        "měřicí",
+        "měřící"
+      ]
+    },
+    {
+      "prompt": "Motoru yöneten birim: jednotka ___ motor. (řídicí / řídící)",
+      "answer": "řídící"
+    },
+    {
+      "prompt": "Temizlik maddesi: ___ prostředek. (čisticí / čistící)",
+      "answer": "čisticí"
+    },
+    {
+      "prompt": "Ölçülebilir nicelik: ___ veličina. (změřená / měřitelná)",
+      "answer": "měřitelná"
+    },
+    {
+      "prompt": "Led, který roztál. → ___ led.",
+      "answer": "roztálý"
+    },
+    {
+      "prompt": "Problém, který vznikl. → ___ problém.",
+      "answer": "vzniklý"
+    },
+    {
+      "prompt": "Rozliš: řešený / vyřešený problém. Tamamlanmış çözümü hangisi bildirir?",
+      "answer": "vyřešený problém"
+    },
+    {
+      "prompt": "Předmět, který zmrzl. → ___ předmět.",
+      "answer": "zmrzlý"
+    },
+    {
+      "prompt": "Modern bir ilgi cümlesine çevir: tým dokončivší práci.",
+      "answer": "tým, který dokončil práci"
+    },
+    {
+      "prompt": "Přechodník: Petr šel domů, ___ tašku. (nesa / nesouc / nesouce)",
+      "answer": "nesa"
+    },
+    {
+      "prompt": "Jana šla domů, ___ tašku. (nesa / nesouc / nesouce)",
+      "answer": "nesouc"
+    },
+    {
+      "prompt": "Öğrenciler çalışırken konuşuyorlardı: Studenti mluvili, ___ úkol. (dělaje / dělajíc / dělajíce)",
+      "answer": "dělajíce"
+    },
+    {
+      "prompt": "___ práci, Jana odešla. (udělav / udělavši / udělavše)",
+      "answer": "Udělavši"
+    },
+    {
+      "prompt": "Modern cümleye dönüştür: Dokončivši práci, Jana odešla.",
+      "answer": "Když Jana dokončila práci, odešla."
+    },
+    {
+      "prompt": "İsim türet: číst → ___.",
+      "answer": "čtení"
+    },
+    {
+      "prompt": "İsim türet: otevřít → ___.",
+      "answer": "otevření"
+    },
+    {
+      "prompt": "İsim türet: použít → ___.",
+      "answer": "použití"
+    },
+    {
+      "prompt": "Před ___ (měření) zkontrolujeme přístroj.",
+      "answer": "měřením"
+    },
+    {
+      "prompt": "Při ___ (řešení) úlohy používáme graf.",
+      "answer": "řešení"
+    },
+    {
+      "prompt": "K ___ (ověření) hypotézy potřebujeme data.",
+      "answer": "ověření"
+    },
+    {
+      "prompt": "Bez ___ (použití) aproximace je výpočet obtížný.",
+      "answer": "použití"
+    },
+    {
+      "prompt": "měřit tlak → měření ___ (tlak).",
+      "answer": "tlaku"
+    },
+    {
+      "prompt": "zpracovat data → zpracování dat ___ (tým, fail).",
+      "answer": "týmem"
+    },
+    {
+      "prompt": "zabývat se gravitací → ___ gravitací. (isimleştir)",
+      "answer": "zabývání se"
+    },
+    {
+      "prompt": "Fiilden fail ismi: učit → ___ (öğretmen).",
+      "answer": "učitel"
+    },
+    {
+      "prompt": "Fiilden araç ismi: tisknout → ___ (yazıcı).",
+      "answer": "tiskárna"
+    },
+    {
+      "prompt": "Fiilden sonuç/işlem ismi: vypočítat → ___ (hesap).",
+      "answer": "výpočet"
+    },
+    {
+      "prompt": "Olumsuz eylem ismi: nepřijmout návrh → ___.",
+      "answer": "nepřijetí návrhu"
+    },
+    {
+      "prompt": "Po ___ (změřit, isim) tlaku vypočítáme hustotu.",
+      "answer": "změření"
+    },
+    {
+      "prompt": "Když řešíme rovnici, používáme substituci. → Při ___ používáme substituci.",
+      "answer": "řešení rovnice"
+    },
+    {
+      "prompt": "Abychom ověřili hypotézu, provedli jsme simulaci. → K ___ jsme provedli simulaci.",
+      "answer": "ověření hypotézy"
+    },
+    {
+      "prompt": "Düzelt: Kvůli nesprávnému zpracování data je výsledek chybný.",
+      "answer": "Kvůli nesprávnému zpracování dat je výsledek chybný."
+    },
+    {
+      "prompt": "Hodnocení studenta komisí ifadesinde değerlendiren kim?",
+      "answer": "komise"
+    },
+    {
+      "prompt": "Düzelt: Výsledky získaný numerickou integrací potvrzují odhad.",
+      "answer": "Výsledky získané numerickou integrací potvrzují odhad."
+    },
+    {
+      "prompt": "Vyber správnou větu. (Doğru cümleyi seç.)",
+      "answer": "Data byla zpracována.",
+      "options": [
+        "Data byly zpracovány.",
+        "Data byla zpracována.",
+        "Data byl zpracován."
+      ]
+    },
+    {
+      "prompt": "Mluvím s vědkyní ___ černé díry.",
+      "answer": "zkoumající",
+      "options": [
+        "zkoumající",
+        "zkoumajícím",
+        "zkoumajícího"
+      ]
+    },
+    {
+      "prompt": "___ jednotka (kontrol birimi):",
+      "answer": "řídicí",
+      "options": [
+        "řídící",
+        "řídicí"
+      ]
+    },
+    {
+      "prompt": "Veličina, kterou lze měřit: ___ veličina.",
+      "answer": "měřitelná"
+    },
+    {
+      "prompt": "Bez ___ (vyřešení) problému nelze pokračovat.",
+      "answer": "vyřešení"
+    },
+    {
+      "prompt": "Před ___ (otevření) okna vypněte přístroj.",
+      "answer": "otevřením"
+    },
+    {
+      "prompt": "Düzelt: Při řešení rovnici jsme použili substituci.",
+      "answer": "Při řešení rovnice jsme použili substituci."
+    },
+    {
+      "prompt": "Kısalt: Studenti, kteří pracují v laboratoři, mají přístup k přístrojům. (Ayırt edici sıfat öbeği.)",
+      "answer": "Studenti pracující v laboratoři mají přístup k přístrojům."
+    },
+    {
+      "prompt": "Jana odešla, ___ práci. (dokončiv / dokončivši / dokončivše)",
+      "answer": "dokončivši"
+    },
+    {
+      "prompt": "Düzelt: Dokončivši práci, Petr odešel. (Özne Petr.)",
+      "answer": "Dokončiv práci, Petr odešel."
+    },
+    {
+      "prompt": "İsimleştir: Po tom, co tým ověřil hypotézu, začal nový experiment. → Po ___ začal tým nový experiment.",
+      "answer": "ověření hypotézy"
+    },
+    {
+      "prompt": "Düzelt: Zpracovaná data je k dispozici.",
+      "answer": "Zpracovaná data jsou k dispozici."
+    }
+  ]
+}

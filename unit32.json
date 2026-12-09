@@ -1,0 +1,305 @@
+{
+  "questions": [
+    {
+      "prompt": "Eva řekla: „Jsem doma.“ → Eva řekla, ___ je doma.",
+      "answer": "že",
+      "options": [
+        "aby",
+        "že",
+        "zda",
+        "kdyby"
+      ]
+    },
+    {
+      "prompt": "Petr řekl: „Nemám čas.“ → Petr řekl, že ___ čas.",
+      "answer": "nemá",
+      "options": [
+        "nemám",
+        "nemáš",
+        "nemá",
+        "nemají"
+      ]
+    },
+    {
+      "prompt": "Anna řekla: „Přijdu večer.“ → Anna řekla, že večer ___.",
+      "answer": "přijde",
+      "options": [
+        "přijdu",
+        "přijde",
+        "přijít",
+        "přijď"
+      ]
+    },
+    {
+      "prompt": "Petr mi řekl: „Zavolám ti.“ → Petr mi řekl, že ___ zavolá.",
+      "answer": "mi",
+      "options": [
+        "ti",
+        "mě",
+        "mi",
+        "já"
+      ]
+    },
+    {
+      "prompt": "Eva řekla: „To je můj počítač.“ → Eva řekla, že je to ___ počítač.",
+      "answer": "její",
+      "options": [
+        "můj",
+        "jeho",
+        "její",
+        "jejich"
+      ]
+    },
+    {
+      "prompt": "Petr řekl: „Hledám svůj klíč.“ → Petr řekl, že hledá ___ klíč.",
+      "answer": "svůj",
+      "options": [
+        "svůj",
+        "svá",
+        "svojeho",
+        "svým"
+      ]
+    },
+    {
+      "prompt": "Jana a Eva řekly: „Jsme připravené.“ → Řekly, že ___ připravené.",
+      "answer": "jsou",
+      "options": [
+        "jsme",
+        "jsou",
+        "jste",
+        "je"
+      ]
+    },
+    {
+      "prompt": "Petr a Jan řekli: „Dokončili jsme práci.“ → Řekli, že ___ práci.",
+      "answer": "dokončili",
+      "options": [
+        "dokončili",
+        "dokončily",
+        "dokončili jsme",
+        "dokončen"
+      ]
+    },
+    {
+      "prompt": "Hangisi standart dolaylı anlatımdır?",
+      "answer": "Řekl, že přijde.",
+      "options": [
+        "Řekl že přijde.",
+        "Řekl: že přijde.",
+        "Řekl, že přijde.",
+        "Řekl, „že přijde.“"
+      ]
+    },
+    {
+      "prompt": "Hangi fiil bir iddiayı, doğruluğunu garanti etmeden aktarır?",
+      "answer": "tvrdit",
+      "options": [
+        "tvrdit",
+        "potvrdit",
+        "ověřit",
+        "dokázat"
+      ]
+    },
+    {
+      "prompt": "Petr řekl: „Studuji fyziku.“ → Petr řekl, že __________ fyziku. (studovat)",
+      "answer": "studuje"
+    },
+    {
+      "prompt": "Eva řekla: „Včera jsem četla článek.“ → Eva řekla, že předchozí den __________ článek. (číst)",
+      "answer": "četla"
+    },
+    {
+      "prompt": "Anna řekla: „Budu psát.“ → Anna řekla, že __________ psát. (být)",
+      "answer": "bude"
+    },
+    {
+      "prompt": "Petr řekl: „Napíšu zprávu.“ → Petr řekl, že __________ zprávu. (napsat)",
+      "answer": "napíše"
+    },
+    {
+      "prompt": "Jan řekl: „Musím odejít.“ → Jan řekl, že __________ odejít. (muset)",
+      "answer": "musí"
+    },
+    {
+      "prompt": "Eva řekla: „Mohu přijít.“ → Eva řekla, že __________ přijít. (moci)",
+      "answer": "může"
+    },
+    {
+      "prompt": "Petr řekl: „Pomohl bych.“ → Petr řekl, že __________. (pomoci, koşul)",
+      "answer": "by pomohl"
+    },
+    {
+      "prompt": "Pazartesi: „Zítra přijdu.“ → Çarşamba günü aktarırken salı gününü açıkça yaz: Řekl, že přijde __________.",
+      "answer": "v úterý"
+    },
+    {
+      "prompt": "Bir gün sonra aktar: „Dnes nemám čas,“ řekla Eva. → Eva řekla, že __________ nemá čas. (o gün)",
+      "answer": "ten den",
+      "alternatives": [
+        "toho dne"
+      ]
+    },
+    {
+      "prompt": "Petr Prag’da: „Tady pracuji.“ → Brno’da aktar: Petr řekl, že pracuje __________. (Prag’da)",
+      "answer": "v Praze"
+    },
+    {
+      "prompt": "Petr bana: „Máš čas?“ → Zeptal se mě, ____________________.",
+      "answer": "jestli mám čas",
+      "alternatives": [
+        "zda mám čas"
+      ]
+    },
+    {
+      "prompt": "Eva bana: „Kde bydlíš?“ → Eva se mě zeptala, ____________________.",
+      "answer": "kde bydlím"
+    },
+    {
+      "prompt": "Jan bana: „Komu píšeš?“ → Jan se mě zeptal, ____________________.",
+      "answer": "komu píšu",
+      "alternatives": [
+        "komu píši"
+      ]
+    },
+    {
+      "prompt": "Eva bana: „Přijdeš zítra?“ → Aynı gün aktar: Eva se mě zeptala, ____________________.",
+      "answer": "zda zítra přijdu",
+      "alternatives": [
+        "jestli zítra přijdu"
+      ]
+    },
+    {
+      "prompt": "Učitel bana: „Napiš úkol!“ → Učitel mi řekl, ____________________. (anlatıcı dişil)",
+      "answer": "abych napsala úkol"
+    },
+    {
+      "prompt": "Eva, Petr’e: „Nečekej!“ → Eva řekla Petrovi, ____________________.",
+      "answer": "aby nečekal"
+    },
+    {
+      "prompt": "Profesorka öğrencilere: „Přečtěte si text.“ → Profesorka požádala studenty,",
+      "answer": "aby si přečetli text"
+    },
+    {
+      "prompt": "Petr bana: „Vrať se včas!“ → Petr mi řekl, ____________________. (anlatıcı eril)",
+      "answer": "abych se vrátil včas"
+    },
+    {
+      "prompt": "Eva bize: „Zůstaňte tady!“ → Aynı yerde aktar: Eva nás požádala, ____________________. (karma grup)",
+      "answer": "abychom zůstali tady"
+    },
+    {
+      "prompt": "Jan bana: „Zavolej mi!“ → Jan mi řekl, ____________________. (ať kullan)",
+      "answer": "ať mu zavolám"
+    },
+    {
+      "prompt": "Virgülü düzelt: Anna řekla že přijde.",
+      "answer": "Anna řekla, že přijde."
+    },
+    {
+      "prompt": "Yanlış bağlacı düzelt: Zeptal se mě, že mám čas. (Evet/hayır sorusu)",
+      "answer": "Zeptal se mě, zda mám čas."
+    },
+    {
+      "prompt": "Gereksiz bağlacı kaldır: Ptala se mě, jestli kde bydlím.",
+      "answer": "Ptala se mě, kde bydlím."
+    },
+    {
+      "prompt": "Aby çekimini düzelt: Řekla mi, aby jsem přišla.",
+      "answer": "Řekla mi, abych přišla."
+    },
+    {
+      "prompt": "Kişi uyumunu düzelt: Petr řekl, že nemám čas. (Petr kendi vaktinden söz ediyor.)",
+      "answer": "Petr řekl, že nemá čas."
+    },
+    {
+      "prompt": "Ortaç uyumunu düzelt: Eva řekla, že přišel. (Gelen Eva.)",
+      "answer": "Eva řekla, že přišla."
+    },
+    {
+      "prompt": "Klitik dizilimini düzelt: Řekl, že mu jsem to poslala.",
+      "answer": "Řekl, že jsem mu to poslala."
+    },
+    {
+      "prompt": "Noktalama: Petr se zeptal, zda přijdu? (Ana cümle bildirme.)",
+      "answer": "Petr se zeptal, zda přijdu."
+    },
+    {
+      "prompt": "Hâl hatasını düzelt: Učitel požádal studentům, aby přišli.",
+      "answer": "Učitel požádal studenty, aby přišli."
+    },
+    {
+      "prompt": "Hâl hatasını düzelt: Profesorka poradila studenta, aby odpočíval.",
+      "answer": "Profesorka poradila studentovi, aby odpočíval."
+    },
+    {
+      "prompt": "Autoři ___, že model je stabilní. (Yazarlar belirtiyor.)",
+      "answer": "uvádějí",
+      "options": [
+        "uvádějí",
+        "uvádím",
+        "uveďte",
+        "uveden"
+      ]
+    },
+    {
+      "prompt": "Není jasné, ___ řešení existuje. (olup olmadığı)",
+      "answer": "zda",
+      "options": [
+        "aby",
+        "že",
+        "zda",
+        "protože"
+      ]
+    },
+    {
+      "prompt": "Je třeba ověřit, ___ jsou data správná. (Resmî -li kullanarak bütün yan cümleyi yaz.)",
+      "answer": "Je třeba ověřit, jsou-li data správná."
+    },
+    {
+      "prompt": "“He said that he would come.” Çekçeye çevir. Buradaki would, gelecek zaman aktarımıdır.",
+      "answer": "Řekl, že přijde."
+    },
+    {
+      "prompt": "“She said she would help if she could.” → Řekla, že __________, kdyby __________. (pomoci, moci) (İki cevabı sırayla / ile ayır.)",
+      "answer": "by pomohla / mohla"
+    },
+    {
+      "prompt": "Eva bana: „Pošlu ti svůj článek.“ → Eva mi řekla, že ____________________.",
+      "answer": "mi pošle svůj článek"
+    },
+    {
+      "prompt": "Petr bana: „Kdy ses vrátila?“ → Petr se mě zeptal, ____________________.",
+      "answer": "kdy jsem se vrátila"
+    },
+    {
+      "prompt": "Araştırmacılar: „Výsledky jsme ověřili.“ → Výzkumníci uvedli, že ____________________.",
+      "answer": "výsledky ověřili",
+      "alternatives": [
+        "ověřili výsledky"
+      ]
+    },
+    {
+      "prompt": "Komut: „Zkontrolujte data!“ → Vedoucí nařídil pracovníkům, ____________________.",
+      "answer": "aby zkontrolovali data"
+    },
+    {
+      "prompt": "Virgülleri ekle: Řekla že ví kde je chyba.",
+      "answer": "Řekla, že ví, kde je chyba."
+    },
+    {
+      "prompt": "Anlamı değiştirmeden ať kullan: Řekla mi, abych počkala.",
+      "answer": "Řekla mi, ať počkám."
+    },
+    {
+      "prompt": "Petr prý přijde. cümlesindeki prý ne anlatır?",
+      "answer": "Aktarılan bilgi",
+      "options": [
+        "Zorunluluk",
+        "Aktarılan bilgi",
+        "Geçmiş zaman",
+        "Olumsuzluk"
+      ]
+    }
+  ]
+}

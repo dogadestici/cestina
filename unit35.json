@@ -1,0 +1,252 @@
+{
+  "questions": [
+    {
+      "prompt": "Lze ______ rovnici numericky. (vyřešit)",
+      "answer": "vyřešit"
+    },
+    {
+      "prompt": "Je nutné, ______ řešení existovalo. (že / aby)",
+      "answer": "aby"
+    },
+    {
+      "prompt": "Nelze ______ možnost chyby. (vyloučit / vyloučí)",
+      "answer": "vyloučit"
+    },
+    {
+      "prompt": "Zdá se, ______ model funguje. (že / aby)",
+      "answer": "že"
+    },
+    {
+      "prompt": "Etkeni kişisiz yap: Můžeme vypočítat integrál. (Lze...)",
+      "answer": "Lze vypočítat integrál."
+    },
+    {
+      "prompt": "Rovnice byla ______. (vyřešit)",
+      "answer": "vyřešena"
+    },
+    {
+      "prompt": "Výsledky byly ______. (ověřit)",
+      "answer": "ověřeny"
+    },
+    {
+      "prompt": "Data byla ______. (zpracovat)",
+      "answer": "zpracována"
+    },
+    {
+      "prompt": "Etkeni edilgene çevir, faili koru: Tým ověřil hypotézu.",
+      "answer": "Hypotéza byla ověřena týmem."
+    },
+    {
+      "prompt": "Düzelt: Rovnice se řeší numerickou metoda.",
+      "answer": "Rovnice se řeší numerickou metodou."
+    },
+    {
+      "prompt": "Ověřit hypotézu → ověření ______. (hypotéza)",
+      "answer": "hypotézy"
+    },
+    {
+      "prompt": "Měřit vzdálenost → měření ______. (vzdálenost)",
+      "answer": "vzdálenosti"
+    },
+    {
+      "prompt": "Po ______ výpočtu odejdeme. (dokončení)",
+      "answer": "dokončení"
+    },
+    {
+      "prompt": "Na základě ______ (výsledky) upravíme model.",
+      "answer": "výsledků"
+    },
+    {
+      "prompt": "Vzhledem k ______ (podmínky) změníme postup.",
+      "answer": "podmínkám"
+    },
+    {
+      "prompt": "V souladu s ______ (teorie) platí tento vztah.",
+      "answer": "teorií"
+    },
+    {
+      "prompt": "Zabýváme se ______ (nový model).",
+      "answer": "novým modelem"
+    },
+    {
+      "prompt": "Výsledek závisí na ______ (teplota).",
+      "answer": "teplotě"
+    },
+    {
+      "prompt": "İsimleştir: Poté co vyřešíme rovnici, ověříme výsledek. (Po...)",
+      "answer": "Po vyřešení rovnice ověříme výsledek."
+    },
+    {
+      "prompt": "Düzelt: Analýza přesné výsledky trvala dlouho.",
+      "answer": "Analýza přesných výsledků trvala dlouho."
+    },
+    {
+      "prompt": "Model neplatí, ______ předpoklad není splněn. (protože / proto)",
+      "answer": "protože"
+    },
+    {
+      "prompt": "Předpoklad není splněn, a ______ model neplatí. (proto / protože)",
+      "answer": "proto"
+    },
+    {
+      "prompt": "______ je model jednoduchý, je užitečný. (Ačkoli / Tudíž)",
+      "answer": "Ačkoli"
+    },
+    {
+      "prompt": "Model je jednoduchý. ______ má své výhody. (Nicméně / Aby)",
+      "answer": "Nicméně"
+    },
+    {
+      "prompt": "Ověříme, ______ řešení existuje. (zda / aby)",
+      "answer": "zda"
+    },
+    {
+      "prompt": "Použijeme tuto metodu, ______ byl výpočet rychlejší. (aby / že)",
+      "answer": "aby"
+    },
+    {
+      "prompt": "Virgülleri ekle: Ukážeme že funkce kterou zkoumáme je spojitá.",
+      "answer": "Ukážeme, že funkce, kterou zkoumáme, je spojitá."
+    },
+    {
+      "prompt": "Virgülleri ekle: Model je jednoduchý a proto je užitečný.",
+      "answer": "Model je jednoduchý, a proto je užitečný."
+    },
+    {
+      "prompt": "Virgülleri ekle: Metoda je nejen rychlá ale i přesná.",
+      "answer": "Metoda je nejen rychlá, ale i přesná."
+    },
+    {
+      "prompt": "Birleştir (ačkoli): Výpočet je složitý. Výsledek je přesný.",
+      "answer": "Ačkoli je výpočet složitý, výsledek je přesný."
+    },
+    {
+      "prompt": "Resmî varsayım: ______ f je spojitá funkce. (Nechť / Proto)",
+      "answer": "Nechť"
+    },
+    {
+      "prompt": "Pokud platí A, platí B. (-li ile dönüştür)",
+      "answer": "Platí-li A, platí B."
+    },
+    {
+      "prompt": "Kdyby předpoklad neplatil, závěr ______ neplatil. (by / byl)",
+      "answer": "by"
+    },
+    {
+      "prompt": "Z ______ (předpoklad) plyne nový vztah.",
+      "answer": "předpokladu"
+    },
+    {
+      "prompt": "Funkce, ______ zkoumáme, je spojitá. (který)",
+      "answer": "kterou"
+    },
+    {
+      "prompt": "Model, z ______ vycházíme, je jednoduchý. (jenž)",
+      "answer": "něhož"
+    },
+    {
+      "prompt": "Metoda, s ______ pracujeme, je přesná. (jenž)",
+      "answer": "níž"
+    },
+    {
+      "prompt": "Funkce, ______ derivaci známe, je spojitá. (jejíž çekimi)",
+      "answer": "jejíž"
+    },
+    {
+      "prompt": "Birleştir: Model se změnil. To nás překvapilo. (což)",
+      "answer": "Model se změnil, což nás překvapilo."
+    },
+    {
+      "prompt": "Düzelt: Platí li předpoklad platí i závěr.",
+      "answer": "Platí-li předpoklad, platí i závěr."
+    },
+    {
+      "prompt": "İhtiyatlı olanı seç: Výsledky (naznačují / dokazují), že model může fungovat.",
+      "answer": "naznačují"
+    },
+    {
+      "prompt": "Není jisté, ______ model platí. (zda / aby)",
+      "answer": "zda"
+    },
+    {
+      "prompt": "Podle ______ (autoři) je metoda užitečná.",
+      "answer": "autorů"
+    },
+    {
+      "prompt": "Mohlo ______ se jednat o chybu. (by / byl)",
+      "answer": "by"
+    },
+    {
+      "prompt": "Sırala: jsme / včera / výsledky / ověřili. (Včera ile başla)",
+      "answer": "Včera jsme ověřili výsledky."
+    },
+    {
+      "prompt": "Sırala: jsme / se / modelem / zabývali / v předchozí kapitole. (Yer öbeğiyle başla)",
+      "answer": "V předchozí kapitole jsme se zabývali modelem."
+    },
+    {
+      "prompt": "Sırala: ho / mu / jsme / poslali / včera. (Včera ile başla)",
+      "answer": "Včera jsme mu ho poslali."
+    },
+    {
+      "prompt": "Düzelt: Domníváme se, že se by model dal upravit.",
+      "answer": "Domníváme se, že by se model dal upravit."
+    },
+    {
+      "prompt": "Výsledky ______ (naznačovat, şimdiki zaman), že metoda funguje.",
+      "answer": "naznačují"
+    },
+    {
+      "prompt": "Olasılık anlamını koruyarak yeniden yaz: Je možné, že došlo k chybě. (Nelze vyloučit...)",
+      "answer": "Nelze vyloučit, že došlo k chybě."
+    },
+    {
+      "prompt": "Pět měření ______ provedeno. (byl)",
+      "answer": "bylo"
+    },
+    {
+      "prompt": "Dva modely byly ______. (porovnat)",
+      "answer": "porovnány"
+    },
+    {
+      "prompt": "Tři měření ______ provedena. (být, geçmiş)",
+      "answer": "byla"
+    },
+    {
+      "prompt": "Soubor výsledků ______ zveřejněn. (být, geçmiş)",
+      "answer": "byl"
+    },
+    {
+      "prompt": "Pracujeme s ______ (pět modelů).",
+      "answer": "pěti modely"
+    },
+    {
+      "prompt": "Zkoumáme funkci, ______ derivace existuje. (jehož / jejíž / jejichž)",
+      "answer": "jejíž"
+    },
+    {
+      "prompt": "V důsledku ______ (změna) se výsledek liší.",
+      "answer": "změny"
+    },
+    {
+      "prompt": "Virgül ekle: Víme že A platí a že B neplatí.",
+      "answer": "Víme, že A platí a že B neplatí."
+    },
+    {
+      "prompt": "Düzelt: Na základě výsledky se domníváme že model platí.",
+      "answer": "Na základě výsledků se domníváme, že model platí."
+    },
+    {
+      "prompt": "Etkeni edilgene çevir: Výzkumníci zpracovali data.",
+      "answer": "Data byla zpracována výzkumníky."
+    },
+    {
+      "prompt": "Koşulu dönüştür: Pokud bude hypotéza ověřena, lze pokračovat. (-li)",
+      "answer": "Bude-li hypotéza ověřena, lze pokračovat."
+    },
+    {
+      "prompt": "Düzelt: V předchozí kapitole se jsme zabývali novým model.",
+      "answer": "V předchozí kapitole jsme se zabývali novým modelem."
+    }
+  ]
+}
